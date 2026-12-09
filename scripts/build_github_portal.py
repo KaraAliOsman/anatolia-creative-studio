@@ -83,29 +83,34 @@ name: anatolia-creative-director
 description: Executive Creative Director, Cross-Video Remix Architect, Anti-Slop Quality Controller, High-Taste Offer Designer, and Voiceover Ad Engineer for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Optimized for Opus 5.5 and frontier creative agents to produce agency-grade Reels, TikToks, and Meta Ads without generic AI slop.
 ---
 
-# Anatolia Concept — Executive Creative Director Skill (v4.0 · Opus 5.5 Edition)
+# Anatolia Concept — Executive Creative Director Skill (v4.1 · Opus 5.5 Edition)
 
 > **Scale of Verified Assets Ready for You:**
-> - **{len(inv)} videos downloaded** on disk across 12 FB/IG/TikTok accounts (**{len(uniq_cat)} unique videos frame-analyzed** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
+> - **{len(inv)} videos downloaded** on disk across 12 FB/IG/TikTok accounts (**{len(uniq_cat)} unique videos**, **100% equipped with rich agent descriptions + original social post context + organic views/likes + remix roles + VO compatibility** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
 > - **{len(bm)} Global Benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, Architectural Digest, Aesop) fully deconstructed with **16-frame 4x4 contact sheets**.
 > - **{len(mus['tracks'])} High-Taste Editorial & Commercial Music Tracks** across **{len(mus['playlists'])} playlists** (`music_library_pro/`), measured for BPM, `groove_score`, and `best_start_sec`.
 > - **32 Commercial-Free `.ttf` Fonts**, **8 Studio `.wav` SFX**, **6 Executable FFmpeg Color Grades**, **8 Ad Color Combos**, and **7 Pro Transitions + J-Cut/L-Cut Bridges**.
 
 ---
 
-## 1. Zero-Context-Waste Discovery (Run First Before Reading Large JSONs!)
+## 1. Zero-Context-Waste Discovery (Read Descriptions + Inspect 16-Frame Sheets!)
 
-Never load huge catalogs raw into context. Query exact assets in 1 second:
+Never load huge catalogs raw into context. Query exact assets with FULL visual descriptions, original social captions, views/likes, remix roles, and VO compatibility in 1 second:
 
 ```powershell
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" stats
-py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --no-text --min-q 8 --no-people --limit 15
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --role HOOK_0_2S --vo-clean --full --limit 12
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --search "marmol" --no-people --full --limit 12
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --sort viral --full --limit 10
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" describe fb_AnatoliaconceptSC/1574520983582936
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" longshots --min-dur 4.0 --no-people --limit 15
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" music --min-groove 7.5 --limit 15
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" benchmarks --brand zarahome
 ```
 
-After querying candidates, **ALWAYS visually inspect their 16-frame (4x4) preview sheets (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or editing a single cut.
+**Mandatory 2-Step Verification Before Cutting:**
+1. Run `query_assets.py describe <key>` (or check `analysis/video_descriptions_by_account/<account>.md` / `analysis/video_descriptions_master.json`) to understand the **exact visual scene, original post context, branch/city, policy rule, remix role, VO fit, and native FPS**.
+2. **ALWAYS visually inspect the 16-frame (4x4) preview sheet (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or cutting a single frame.
 
 ---
 
@@ -126,6 +131,7 @@ After querying candidates, **ALWAYS visually inspect their 16-frame (4x4) previe
 
 | File | Purpose for Opus 5.5 Agents |
 | :--- | :--- |
+| `references/video_descriptions_index.md` | Master guide to all **621 video descriptions & social context dossiers**, viral top-15, and top VO-clean clips. |
 | `references/anti_slop_and_transitions_mastery.md` | 8 Deadly Sins of AI Slop, J-Cut/L-Cut audio bridges, visual transition matrix, 5-step Opus 5.5 workflow. |
 | `references/cross_video_remix_grammar.md` | Native 30fps smoothness laws, FB+IG+TikTok optical harmonization, 4 Continuity Locks, 6 remix blueprints. |
 | `references/taste_and_rhythm_bible.md` | 7-dimension High-Taste vs Amateur checklist, 5 dynamic pacing curves, music blacklist. |
@@ -165,6 +171,7 @@ def build_repo():
         (SRC / "recipes", REPO / "recipes"),
         (SRC / "brand_references" / "fonts", ASSETS / "fonts"),
         (SRC / "brand_references" / "sfx", ASSETS / "sfx"),
+        (SRC / "analysis" / "video_descriptions_by_account", REPO / "catalog" / "video_descriptions_by_account"),
     ]:
         if sub_dst.exists():
             shutil.rmtree(sub_dst)
@@ -208,12 +215,24 @@ def build_repo():
         if src_sheet.exists():
             copy_compressed_jpg(src_sheet, DOCS / rel, max_w=700, quality=64)
         safe_segs = [s for s in (it.get("usable_segments") or []) if it["people_allowed"] or not s.get("has_people")]
+        sc = it.get("social_context") or {}
         vid_web.append({
             "key": it["key"], "acc": it["account"], "pol": it["policy_status"],
             "cat": it["primary_category"], "q": it.get("visual_quality", 0), "h": it.get("hook_potential", 0),
-            "dur": it.get("duration", 0), "txt": bool(it.get("burned_in_text")),
+            "dur": it.get("duration", 0), "fps": round(float(it.get("fps") or 30.0), 1),
+            "res": f"{it.get('width',0)}x{it.get('height',0)}", "slowmo": bool(it.get("slowmo_allowed")),
+            "txt": bool(it.get("burned_in_text")),
             "styles": it.get("rug_styles") or [], "colors": it.get("dominant_colors") or [],
             "motion": it.get("camera_motion", ""), "sum": it.get("summary_es", ""),
+            "desc": it.get("agent_description", ""),
+            "cap": sc.get("caption_clean", ""), "url": sc.get("webpage_url", ""),
+            "date": sc.get("upload_date", ""), "views": sc.get("view_count", 0),
+            "likes": sc.get("like_count", 0), "city": sc.get("branch_city", ""),
+            "roles": it.get("remix_roles") or [], "uses": it.get("campaign_uses") or [],
+            "topics": it.get("topic_tags") or [], "vofit": it.get("voiceover_fit", ""),
+            "osafe": bool(it.get("offer_overlay_safe")),
+            "pl": it.get("recommended_playlists") or [], "grade": it.get("recommended_grade", ""),
+            "ub": it.get("unbroken_shots") or [],
             "segs": safe_segs, "sheet": rel, "f16": s16.exists(),
         })
 
@@ -370,7 +389,7 @@ def build_repo():
     <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.0</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.1</button>
   </div>
 
   <!-- TAB 1: VIDEOS -->
@@ -385,17 +404,24 @@ def build_repo():
         <option value="BLOCKED_HAS_PEOPLE">Bloqueado (Personas)</option>
       </select>
       <select id="vCat"><option value="">Todas las categorías</option></select>
+      <select id="vRole"><option value="">Todos los roles remix</option></select>
       <select id="vTxt">
-        <option value="">Texto: Todos</option>
+        <option value="">Texto / VO: Todos</option>
+        <option value="osafe">Apto Oferta + Voz en Off</option>
         <option value="no">Sin texto quemado (B-roll puro)</option>
         <option value="yes">Con texto quemado</option>
+      </select>
+      <select id="vSort">
+        <option value="quality">Orden: Calidad &amp; Limpieza</option>
+        <option value="viral">Orden: Más Virales (Vistas)</option>
+        <option value="hook">Orden: Mayor Hook 0-2s</option>
       </select>
       <select id="vQ">
         <option value="0">Calidad: Todas</option>
         <option value="8">Top Q &ge; 8</option>
         <option value="7">Q &ge; 7</option>
       </select>
-      <input class="flt" id="vSearch" placeholder="Buscar estilo, color, resumen..." size="24" />
+      <input class="flt" id="vSearch" placeholder="Buscar descripción, caption original, ciudad, color, rol..." size="30" />
       <span id="vCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
     </div>
     <div class="grid" id="vGrid"></div>
@@ -565,7 +591,8 @@ async function bootApp() {{
   // Populate Video filters
   [...new Set(VIDEOS.map(x => x.acc))].sort().forEach(a => vAcc.innerHTML += `<option value="${{a}}">${{a}}</option>`);
   [...new Set(VIDEOS.map(x => x.cat))].sort().forEach(c => vCat.innerHTML += `<option value="${{c}}">${{c}}</option>`);
-  [vAcc, vPol, vCat, vTxt, vQ].forEach(el => el.onchange = () => {{ vShown = 60; renderVideos(); }});
+  [...new Set(VIDEOS.flatMap(x => x.roles || []))].sort().forEach(r => vRole.innerHTML += `<option value="${{r}}">${{r}}</option>`);
+  [vAcc, vPol, vCat, vRole, vTxt, vSort, vQ].forEach(el => el.onchange = () => {{ vShown = 60; renderVideos(); }});
   vSearch.oninput = () => {{ vShown = 60; renderVideos(); }};
   vMore.onclick = () => {{ vShown += 60; renderVideos(true); }};
   renderVideos();
@@ -629,13 +656,26 @@ function polTag(p) {{
   return '<span class="b b-block">Bloqueado</span>';
 }}
 
+function esc(s) {{ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }}
+function copyVideoContext(key) {{
+  const item = VIDEOS.find(v => v.key === key);
+  if (!item) return;
+  const txt = `VIDEO: ${{item.key}} (${{item.pol}})\\n` + (item.desc || item.sum);
+  navigator.clipboard.writeText(txt);
+}}
+
 function renderVideos() {{
-  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, txt = vTxt.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
+  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, role = vRole.value, txt = vTxt.value, srt = vSort.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
   vFiltered = VIDEOS.filter(x =>
     (!acc || x.acc===acc) && (!pol || x.pol===pol) && (!cat || x.cat===cat) &&
-    (!txt || (txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
-    (!q || (x.sum+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
+    (!role || (x.roles||[]).includes(role)) &&
+    (!txt || (txt==='osafe' ? x.osafe : txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
+    (!q || (x.sum+' '+(x.cap||'')+' '+(x.city||'')+' '+(x.roles||[]).join(' ')+' '+(x.topics||[]).join(' ')+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
   );
+  if (srt === 'viral') vFiltered.sort((a,b) => (b.views||0)-(a.views||0) || (b.likes||0)-(a.likes||0));
+  else if (srt === 'hook') vFiltered.sort((a,b) => (b.h||0)-(a.h||0) || (b.q||0)-(a.q||0));
+  else vFiltered.sort((a,b) => (b.osafe?1:0)-(a.osafe?1:0) || (b.q||0)-(a.q||0) || (b.h||0)-(a.h||0));
+
   vCnt.textContent = `${{vFiltered.length}} videos`;
   const slice = vFiltered.slice(0, vShown);
   vGrid.innerHTML = slice.map(x => `
@@ -644,12 +684,23 @@ function renderVideos() {{
       <div class="cbody">
         <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
           <b style="font-family:'SpaceMono-Regular';font-size:11.5px;color:#fff;">${{x.key}}</b>
-          <span style="color:var(--muted);font-size:11.5px;">Q:${{x.q}} · H:${{x.h}} · ${{x.dur}}s ${{x.f16?'· 16f':''}}</span>
+          <span style="color:var(--muted);font-size:11px;">Q:${{x.q}} · H:${{x.h}} · ${{x.dur}}s · ${{x.fps}}fps ${{x.views?'· '+x.views.toLocaleString()+'v':''}}</span>
         </div>
-        <div>${{polTag(x.pol)}} <span class="tag">${{x.cat}}</span> ${{x.txt?'<span class="tag">TXT</span>':'<span class="b b-clean">B-ROLL LIMPIO</span>'}}</div>
-        <div>${{x.sum}}</div>
+        <div>
+          ${{polTag(x.pol)}} <span class="tag">${{x.cat}}</span>
+          ${{x.osafe?'<span class="b b-clean">VO &amp; OFERTA OK</span>':(x.txt?'<span class="tag">TXT</span>':'<span class="tag">B-ROLL</span>')}}
+          ${{x.slowmo?'<span class="b b-gold">60FPS</span>':''}}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;">${{(x.roles||[]).slice(0,4).map(r => `<span class="tag" style="color:var(--gold);">${{r}}</span>`).join('')}}</div>
+        <div><b>Descripción visual:</b> ${{esc(x.sum)}}</div>
+        ${{x.cap ? `<div style="font-size:11.5px;color:#d6d1c7;background:rgba(255,255,255,.03);border-left:2px solid var(--gold);padding:6px 8px;"><b>Contexto original (${{esc(x.city)}}${{x.date?' · '+x.date:''}}):</b> ${{esc(x.cap.slice(0,220))}}${{x.cap.length>220?'…':''}}</div>` : ''}}
         <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${{x.styles.join(', ')}} · <b>Colores:</b> ${{x.colors.join(', ')}}</div>
+        <div style="color:var(--muted);font-size:11px;"><b>Música sugerida:</b> ${{(x.pl||[]).join(', ')}} · <b>Grade:</b> <code>${{x.grade||''}}</code></div>
         <div class="segs">${{x.segs.length ? x.segs.map(s => `${{s.start}}s–${{s.end}}s (${{s.has_people?'Personas OK':'Limpio'}}): ${{s.desc}}`).join('<br/>') : 'Sin tramos limpios'}}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
+          <button class="tab" style="padding:4px 10px;font-size:11px;" onclick="copyVideoContext('${{x.key}}');this.textContent='✅ Dossier copiado';setTimeout(()=>this.textContent='📋 Copiar Dossier Agente',1400)">📋 Copiar Dossier Agente</button>
+          ${{x.url ? `<a class="lnk" href="${{x.url}}" target="_blank">Post original &rarr;</a>` : ''}}
+        </div>
       </div>
     </div>
   `).join('');

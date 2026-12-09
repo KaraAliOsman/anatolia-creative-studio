@@ -96,7 +96,7 @@
     <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.0</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.1</button>
   </div>
 
   <!-- TAB 1: VIDEOS -->
@@ -111,17 +111,24 @@
         <option value="BLOCKED_HAS_PEOPLE">Bloqueado (Personas)</option>
       </select>
       <select id="vCat"><option value="">Todas las categorías</option></select>
+      <select id="vRole"><option value="">Todos los roles remix</option></select>
       <select id="vTxt">
-        <option value="">Texto: Todos</option>
+        <option value="">Texto / VO: Todos</option>
+        <option value="osafe">Apto Oferta + Voz en Off</option>
         <option value="no">Sin texto quemado (B-roll puro)</option>
         <option value="yes">Con texto quemado</option>
+      </select>
+      <select id="vSort">
+        <option value="quality">Orden: Calidad &amp; Limpieza</option>
+        <option value="viral">Orden: Más Virales (Vistas)</option>
+        <option value="hook">Orden: Mayor Hook 0-2s</option>
       </select>
       <select id="vQ">
         <option value="0">Calidad: Todas</option>
         <option value="8">Top Q &ge; 8</option>
         <option value="7">Q &ge; 7</option>
       </select>
-      <input class="flt" id="vSearch" placeholder="Buscar estilo, color, resumen..." size="24" />
+      <input class="flt" id="vSearch" placeholder="Buscar descripción, caption original, ciudad, color, rol..." size="30" />
       <span id="vCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
     </div>
     <div class="grid" id="vGrid"></div>
@@ -291,7 +298,8 @@ async function bootApp() {
   // Populate Video filters
   [...new Set(VIDEOS.map(x => x.acc))].sort().forEach(a => vAcc.innerHTML += `<option value="${a}">${a}</option>`);
   [...new Set(VIDEOS.map(x => x.cat))].sort().forEach(c => vCat.innerHTML += `<option value="${c}">${c}</option>`);
-  [vAcc, vPol, vCat, vTxt, vQ].forEach(el => el.onchange = () => { vShown = 60; renderVideos(); });
+  [...new Set(VIDEOS.flatMap(x => x.roles || []))].sort().forEach(r => vRole.innerHTML += `<option value="${r}">${r}</option>`);
+  [vAcc, vPol, vCat, vRole, vTxt, vSort, vQ].forEach(el => el.onchange = () => { vShown = 60; renderVideos(); });
   vSearch.oninput = () => { vShown = 60; renderVideos(); };
   vMore.onclick = () => { vShown += 60; renderVideos(true); };
   renderVideos();
@@ -355,13 +363,26 @@ function polTag(p) {
   return '<span class="b b-block">Bloqueado</span>';
 }
 
+function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function copyVideoContext(key) {
+  const item = VIDEOS.find(v => v.key === key);
+  if (!item) return;
+  const txt = `VIDEO: ${item.key} (${item.pol})\n` + (item.desc || item.sum);
+  navigator.clipboard.writeText(txt);
+}
+
 function renderVideos() {
-  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, txt = vTxt.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
+  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, role = vRole.value, txt = vTxt.value, srt = vSort.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
   vFiltered = VIDEOS.filter(x =>
     (!acc || x.acc===acc) && (!pol || x.pol===pol) && (!cat || x.cat===cat) &&
-    (!txt || (txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
-    (!q || (x.sum+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
+    (!role || (x.roles||[]).includes(role)) &&
+    (!txt || (txt==='osafe' ? x.osafe : txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
+    (!q || (x.sum+' '+(x.cap||'')+' '+(x.city||'')+' '+(x.roles||[]).join(' ')+' '+(x.topics||[]).join(' ')+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
   );
+  if (srt === 'viral') vFiltered.sort((a,b) => (b.views||0)-(a.views||0) || (b.likes||0)-(a.likes||0));
+  else if (srt === 'hook') vFiltered.sort((a,b) => (b.h||0)-(a.h||0) || (b.q||0)-(a.q||0));
+  else vFiltered.sort((a,b) => (b.osafe?1:0)-(a.osafe?1:0) || (b.q||0)-(a.q||0) || (b.h||0)-(a.h||0));
+
   vCnt.textContent = `${vFiltered.length} videos`;
   const slice = vFiltered.slice(0, vShown);
   vGrid.innerHTML = slice.map(x => `
@@ -370,12 +391,23 @@ function renderVideos() {
       <div class="cbody">
         <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
           <b style="font-family:'SpaceMono-Regular';font-size:11.5px;color:#fff;">${x.key}</b>
-          <span style="color:var(--muted);font-size:11.5px;">Q:${x.q} · H:${x.h} · ${x.dur}s ${x.f16?'· 16f':''}</span>
+          <span style="color:var(--muted);font-size:11px;">Q:${x.q} · H:${x.h} · ${x.dur}s · ${x.fps}fps ${x.views?'· '+x.views.toLocaleString()+'v':''}</span>
         </div>
-        <div>${polTag(x.pol)} <span class="tag">${x.cat}</span> ${x.txt?'<span class="tag">TXT</span>':'<span class="b b-clean">B-ROLL LIMPIO</span>'}</div>
-        <div>${x.sum}</div>
+        <div>
+          ${polTag(x.pol)} <span class="tag">${x.cat}</span>
+          ${x.osafe?'<span class="b b-clean">VO &amp; OFERTA OK</span>':(x.txt?'<span class="tag">TXT</span>':'<span class="tag">B-ROLL</span>')}
+          ${x.slowmo?'<span class="b b-gold">60FPS</span>':''}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;">${(x.roles||[]).slice(0,4).map(r => `<span class="tag" style="color:var(--gold);">${r}</span>`).join('')}</div>
+        <div><b>Descripción visual:</b> ${esc(x.sum)}</div>
+        ${x.cap ? `<div style="font-size:11.5px;color:#d6d1c7;background:rgba(255,255,255,.03);border-left:2px solid var(--gold);padding:6px 8px;"><b>Contexto original (${esc(x.city)}${x.date?' · '+x.date:''}):</b> ${esc(x.cap.slice(0,220))}${x.cap.length>220?'…':''}</div>` : ''}
         <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${x.styles.join(', ')} · <b>Colores:</b> ${x.colors.join(', ')}</div>
+        <div style="color:var(--muted);font-size:11px;"><b>Música sugerida:</b> ${(x.pl||[]).join(', ')} · <b>Grade:</b> <code>${x.grade||''}</code></div>
         <div class="segs">${x.segs.length ? x.segs.map(s => `${s.start}s–${s.end}s (${s.has_people?'Personas OK':'Limpio'}): ${s.desc}`).join('<br/>') : 'Sin tramos limpios'}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
+          <button class="tab" style="padding:4px 10px;font-size:11px;" onclick="copyVideoContext('${x.key}');this.textContent='✅ Dossier copiado';setTimeout(()=>this.textContent='📋 Copiar Dossier Agente',1400)">📋 Copiar Dossier Agente</button>
+          ${x.url ? `<a class="lnk" href="${x.url}" target="_blank">Post original &rarr;</a>` : ''}
+        </div>
       </div>
     </div>
   `).join('');

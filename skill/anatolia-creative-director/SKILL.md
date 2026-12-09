@@ -3,29 +3,34 @@ name: anatolia-creative-director
 description: Executive Creative Director, Cross-Video Remix Architect, Anti-Slop Quality Controller, High-Taste Offer Designer, and Voiceover Ad Engineer for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Optimized for Opus 5.5 and frontier creative agents to produce agency-grade Reels, TikToks, and Meta Ads without generic AI slop.
 ---
 
-# Anatolia Concept — Executive Creative Director Skill (v4.0 · Opus 5.5 Edition)
+# Anatolia Concept — Executive Creative Director Skill (v4.1 · Opus 5.5 Edition)
 
 > **Scale of Verified Assets Ready for You:**
-> - **807 videos downloaded** on disk across 12 FB/IG/TikTok accounts (**621 unique videos frame-analyzed** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
+> - **807 videos downloaded** on disk across 12 FB/IG/TikTok accounts (**621 unique videos**, **100% equipped with rich agent descriptions + original social post context + organic views/likes + remix roles + VO compatibility** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
 > - **48 Global Benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, Architectural Digest, Aesop) fully deconstructed with **16-frame 4x4 contact sheets**.
 > - **138 High-Taste Editorial & Commercial Music Tracks** across **12 playlists** (`music_library_pro/`), measured for BPM, `groove_score`, and `best_start_sec`.
 > - **32 Commercial-Free `.ttf` Fonts**, **8 Studio `.wav` SFX**, **6 Executable FFmpeg Color Grades**, **8 Ad Color Combos**, and **7 Pro Transitions + J-Cut/L-Cut Bridges**.
 
 ---
 
-## 1. Zero-Context-Waste Discovery (Run First Before Reading Large JSONs!)
+## 1. Zero-Context-Waste Discovery (Read Descriptions + Inspect 16-Frame Sheets!)
 
-Never load huge catalogs raw into context. Query exact assets in 1 second:
+Never load huge catalogs raw into context. Query exact assets with FULL visual descriptions, original social captions, views/likes, remix roles, and VO compatibility in 1 second:
 
 ```powershell
 py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" stats
-py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" videos --no-text --min-q 8 --no-people --limit 15
+py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" videos --role HOOK_0_2S --vo-clean --full --limit 12
+py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" videos --search "marmol" --no-people --full --limit 12
+py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" videos --sort viral --full --limit 10
+py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" describe fb_AnatoliaconceptSC/1574520983582936
 py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" longshots --min-dur 4.0 --no-people --limit 15
 py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" music --min-groove 7.5 --limit 15
 py -3.14 "c:\Users\alios\Downloads\anatolia_video_factory\scripts\query_assets.py" benchmarks --brand zarahome
 ```
 
-After querying candidates, **ALWAYS visually inspect their 16-frame (4x4) preview sheets (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or editing a single cut.
+**Mandatory 2-Step Verification Before Cutting:**
+1. Run `query_assets.py describe <key>` (or check `analysis/video_descriptions_by_account/<account>.md` / `analysis/video_descriptions_master.json`) to understand the **exact visual scene, original post context, branch/city, policy rule, remix role, VO fit, and native FPS**.
+2. **ALWAYS visually inspect the 16-frame (4x4) preview sheet (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or cutting a single frame.
 
 ---
 
@@ -46,6 +51,7 @@ After querying candidates, **ALWAYS visually inspect their 16-frame (4x4) previe
 
 | File | Purpose for Opus 5.5 Agents |
 | :--- | :--- |
+| `references/video_descriptions_index.md` | Master guide to all **621 video descriptions & social context dossiers**, viral top-15, and top VO-clean clips. |
 | `references/anti_slop_and_transitions_mastery.md` | 8 Deadly Sins of AI Slop, J-Cut/L-Cut audio bridges, visual transition matrix, 5-step Opus 5.5 workflow. |
 | `references/cross_video_remix_grammar.md` | Native 30fps smoothness laws, FB+IG+TikTok optical harmonization, 4 Continuity Locks, 6 remix blueprints. |
 | `references/taste_and_rhythm_bible.md` | 7-dimension High-Taste vs Amateur checklist, 5 dynamic pacing curves, music blacklist. |
