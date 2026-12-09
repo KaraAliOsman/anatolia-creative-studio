@@ -1,0 +1,96 @@
+{
+  "_ayuda": "Textos, musica y cierre por receta para scripts/render_pro.py. Tiempos en segundos del video final. *palabra* = dorado. Tipos: hero, big, caption, badge, tag, step, list, marquee, cta, logo, dates, sparkle. Musica por defecto: orhan_age_of_emotions (catalogo en engine/music/catalog.json). WhatsApp en el cierre solo si endcard.wa = true.",
+
+  "01_DARK_LUXURY_MARMOL_Y_ORO_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 2.9, "kicker": "ANATOLIA CONCEPT", "lines": ["Lujo que", ["se pisa", "gold"]]},
+      {"type": "caption", "at": 6.4, "until": 9.5, "text": "Negro, mármol y *oro*"},
+      {"type": "tag", "at": 11.6, "until": 14.8, "label": "COLECCIÓN", "title": "Dark Luxury"}
+    ],
+    "endcard": {"title": "Alfombras turcas", "line": "Diseño que *transforma* tu casa"}
+  },
+
+  "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 2.9, "lines": ["Textura que", ["se siente", "gold"]], "size": 150},
+      {"type": "list", "at": 6.2, "until": 11.6, "kicker": "CADA DETALLE", "items": ["FLECOS", "RELIEVE", "FIBRA"]},
+      {"type": "caption", "at": 13.8, "until": 17.0, "text": "Hecha para *tocarla*"}
+    ],
+    "endcard": {"title": "Siente la diferencia", "line": "Visítanos y tócala en *tienda*"}
+  },
+
+  "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 2.9, "kicker": "SIN MIEDO AL COLOR", "lines": ["Adiós al", ["beige", "gold"]]},
+      {"type": "list", "at": 5.9, "until": 12.8, "kicker": "COLOR CON HISTORIA", "items": ["KAZAK", "TABRIZ", "KILIM"]},
+      {"type": "caption", "at": 15.9, "until": 19.6, "text": "Tejidas con *alma turca*"}
+    ],
+    "endcard": {"title": "Color que se queda", "line": "Modernas y clásicas, en *todos los tamaños*"}
+  },
+
+  "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 3.3, "lines": ["Donde", ["crecen", "gold"]], "sub": "los mejores recuerdos"},
+      {"type": "caption", "at": 3.5, "until": 6.8, "text": "Suave para *cada paso*"},
+      {"type": "caption", "at": 15.4, "until": 19.2, "text": "Calidez en *cada ambiente*"}
+    ],
+    "endcard": {"title": "Tu hogar, más cálido", "line": "Alfombras turcas para *toda la familia*"}
+  },
+
+  "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16": {
+    "trans": "cut",
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 3.2, "kicker": "UNA ALFOMBRA", "lines": ["Lo cambia", ["todo", "gold"]], "size": 160},
+      {"type": "tag", "at": 4.3, "until": 7.5, "label": "AMBIENTE 01", "title": "Dormitorio"},
+      {"type": "tag", "at": 7.6, "until": 10.5, "label": "AMBIENTE 02", "title": "Sala"},
+      {"type": "tag", "at": 13.8, "until": 17.7, "label": "AMBIENTE 03", "title": "Comedor"}
+    ],
+    "endcard": {"title": "Elige la tuya", "line": "Para cada *ambiente* de tu casa"}
+  },
+
+  "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 3.6, "kicker": "RECIÉN LLEGADAS", "lines": ["Directo de", ["Turquía", "gold"]], "size": 150},
+      {"type": "caption", "at": 8.0, "until": 12.3, "text": "Elígela en *tienda*"},
+      {"type": "caption", "at": 12.5, "until": 16.3, "text": "Y disfrútala *en casa*"}
+    ],
+    "endcard": {"title": "Te esperamos", "line": "Nueva colección *en tienda*"}
+  },
+
+  "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 3.5, "lines": ["Arte", ["sin paredes", "gold"]], "size": 160},
+      {"type": "caption", "at": 6.9, "until": 10.2, "text": "Diseños que *destacan*"},
+      {"type": "tag", "at": 15.0, "until": "end", "label": "Y EN TU SALA", "title": "El lugar perfecto"}
+    ],
+    "endcard": {"title": "Alfombras turcas", "line": "Piezas que *cuentan historias*"}
+  },
+
+  "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16": {
+    "texts": [
+      {"type": "hero", "at": 0.0, "until": 3.5, "kicker": "ALTA ARTESANÍA", "lines": ["Hecha para", ["durar", "gold"]], "size": 160},
+      {"type": "tag", "at": 7.2, "until": 10.9, "label": "SERVICIO", "title": "Corte a medida"},
+      {"type": "caption", "at": 15.0, "until": 18.8, "text": "Cada detalle *cuenta*"}
+    ],
+    "endcard": {"title": "Artesanía turca", "line": "En el tamaño que *tu espacio* necesita"}
+  },
+
+  "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16": {
+    "texts": [
+      {"type": "caption", "at": 0.2, "until": 5.5, "text": "Cuando solo quieres *una cosa*…", "y": 1250},
+      {"type": "tag", "at": 9.7, "until": 14.5, "label": "MISMA SALA", "title": "Otro diseño"},
+      {"type": "caption", "at": 14.7, "until": 19.0, "text": "Tu rincón *favorito*"}
+    ],
+    "endcard": {"title": "Encuentra la tuya", "line": "Modernas y clásicas, en *todos los tamaños*"}
+  },
+
+  "10_NAVIDAD_LUXURY_DICIEMBRE_9x16": {
+    "texts": [
+      {"type": "sparkle", "at": 0.0, "until": "end", "count": 12},
+      {"type": "hero", "at": 0.0, "until": 4.3, "kicker": "ESTA NAVIDAD", "lines": ["Regala", ["calidez", "gold"]], "size": 160},
+      {"type": "big", "at": 8.5, "until": 12.0, "label": "NAVIDAD", "value": "50%", "sub": "OFF", "note": "en modelos seleccionados"},
+      {"type": "caption", "at": 14.8, "until": 18.2, "text": "El regalo que *se queda*"}
+    ],
+    "endcard": {"title": "NAVIDAD", "line": "50% OFF · en modelos seleccionados"}
+  }
+}

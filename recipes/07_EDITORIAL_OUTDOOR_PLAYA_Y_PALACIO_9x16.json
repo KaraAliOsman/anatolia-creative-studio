@@ -1,0 +1,48 @@
+{
+  "output_name": "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16",
+  "style": "Surreal Outdoor & Editorial Fashion (100% SIN personas) — Playa de piedras, escalinatas palaciegas, parque y revelación en sala",
+  "clips": [
+    {
+      "key": "tt_anatoliaconcept/7553004981360626952",
+      "start": 0.5,
+      "end": 4.2,
+      "has_people": false,
+      "note": "Hook surreal: alfombra clásica extendida sobre playa de piedras"
+    },
+    {
+      "key": "tt_anatoliaconcept/7463957926353374470",
+      "start": 6.2,
+      "end": 9.4,
+      "has_people": false,
+      "note": "Escalinata palaciega con alfombra vintage roja y azul (tramo limpio)"
+    },
+    {
+      "key": "tt_anatoliaconcept/7475812223617666310",
+      "start": 2.8,
+      "end": 6.2,
+      "has_people": false,
+      "note": "Alfombra geométrica crema y oro sobre escalinatas de piedra exterior"
+    },
+    {
+      "key": "ig_mundo_de_alfombras/CvgJtxOpKUP",
+      "start": 14.8,
+      "end": 17.0,
+      "has_people": false,
+      "note": "Alfombra vintage rosada en parque sobre pasto verde"
+    },
+    {
+      "key": "ig_mundo_de_alfombras/CvgJtxOpKUP",
+      "start": 27.5,
+      "end": 30.0,
+      "has_people": false,
+      "note": "Taza de té/café sobre alfombra al aire libre"
+    },
+    {
+      "key": "tt_anatoliaconcept_s/7637924755328273684",
+      "start": 1.0,
+      "end": 5.5,
+      "has_people": false,
+      "note": "Cierre en sala moderna luminosa Q=9"
+    }
+  ]
+}

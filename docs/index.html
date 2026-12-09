@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub</title>
+<style>
+  @font-face { font-family:'CormorantGaramond-Bold'; src:url('assets/fonts/CormorantGaramond-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'CormorantGaramond-Regular'; src:url('assets/fonts/CormorantGaramond-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'CormorantGaramond-RegularItalic'; src:url('assets/fonts/CormorantGaramond-RegularItalic.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'CormorantGaramond-SemiBold'; src:url('assets/fonts/CormorantGaramond-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'CormorantGaramond-SemiBoldItalic'; src:url('assets/fonts/CormorantGaramond-SemiBoldItalic.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'InstrumentSans-Bold'; src:url('assets/fonts/InstrumentSans-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'InstrumentSans-Medium'; src:url('assets/fonts/InstrumentSans-Medium.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'InstrumentSans-Regular'; src:url('assets/fonts/InstrumentSans-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'InstrumentSans-SemiBold'; src:url('assets/fonts/InstrumentSans-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Inter-Bold'; src:url('assets/fonts/Inter-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Inter-Medium'; src:url('assets/fonts/Inter-Medium.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Inter-Regular'; src:url('assets/fonts/Inter-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Inter-SemiBold'; src:url('assets/fonts/Inter-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Jost-Bold'; src:url('assets/fonts/Jost-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Jost-Light'; src:url('assets/fonts/Jost-Light.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Jost-Medium'; src:url('assets/fonts/Jost-Medium.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Jost-Regular'; src:url('assets/fonts/Jost-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Jost-SemiBold'; src:url('assets/fonts/Jost-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Manrope-Bold'; src:url('assets/fonts/Manrope-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Manrope-ExtraBold'; src:url('assets/fonts/Manrope-ExtraBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Manrope-Regular'; src:url('assets/fonts/Manrope-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Manrope-SemiBold'; src:url('assets/fonts/Manrope-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Oswald-Bold'; src:url('assets/fonts/Oswald-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Oswald-Medium'; src:url('assets/fonts/Oswald-Medium.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'Oswald-SemiBold'; src:url('assets/fonts/Oswald-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'PlayfairDisplay-Bold'; src:url('assets/fonts/PlayfairDisplay-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'PlayfairDisplay-Regular'; src:url('assets/fonts/PlayfairDisplay-Regular.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'PlayfairDisplay-RegularItalic'; src:url('assets/fonts/PlayfairDisplay-RegularItalic.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'PlayfairDisplay-SemiBold'; src:url('assets/fonts/PlayfairDisplay-SemiBold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'PlayfairDisplay-SemiBoldItalic'; src:url('assets/fonts/PlayfairDisplay-SemiBoldItalic.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'SpaceMono-Bold'; src:url('assets/fonts/SpaceMono-Bold.ttf') format('truetype'); font-display:swap; }@font-face { font-family:'SpaceMono-Regular'; src:url('assets/fonts/SpaceMono-Regular.ttf') format('truetype'); font-display:swap; }
+  :root { --bg:#0b0c10; --card:#14161e; --card2:#1a1d27; --border:#262a38; --text:#eef0f6; --muted:#9aa0b4; --gold:#d4af68; --terracotta:#934b32; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Inter-Regular',system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+  /* PIN Gate */
+  #gate { position:fixed; inset:0; z-index:9999; background:radial-gradient(circle at 50% 35%, #1d1a16, #090a0d 80%); display:flex; align-items:center; justify-content:center; padding:24px; }
+  .gbox { width:100%; max-width:400px; background:rgba(20,22,30,.92); border:1px solid rgba(212,175,104,.35); padding:38px 32px; text-align:center; backdrop-filter:blur(12px); }
+  .gbox .ey { font-family:'Jost-Light',sans-serif; font-size:11px; letter-spacing:.32em; color:var(--gold); text-transform:uppercase; }
+  .gbox h1 { font-family:'CormorantGaramond-SemiBold',serif; font-size:38px; margin:10px 0 6px; color:#fff; font-weight:600; }
+  .gbox p { color:var(--muted); font-size:13px; margin:0 0 22px; }
+  .gbox input { width:100%; padding:14px; text-align:center; font-family:'SpaceMono-Bold',monospace; font-size:24px; letter-spacing:.45em; background:#0b0c10; color:#fff; border:1px solid var(--border); outline:none; margin-bottom:14px; }
+  .gbox input:focus { border-color:var(--gold); }
+  .gbox button { width:100%; padding:13px; background:var(--gold); color:#0b0c10; border:none; font-family:'Jost-SemiBold',sans-serif; font-size:13px; letter-spacing:.2em; text-transform:uppercase; cursor:pointer; }
+  .gbox button:hover { filter:brightness(1.08); }
+  .gerr { color:#f87171; font-size:12px; min-height:18px; margin-top:10px; }
+  /* App Shell */
+  #app { display:none; max-width:1540px; margin:0 auto; padding:20px 24px 60px; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:18px; }
+  .brand h1 { font-family:'CormorantGaramond-SemiBold',serif; font-size:34px; margin:0; color:var(--gold); }
+  .brand .sub { color:var(--muted); font-size:13px; margin-top:3px; }
+  .kpis { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; }
+  .kpi { background:var(--card); border:1px solid var(--border); padding:10px 16px; flex:1; min-width:150px; }
+  .kpi b { display:block; font-family:'Jost-SemiBold',sans-serif; font-size:24px; color:#fff; }
+  .kpi span { font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; position:sticky; top:0; z-index:30; background:rgba(11,12,16,.95); backdrop-filter:blur(10px); padding:10px 0; border-bottom:1px solid var(--border); margin-bottom:18px; }
+  .tab { background:var(--card); color:#cbd5e1; border:1px solid var(--border); padding:9px 15px; cursor:pointer; font-family:'Jost-Medium',sans-serif; font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; }
+  .tab.active { background:var(--gold); color:#0b0c10; border-color:var(--gold); font-weight:700; }
+  .panel { display:none; }
+  .panel.active { display:block; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; background:var(--card); padding:12px; border:1px solid var(--border); margin-bottom:16px; align-items:center; }
+  select, input.flt { background:#0b0c10; color:#fff; border:1px solid var(--border); padding:8px 10px; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(370px, 1fr)); gap:16px; }
+  .grid-wide { display:grid; grid-template-columns:repeat(auto-fill, minmax(460px, 1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--border); overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; display:block; cursor:zoom-in; background:#000; }
+  .cbody { padding:13px; font-size:12.5px; display:flex; flex-direction:column; gap:7px; line-height:1.42; }
+  .tag { font-family:'SpaceMono-Regular',monospace; font-size:10.5px; background:#0d0f16; color:#a5b4fc; padding:3px 7px; display:inline-block; margin:2px 4px 2px 0; }
+  .b { padding:2px 8px; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; display:inline-block; }
+  .b-full { background:#1d4ed8; color:#dbeafe; }
+  .b-clean { background:#15803d; color:#dcfce7; }
+  .b-trim { background:#a16207; color:#fef9c3; }
+  .b-block { background:#b91c1c; color:#fee2e2; }
+  .b-gold { background:#27241b; color:var(--gold); border:1px solid rgba(212,175,104,.35); }
+  .segs { background:#0b0c10; padding:8px; font-size:11.5px; color:#cbd5e1; border-left:2px solid var(--gold); }
+  .offer-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:24px; }
+  .offer-prev { height:245px; padding:18px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; position:relative; }
+  .combo-bar { display:flex; height:50px; }
+  .combo-bar div { flex:1; display:flex; align-items:flex-end; justify-content:center; padding-bottom:4px; font-family:'SpaceMono-Regular',monospace; font-size:10px; text-shadow:0 1px 2px #000; }
+  pre.doc { background:#0d0f16; border:1px solid var(--border); padding:18px; overflow:auto; font-family:'SpaceMono-Regular',monospace; font-size:12px; line-height:1.55; color:#dce2f0; white-space:pre-wrap; max-height:72vh; }
+  a.lnk { color:var(--gold); text-decoration:none; font-weight:600; }
+  a.lnk:hover { text-decoration:underline; }
+  audio { width:100%; height:34px; }
+  .lockbtn { background:transparent; color:var(--muted); border:1px solid var(--border); padding:7px 12px; cursor:pointer; font-size:12px; }
+  .lockbtn:hover { color:#fff; border-color:var(--gold); }
+  /* Lightbox */
+  #lb { position:fixed; inset:0; z-index:9998; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; padding:20px; cursor:zoom-out; }
+  #lb img { max-width:95vw; max-height:94vh; border:1px solid var(--gold); }
+</style>
+</head>
+<body>
+<div id="gate">
+  <div class="gbox">
+    <div class="ey">Anatolia Concept · Bolivia</div>
+    <h1>Creative Studio</h1>
+    <p>Ingresa la clave de acceso para abrir la biblioteca visual, los 48 Reels mundiales, 138 músicas PRO y el Skill Opus 5.5.</p>
+    <input id="pinIn" type="password" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off" />
+    <button id="pinBtn">Entrar al Studio</button>
+    <div class="gerr" id="pinErr"></div>
+  </div>
+</div>
+
+<div id="lb" onclick="this.style.display='none'"><img id="lbImg" src="" alt="Preview" /></div>
+
+<div id="app">
+  <header>
+    <div class="brand">
+      <h1>Anatolia Creative Studio <span style="font-size:18px;color:#fff;font-family:'SpaceMono-Regular',monospace;">v4.0 · OPUS 5.5</span></h1>
+      <div class="sub">Biblioteca 16-fotogramas (4x4) &middot; 48 Reels Mundiales &middot; 138 Músicas PRO &middot; 32 Fuentes &middot; Skill Maestro Anti-Slop</div>
+    </div>
+    <button class="lockbtn" onclick="lockApp()">🔒 Bloquear</button>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="tabs">
+    <button class="tab active" data-t="pVideos">🎬 Videos Analizados (16f)</button>
+    <button class="tab" data-t="pBench">🌍 48 Reels Mundiales (16f)</button>
+    <button class="tab" data-t="pMusic">🎵 138 Músicas PRO (12 Playlists)</button>
+    <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
+    <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
+    <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.0</button>
+  </div>
+
+  <!-- TAB 1: VIDEOS -->
+  <section id="pVideos" class="panel active">
+    <div class="bar">
+      <select id="vAcc"><option value="">Todas las cuentas</option></select>
+      <select id="vPol">
+        <option value="">Todas las políticas</option>
+        <option value="USABLE_FULL">FB/TT Bolivia — Personas SÍ</option>
+        <option value="USABLE_CLEAN_NO_PEOPLE">IG/Perú — 100% Sin Personas</option>
+        <option value="USABLE_TRIM_ONLY_NO_PEOPLE">IG/Perú — Tramos Limpios</option>
+        <option value="BLOCKED_HAS_PEOPLE">Bloqueado (Personas)</option>
+      </select>
+      <select id="vCat"><option value="">Todas las categorías</option></select>
+      <select id="vTxt">
+        <option value="">Texto: Todos</option>
+        <option value="no">Sin texto quemado (B-roll puro)</option>
+        <option value="yes">Con texto quemado</option>
+      </select>
+      <select id="vQ">
+        <option value="0">Calidad: Todas</option>
+        <option value="8">Top Q &ge; 8</option>
+        <option value="7">Q &ge; 7</option>
+      </select>
+      <input class="flt" id="vSearch" placeholder="Buscar estilo, color, resumen..." size="24" />
+      <span id="vCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div class="grid" id="vGrid"></div>
+    <div style="text-align:center;margin-top:18px;">
+      <button id="vMore" class="tab" style="display:none;">Cargar más videos...</button>
+    </div>
+  </section>
+
+  <!-- TAB 2: BENCHMARKS -->
+  <section id="pBench" class="panel">
+    <div class="bar">
+      <select id="bBrand"><option value="">Todas las marcas referentes</option></select>
+      <input class="flt" id="bSearch" placeholder="Buscar apertura, transición, oferta, estilo..." size="30" />
+      <span id="bCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div class="grid-wide" id="bGrid"></div>
+  </section>
+
+  <!-- TAB 3: MUSIC -->
+  <section id="pMusic" class="panel">
+    <div class="bar">
+      <select id="mPl"><option value="">Todas las 12 playlists PRO</option></select>
+      <select id="mGroove">
+        <option value="0">Groove: Todos</option>
+        <option value="7">Groove Top &ge; 7</option>
+        <option value="5">Groove &ge; 5</option>
+      </select>
+      <input class="flt" id="mSearch" placeholder="Buscar título, BPM, estilo..." size="26" />
+      <span id="mCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div id="mDesc" style="color:var(--muted);font-size:13px;margin-bottom:14px;"></div>
+    <div class="grid" id="mGrid"></div>
+  </section>
+
+  <!-- TAB 4: OFFERS, FONTS, COLOR & SFX -->
+  <section id="pDesign" class="panel">
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">Los 5 Sistemas Maestros de Ofertas (Preview Vivo con tus 32 .TTF)</h2>
+    <div class="offer-grid">
+      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 40%,#3a231b,#0e0d0c 85%);">
+        <div style="font-family:'Jost-Light';font-size:12px;letter-spacing:.28em;color:#fff;">ANATOLIA CONCEPT</div>
+        <div style="font-family:'Jost-Bold';font-size:58px;letter-spacing:.08em;color:#fff;margin:6px 0;">SALE</div>
+        <div style="font-family:'Manrope-Bold';font-size:11px;letter-spacing:.16em;color:#f6f4ef;">500+ ALFOMBRAS TURCAS &nbsp;|&nbsp; HASTA 50% OFF</div>
+      </div><div class="cbody"><b>1. Jaipur Rugs — Luxury Badge-Free SALE</b><span class="tag">Jost-Bold + Manrope-Bold</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:linear-gradient(155deg,#2a241f,#1a1817);">
+        <div style="font-family:'PlayfairDisplay-RegularItalic';font-size:22px;color:#f6f4ef;">Presentando</div>
+        <div style="font-family:'Manrope-ExtraBold';font-size:10.5px;letter-spacing:.22em;color:#ebe8dd;margin:4px 0;">FÁCIL LIMPIEZA · HIPOALERGÉNICA</div>
+        <div style="font-family:'PlayfairDisplay-Bold';font-size:40px;color:#fff;">SEDA TURCA</div>
+        <div style="margin-top:12px;background:#934b32;color:#fff;font-family:'Manrope-Bold';font-size:11px;letter-spacing:.12em;padding:6px 14px;">2+ ALFOMBRAS · 20% OFF</div>
+      </div><div class="cbody"><b>2. Ruggable — High-CTR Performance Stack</b><span class="tag">PlayfairDisplay + Manrope</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:linear-gradient(160deg,#4b3d33,#23221e);">
+        <div style="font-family:'SpaceMono-Regular';font-size:12px;letter-spacing:.14em;color:#eceae2;">[ Historia 01 ]</div>
+        <div style="font-family:'CormorantGaramond-SemiBold';font-size:40px;color:#fff;margin:8px 0 4px;">Navidad en Casa</div>
+        <div style="font-family:'CormorantGaramond-RegularItalic';font-size:18px;color:#eceae2;">( Santa Cruz · Cochabamba · La Paz )</div>
+      </div><div class="cbody"><b>3. Zara Home — Editorial Story Lockup</b><span class="tag">SpaceMono + CormorantGaramond</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 45%,#2b241d,#121110 85%);">
+        <div style="font-family:'Jost-Regular';font-size:10px;letter-spacing:.32em;color:#fcfaee;position:absolute;top:16px;">ANATOLIA CONCEPT</div>
+        <div style="font-family:'CormorantGaramond-SemiBoldItalic';font-size:56px;color:#d4af68;">ESENCIA</div>
+        <div style="font-family:'Jost-Light';font-size:10px;letter-spacing:.24em;color:#aca69f;margin-top:6px;">COLECCIÓN MÁRMOL &amp; ORO</div>
+      </div><div class="cbody"><b>4. Nordic Knots + RH — Quiet Luxury Gold</b><span class="tag">CormorantGaramond-SemiBoldItalic</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#8e0000;">
+        <div style="font-family:'SpaceMono-Bold';font-size:11px;letter-spacing:.16em;color:#fdeee3;">CAPÍTULO 03 · OFICIO</div>
+        <div style="font-family:'Jost-SemiBold';font-size:32px;letter-spacing:.06em;color:#fff;margin:8px 0;">HECHO A MEDIDA</div>
+        <div style="font-family:'Inter-SemiBold';font-size:12.5px;color:#f2ca56;margin-top:12px;">“Cada curva se corta y remalla a mano.”</div>
+      </div><div class="cbody"><b>5. cc-tapis + Nanimarquina — Arte &amp; Cine</b><span class="tag">SpaceMono + Jost + #F2CA56</span></div></div>
+    </div>
+
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">8 Combinaciones de Color &amp; 6 Perfiles FFmpeg Color Grading</h2>
+    <div class="grid" id="cCombos"></div>
+    <div class="grid" id="cGrades" style="margin-top:14px;"></div>
+
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);margin-top:26px;">8 Sonidos SFX de Estudio (Escuchar en Vivo)</h2>
+    <div class="grid" id="cSfx"></div>
+  </section>
+
+  <!-- TAB 5: TRANSITIONS & ANTI-SLOP -->
+  <section id="pTrans" class="panel">
+    <div class="grid" id="tGrid" style="margin-bottom:20px;"></div>
+    <pre class="doc" id="docAntiSlop"></pre>
+  </section>
+
+  <!-- TAB 6: VOICEOVER & SCRIPTS -->
+  <section id="pVoice" class="panel">
+    <pre class="doc" id="docVoice"></pre>
+  </section>
+
+  <!-- TAB 7: OPUS 5.5 SKILL -->
+  <section id="pSkill" class="panel">
+    <div class="bar">
+      <span style="color:#cbd5e1;font-size:13px;">Skill maestro v4.0 optimizado para <b>Opus 5.5</b> (también instalado globalmente en <code>C:\Users\alios\.agents\skills\anatolia-creative-director</code>).</span>
+      <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
+    </div>
+    <pre class="doc" id="docSkill"></pre>
+  </section>
+</div>
+
+<script>
+const ACCESS_KEY = "1410";
+const gate = document.getElementById('gate');
+const app = document.getElementById('app');
+const pinIn = document.getElementById('pinIn');
+const pinErr = document.getElementById('pinErr');
+
+function unlock() {
+  sessionStorage.setItem('anatolia_pin_ok', '1');
+  gate.style.display = 'none';
+  app.style.display = 'block';
+  bootApp();
+}
+function lockApp() {
+  sessionStorage.removeItem('anatolia_pin_ok');
+  location.reload();
+}
+function tryPin() {
+  if (pinIn.value.trim() === ACCESS_KEY) {
+    pinErr.textContent = '';
+    unlock();
+  } else {
+    pinErr.textContent = 'Clave incorrecta. Intenta de nuevo.';
+    pinIn.value = '';
+    pinIn.focus();
+  }
+}
+document.getElementById('pinBtn').onclick = tryPin;
+pinIn.onkeydown = e => { if (e.key === 'Enter') tryPin(); };
+if (sessionStorage.getItem('anatolia_pin_ok') === '1') unlock(); else pinIn.focus();
+
+// Tabs
+document.querySelectorAll('.tab[data-t]').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.tab[data-t]').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.t).classList.add('active');
+  };
+});
+
+function zoom(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lb').style.display = 'flex';
+}
+
+let booted = false;
+let VIDEOS = [], BENCH = [], MUSIC = null, PRESETS = null;
+let vFiltered = [], vShown = 60;
+
+async function bootApp() {
+  if (booted) return;
+  booted = true;
+  const [v, b, m, p] = await Promise.all([
+    fetch('data/videos.json').then(r => r.json()),
+    fetch('data/benchmarks.json').then(r => r.json()),
+    fetch('data/music.json').then(r => r.json()),
+    fetch('data/presets.json').then(r => r.json()),
+  ]);
+  VIDEOS = v; BENCH = b; MUSIC = m; PRESETS = p;
+
+  const s = p.stats;
+  document.getElementById('kpis').innerHTML = [
+    [s.total_disk_videos, 'Videos Descargados'],
+    [s.unique_analyzed, 'Únicos Analizados (16f)'],
+    [s.benchmarks, 'Reels Mundiales (16f)'],
+    [s.music_tracks, 'Músicas PRO (12 Playlists)'],
+    [s.fonts, 'Fuentes .TTF Lujo'],
+    [s.sfx, 'SFX de Estudio .WAV'],
+  ].map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('');
+
+  // Populate Video filters
+  [...new Set(VIDEOS.map(x => x.acc))].sort().forEach(a => vAcc.innerHTML += `<option value="${a}">${a}</option>`);
+  [...new Set(VIDEOS.map(x => x.cat))].sort().forEach(c => vCat.innerHTML += `<option value="${c}">${c}</option>`);
+  [vAcc, vPol, vCat, vTxt, vQ].forEach(el => el.onchange = () => { vShown = 60; renderVideos(); });
+  vSearch.oninput = () => { vShown = 60; renderVideos(); };
+  vMore.onclick = () => { vShown += 60; renderVideos(true); };
+  renderVideos();
+
+  // Populate Benchmarks
+  [...new Set(BENCH.map(x => x.brand))].sort().forEach(br => bBrand.innerHTML += `<option value="${br}">${br.toUpperCase()}</option>`);
+  bBrand.onchange = renderBench;
+  bSearch.oninput = renderBench;
+  renderBench();
+
+  // Populate Music
+  MUSIC.playlists.forEach(pl => mPl.innerHTML += `<option value="${pl.id}">${pl.name} (${pl.brands_ref})</option>`);
+  mPl.onchange = renderMusic;
+  mGroove.onchange = renderMusic;
+  mSearch.oninput = renderMusic;
+  renderMusic();
+
+  // Design tab
+  cCombos.innerHTML = p.combos.map(c => `
+    <div class="card">
+      <div class="combo-bar">
+        <div style="background:${c.bg};color:#fff">${c.bg}</div>
+        <div style="background:${c.card};color:#fff">${c.card}</div>
+        <div style="background:${c.text};color:#111">${c.text}</div>
+        <div style="background:${c.accent};color:#fff">${c.accent}</div>
+      </div>
+      <div class="cbody"><b>${c.name}</b> <span class="b b-gold">${c.ref}</span><span style="color:var(--muted)">${c.use}</span></div>
+    </div>
+  `).join('');
+
+  cGrades.innerHTML = Object.entries(p.grades).map(([k, g]) => `
+    <div class="card"><div class="cbody">
+      <div><span class="tag">--grade ${k}</span> <span class="b b-gold">${g.brand_ref}</span></div>
+      <div>${g.mood}</div>
+      <div style="font-family:'SpaceMono-Regular';font-size:10.5px;color:var(--muted);word-break:break-all;">${g.ffmpeg_vf}</div>
+    </div></div>
+  `).join('');
+
+  cSfx.innerHTML = p.sfx.map(f => `
+    <div class="card"><div class="cbody">
+      <span class="tag">${f}</span>
+      <audio controls preload="none" src="assets/sfx/${f}"></audio>
+    </div></div>
+  `).join('');
+
+  // Transitions tab
+  const trCards = [
+    ...Object.values(p.transitions.audio_bridges).map(a => `<div class="card"><div class="cbody"><span class="b b-gold">PUENTE DE AUDIO</span><b>${a.name}</b><div>${a.why}</div><div style="color:var(--muted)"><b>Cuándo:</b> ${a.when_to_use}</div></div></div>`),
+    ...p.transitions.visual_transitions.map(t => `<div class="card"><div class="cbody"><span class="tag">${t.id} (${t.duration_sec}s)</span><b>${t.name}</b><div>${t.rule}</div><div style="color:var(--muted)"><b>Cuándo:</b> ${t.when}</div></div></div>`),
+  ];
+  tGrid.innerHTML = trCards.join('');
+  docAntiSlop.textContent = p.docs.antislop_md;
+  docVoice.textContent = p.docs.vo_md;
+  docSkill.textContent = p.docs.skill_md;
+}
+
+function polTag(p) {
+  if (p==='USABLE_FULL') return '<span class="b b-full">Bolivia · Personas SÍ</span>';
+  if (p==='USABLE_CLEAN_NO_PEOPLE') return '<span class="b b-clean">IG/Perú · 100% Limpio</span>';
+  if (p==='USABLE_TRIM_ONLY_NO_PEOPLE') return '<span class="b b-trim">IG/Perú · Solo Tramos</span>';
+  return '<span class="b b-block">Bloqueado</span>';
+}
+
+function renderVideos() {
+  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, txt = vTxt.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
+  vFiltered = VIDEOS.filter(x =>
+    (!acc || x.acc===acc) && (!pol || x.pol===pol) && (!cat || x.cat===cat) &&
+    (!txt || (txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
+    (!q || (x.sum+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
+  );
+  vCnt.textContent = `${vFiltered.length} videos`;
+  const slice = vFiltered.slice(0, vShown);
+  vGrid.innerHTML = slice.map(x => `
+    <div class="card">
+      <img loading="lazy" src="${x.sheet}" alt="${x.key}" onclick="zoom('${x.sheet}')" />
+      <div class="cbody">
+        <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+          <b style="font-family:'SpaceMono-Regular';font-size:11.5px;color:#fff;">${x.key}</b>
+          <span style="color:var(--muted);font-size:11.5px;">Q:${x.q} · H:${x.h} · ${x.dur}s ${x.f16?'· 16f':''}</span>
+        </div>
+        <div>${polTag(x.pol)} <span class="tag">${x.cat}</span> ${x.txt?'<span class="tag">TXT</span>':'<span class="b b-clean">B-ROLL LIMPIO</span>'}</div>
+        <div>${x.sum}</div>
+        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${x.styles.join(', ')} · <b>Colores:</b> ${x.colors.join(', ')}</div>
+        <div class="segs">${x.segs.length ? x.segs.map(s => `${s.start}s–${s.end}s (${s.has_people?'Personas OK':'Limpio'}): ${s.desc}`).join('<br/>') : 'Sin tramos limpios'}</div>
+      </div>
+    </div>
+  `).join('');
+  vMore.style.display = vFiltered.length > vShown ? 'inline-block' : 'none';
+}
+
+function renderBench() {
+  const br = bBrand.value, q = bSearch.value.toLowerCase();
+  const list = BENCH.filter(x => (!br || x.brand===br) && (!q || JSON.stringify(x).toLowerCase().includes(q)));
+  bCnt.textContent = `${list.length} Reels mundiales`;
+  bGrid.innerHTML = list.map(t => `
+    <div class="card">
+      <img loading="lazy" src="${t.sheet}" alt="${t.key}" onclick="zoom('${t.sheet}')" />
+      <div class="cbody">
+        <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+          <b style="color:#fff;">${t.brand.toUpperCase()} · ${t.archetype}</b>
+          <span class="b b-gold">${t.dur}s · ${t.shots} planos (${t.avg}s/corte)</span>
+        </div>
+        <div><b>Apertura 0–2s:</b> ${t.opening}</div>
+        <div><b>Transiciones:</b> ${t.trans.join(' · ')}</div>
+        <div><b>Luz &amp; Color:</b> ${t.grade}</div>
+        <div><b>Texto / Oferta:</b> ${t.text}</div>
+        <div class="segs"><b>Adaptación Anatolia:</b> ${t.adapt}</div>
+        <a class="lnk" href="${t.url}" target="_blank">Abrir Reel original en Instagram &rarr;</a>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderMusic() {
+  const pl = mPl.value, mg = +mGroove.value, q = mSearch.value.toLowerCase();
+  const pObj = MUSIC.playlists.find(x => x.id === pl);
+  mDesc.textContent = pObj ? `${pObj.use_for} · Voz en off: ${pObj.voiceover_fit || 'Apta con ducking'}` : `Catálogo completo de ${MUSIC.tracks.length} pistas PRO instaladas localmente en music_library_pro/.`;
+  const list = MUSIC.tracks.filter(t => (!pl || t.pl===pl) && (t.groove >= mg) && (!q || (t.title+' '+t.pln+' '+t.file).toLowerCase().includes(q)));
+  mCnt.textContent = `${list.length} canciones`;
+  mGrid.innerHTML = list.map(t => `
+    <div class="card"><div class="cbody">
+      <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
+        <b style="color:#fff;">${t.title.slice(0,58)}</b>
+        <span class="b b-gold">BPM~${t.bpm} · G:${t.groove}</span>
+      </div>
+      <div style="color:var(--muted);font-size:11.5px;">${t.pln} · ${t.dur}s · mejor inicio: <b style="color:var(--gold);">${t.start}s</b> · ${t.energy}</div>
+      <div class="tag">${t.file}</div>
+      <a class="lnk" href="${t.url}" target="_blank">Escuchar referencia en YouTube &rarr;</a>
+    </div></div>
+  `).join('');
+}
+
+function copySkill() {
+  navigator.clipboard.writeText(docSkill.textContent);
+  alert('SKILL.md v4.0 copiado al portapapeles.');
+}
+</script>
+</body>
+</html>

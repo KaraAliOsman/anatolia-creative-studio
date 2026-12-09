@@ -1,0 +1,48 @@
+{
+  "output_name": "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16",
+  "style": "Ritmo Rápido Arquitectura & Interiorismo — 1 misma casa transformada: Dormitorio + Sala + Comedor",
+  "clips": [
+    {
+      "key": "ig_anatolia_santacruz/DchOCM2J4vE",
+      "start": 0.2,
+      "end": 4.5,
+      "has_people": true,
+      "note": "Hook match-cut: lanza alfombra y cae en dormitorio (Anatolia PEOPLE_OK)"
+    },
+    {
+      "key": "ig_casalfombras/DSk-E7lgegZ",
+      "start": 0.2,
+      "end": 3.5,
+      "has_people": false,
+      "note": "Dormitorio minimalista madera y crema Q9 (IG clean)"
+    },
+    {
+      "key": "ig_mundo_de_alfombras/DAeiowySHhi",
+      "start": 0.4,
+      "end": 3.4,
+      "has_people": false,
+      "note": "Sala contemporánea colección Quadro Q8 (IG clean)"
+    },
+    {
+      "key": "ig_alfombras_turcas/C5EGysnumjd",
+      "start": 1.0,
+      "end": 4.2,
+      "has_people": false,
+      "note": "Cortes rápidos ambientes reales Q8 (IG clean)"
+    },
+    {
+      "key": "fb_anatoliabolivia/976180827381393",
+      "start": 8.5,
+      "end": 12.5,
+      "has_people": false,
+      "note": "Transición hacia comedor moderno Q8"
+    },
+    {
+      "key": "ig_mundo_de_alfombras/DFTtH4ZS5m6",
+      "start": 0.6,
+      "end": 4.0,
+      "has_people": false,
+      "note": "Cierre plano cenital nórdico/botánico Q8 (IG clean)"
+    }
+  ]
+}

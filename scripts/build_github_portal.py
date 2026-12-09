@@ -1,0 +1,737 @@
+#!/usr/bin/env python3
+r"""
+Builds the complete, self-contained, PIN-1410-protected GitHub Pages Production Portal
++ Opus 5.5 Skill v4.0 repository at `c:\Users\alios\Downloads\anatolia-creative-studio\`.
+
+What goes into the GitHub repo (lightweight ~45-65 MB, ZERO multi-GB raw .mp4/.mp3 files):
+  - `docs/index.html`         -> LIVE GitHub Pages Production Hub protected by simple PIN `1410`
+  - `docs/assets/fonts/`      -> All 32 commercial-free `.ttf` benchmark fonts (live previewed!)
+  - `docs/assets/sfx/`        -> All 8 studio `.wav` SFX (playable live in browser!)
+  - `docs/assets/benchmarks/` -> All 48 high-density 16-frame (4x4) global benchmark Reel sheets
+  - `docs/assets/sheets/`     -> Compact 16-frame (4x4) previews of top analyzed unique Anatolia videos
+  - `docs/data/`              -> Clean JSON datasets for the portal & remote Opus 5.5 agents
+  - `skill/anatolia-creative-director/` -> Complete Opus 5.5 Skill v4.0 (SKILL.md + all 12 reference bibles)
+  - `scripts/`                -> All reusable automation scripts (bulk_downloader, extract_frames_16,
+                                 taste_music_installer, query_assets, master_ad_engine, etc.)
+  - `presets/`                -> Executable color_grades.json + transitions_and_motion.json
+  - `README.md`               -> Executive setup guide for Opus 5.5 agents
+"""
+
+import json
+import shutil
+from pathlib import Path
+from PIL import Image
+
+SRC = Path(r"c:\Users\alios\Downloads\anatolia_video_factory")
+REPO = Path(r"c:\Users\alios\Downloads\anatolia-creative-studio")
+DOCS = REPO / "docs"
+ASSETS = DOCS / "assets"
+GLOBAL_SKILL = Path(r"C:\Users\alios\.agents\skills\anatolia-creative-director")
+
+
+def copy_compressed_jpg(src_jpg: Path, dst_jpg: Path, max_w: int = 760, quality: int = 68):
+    dst_jpg.parent.mkdir(parents=True, exist_ok=True)
+    if dst_jpg.exists() and dst_jpg.stat().st_size > 4000:
+        return
+    try:
+        with Image.open(src_jpg) as im:
+            w, h = im.size
+            if w > max_w:
+                nh = int(round(h * (max_w / w)))
+                im = im.resize((max_w, nh), Image.Resampling.LANCZOS)
+            im.convert("RGB").save(dst_jpg, "JPEG", quality=quality, optimize=True)
+    except Exception:
+        shutil.copy2(src_jpg, dst_jpg)
+
+
+def update_skill_v4():
+    skill_dir = SRC / "agent_skill" / "anatolia-creative-director"
+    ref_dir = skill_dir / "references"
+
+    # Rebuild music_library_pro_index.md with ALL 138+ tracks across 12 playlists!
+    mus = json.loads((SRC / "music_library_pro" / "music_catalog.json").read_text(encoding="utf-8"))
+    ml = [
+        f"# Biblioteca Musical PRO de Alto Taste ({len(mus['tracks'])} Canciones en {len(mus['playlists'])} Playlists)",
+        "",
+        "Ubicación local: `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\music_library_pro\\`",
+        "Consulta rápida para Opus 5.5: `py -3.14 scripts/query_assets.py music --min-groove 7.5`",
+        "",
+    ]
+    for pl in mus["playlists"]:
+        trks = [t for t in mus["tracks"] if t["playlist_id"] == pl["id"]]
+        ml.extend([
+            f"## {pl['name']} (`{pl['id']}` — {len(trks)} pistas)",
+            f"- **Marcas referentes:** {pl['brands_ref']} | **Voz en off:** {pl.get('voiceover_fit','')}",
+            f"- **Uso ideal:** {pl['use_for']}",
+            "",
+            "| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |",
+            "| :-: | :--- | :---: | :---: | :---: | :---: | :--- |",
+        ])
+        for i, t in enumerate(trks, 1):
+            ml.append(f"| {i} | `{Path(t['file_path']).name}` | {t['duration']}s | {t['est_bpm']} | {t['groove_score']}/10 | `{t['best_start_sec']}s` | {t['mood_energy']} |")
+        ml.append("")
+    (ref_dir / "music_library_pro_index.md").write_text("\n".join(ml), encoding="utf-8")
+
+    # Write definitive Opus 5.5 SKILL.md v4.0!
+    cat = json.loads((SRC / "analysis" / "catalog.json").read_text(encoding="utf-8"))
+    inv = json.loads((SRC / "inventory.json").read_text(encoding="utf-8"))
+    bm = json.loads((SRC / "brand_references" / "benchmark_teardowns.json").read_text(encoding="utf-8"))
+    uniq_cat = [x for x in cat if not x.get("duplicate_of")]
+
+    skill_v4 = f"""---
+name: anatolia-creative-director
+description: Executive Creative Director, Cross-Video Remix Architect, Anti-Slop Quality Controller, High-Taste Offer Designer, and Voiceover Ad Engineer for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Optimized for Opus 5.5 and frontier creative agents to produce agency-grade Reels, TikToks, and Meta Ads without generic AI slop.
+---
+
+# Anatolia Concept — Executive Creative Director Skill (v4.0 · Opus 5.5 Edition)
+
+> **Scale of Verified Assets Ready for You:**
+> - **{len(inv)} videos downloaded** on disk across 12 FB/IG/TikTok accounts (**{len(uniq_cat)} unique videos frame-analyzed** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
+> - **{len(bm)} Global Benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, Architectural Digest, Aesop) fully deconstructed with **16-frame 4x4 contact sheets**.
+> - **{len(mus['tracks'])} High-Taste Editorial & Commercial Music Tracks** across **{len(mus['playlists'])} playlists** (`music_library_pro/`), measured for BPM, `groove_score`, and `best_start_sec`.
+> - **32 Commercial-Free `.ttf` Fonts**, **8 Studio `.wav` SFX**, **6 Executable FFmpeg Color Grades**, **8 Ad Color Combos**, and **7 Pro Transitions + J-Cut/L-Cut Bridges**.
+
+---
+
+## 1. Zero-Context-Waste Discovery (Run First Before Reading Large JSONs!)
+
+Never load huge catalogs raw into context. Query exact assets in 1 second:
+
+```powershell
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" stats
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --no-text --min-q 8 --no-people --limit 15
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" longshots --min-dur 4.0 --no-people --limit 15
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" music --min-groove 7.5 --limit 15
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" benchmarks --brand zarahome
+```
+
+After querying candidates, **ALWAYS visually inspect their 16-frame (4x4) preview sheets (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or editing a single cut.
+
+---
+
+## 2. Non-Negotiable Quality & Anti-Slop Laws
+
+1. **ZERO AI SLOP:** Read `references/anti_slop_and_transitions_mastery.md`. Ban robotic TTS (`edge-tts` is ONLY for internal timing drafts — use real human or calibrated **ElevenLabs** voiceovers for final ads), ban cliché openers (*"Transforma tu espacio"*, *"Eleva tu hogar"*), ban identical centered captions on every single clip, and ban whoosh spamming.
+2. **NATIVE `1.00x` SMOOTH 30FPS ALWAYS:** NEVER slow `24–30 fps` clips via `setpts` (causes choppy 10fps stutter). Slow motion is ONLY valid on verified `>=50/60 fps` footage.
+3. **DYNAMIC ACCORDION RHYTHM + J-CUTS / L-CUTS:** Combine clips from different videos using the **4 Continuity Locks** (`references/cross_video_remix_grammar.md`): alternate scale (`Wide -> Macro -> Medium -> Wide`), match camera vector, harmonize light/grade across FB+IG+TikTok, and lead cuts with **J-Cut audio bridges (`0.35–0.55s`)**.
+4. **STRICT PEOPLE POLICY (ZERO EXCEPTIONS):**
+   - **`PEOPLE_OK` (Bolivia):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Anatolia Bolivia IG mirrors).
+   - **`NO_PEOPLE` (External/Peru):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`. ONLY use segments verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE`.
+5. **HIGH-TASTE OFFERS & VOICEOVER DUCKING:** Mix voiceover at `-14 LUFS` with `sidechaincompress` ducking music `-12 dB` automatically (`master_ad_engine.py`). On screen, show ONLY 2–4 kinetic power words synced to spoken beats + 1 of our 4 Luxury Offer Cards (*Jaipur Clean Sale*, *Ruggable Terracotta*, *McGee Urgency*, *Zara Holiday Gold*).
+6. **MANDATORY VISUAL QA:** Before presenting any rendered video to the user, extract 4 frames and inspect them via `read_file` to verify crisp typography readability, bright unobstructed rugs, and zero policy violations.
+
+---
+
+## 3. Complete Reference Bibles (`references/`)
+
+| File | Purpose for Opus 5.5 Agents |
+| :--- | :--- |
+| `references/anti_slop_and_transitions_mastery.md` | 8 Deadly Sins of AI Slop, J-Cut/L-Cut audio bridges, visual transition matrix, 5-step Opus 5.5 workflow. |
+| `references/cross_video_remix_grammar.md` | Native 30fps smoothness laws, FB+IG+TikTok optical harmonization, 4 Continuity Locks, 6 remix blueprints. |
+| `references/taste_and_rhythm_bible.md` | 7-dimension High-Taste vs Amateur checklist, 5 dynamic pacing curves, music blacklist. |
+| `references/voiceover_and_offer_playbook.md` | Exact VO word budgets (`15s/22s/30s`), 4 Voice Personas, ElevenLabs params, ducking spec, 8 Bolivia VO+Offer scripts. |
+| `references/ad_blueprints_teardown.md` | Director-level 16-frame teardown of all **{len(bm)} Global Benchmark Reels**. |
+| `references/music_library_pro_index.md` | Full index of all **{len(mus['tracks'])} High-Taste Music Tracks** across 12 playlists. |
+| `references/forensic_audio_music_analysis.md` | Empirical BPM, spectral warmth (Hz), speech %, and real transcripts of global luxury Reels. |
+| `references/offer_typography_recipes.md` | Pixel-exact 9:16 layouts & `.ttf` font pairings for all 5 Offer/Cover Systems. |
+| `references/color_and_grading_palettes.md` | 6 FFmpeg Color Grading filters + 8 curated multi-color ad palettes. |
+| `references/camera_openings_and_transitions.md` | 12 proven 0–2s camera openings + 8 approved transitions. |
+| `references/social_benchmarks.md` | Verified live Instagram & Web reference URLs across 11 global brands. |
+| `references/brand_tokens.json` | Machine-readable JSON of all extracted global brand design tokens. |
+"""
+    (skill_dir / "SKILL.md").write_text(skill_v4, encoding="utf-8")
+
+    # Sync globally to C:\Users\alios\.agents\skills\anatolia-creative-director
+    if GLOBAL_SKILL.exists():
+        shutil.rmtree(GLOBAL_SKILL)
+    shutil.copytree(skill_dir, GLOBAL_SKILL)
+    print(f"[SKILL v4.0 SYNCED GLOBALLY] -> {GLOBAL_SKILL}")
+
+
+def build_repo():
+    REPO.mkdir(parents=True, exist_ok=True)
+    DOCS.mkdir(parents=True, exist_ok=True)
+    (ASSETS / "fonts").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "sfx").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "benchmarks").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "sheets").mkdir(parents=True, exist_ok=True)
+    (DOCS / "data").mkdir(parents=True, exist_ok=True)
+
+    # 1) Copy Skill v4.0, Scripts, Presets, Recipes, Fonts, SFX
+    for sub_src, sub_dst in [
+        (SRC / "agent_skill" / "anatolia-creative-director", REPO / "skill" / "anatolia-creative-director"),
+        (SRC / "scripts", REPO / "scripts"),
+        (SRC / "brand_references" / "presets", REPO / "presets"),
+        (SRC / "recipes", REPO / "recipes"),
+        (SRC / "brand_references" / "fonts", ASSETS / "fonts"),
+        (SRC / "brand_references" / "sfx", ASSETS / "sfx"),
+    ]:
+        if sub_dst.exists():
+            shutil.rmtree(sub_dst)
+        if sub_src.exists():
+            shutil.copytree(sub_src, sub_dst)
+
+    # 2) Copy ALL 48 Global Benchmark 16-frame contact sheets (compressed clean ~70KB each)
+    bm_list = json.loads((SRC / "brand_references" / "benchmark_teardowns.json").read_text(encoding="utf-8"))
+    bm_web = []
+    for t in bm_list:
+        sp = Path(t["sheet_path"])
+        rel = f"assets/benchmarks/{sp.name}"
+        if sp.exists():
+            copy_compressed_jpg(sp, DOCS / rel, max_w=760, quality=70)
+        bm_web.append({
+            "key": t["key"], "brand": t["brand"], "url": t["url"],
+            "archetype": t["ad_archetype"], "dur": t["duration"],
+            "shots": t["num_shots"], "avg": t["avg_shot_sec"],
+            "opening": t["camera_opening_0_2s"],
+            "moves": t.get("camera_movements") or [],
+            "trans": t.get("transitions_detected") or [],
+            "grade": t["lighting_and_color_grade"],
+            "text": t["text_and_offer_design"],
+            "why": t["why_it_works"],
+            "adapt": t["anatolia_adaptation_recipe"],
+            "sheet": rel,
+        })
+
+    # 3) Copy compact 16-frame (4x4) previews for ALL unique analyzed videos (keeps repo ~45-60MB total!)
+    cat = json.loads((SRC / "analysis" / "catalog.json").read_text(encoding="utf-8"))
+    inv = json.loads((SRC / "inventory.json").read_text(encoding="utf-8"))
+    inv_by_key = {x["key"]: x for x in inv}
+    uniq_cat = [x for x in cat if not x.get("duplicate_of")]
+
+    vid_web = []
+    for it in uniq_cat:
+        # Prefer new 16-frame 4x4 sheet if generated, fallback to 9-frame sheet
+        s16 = SRC / "contact_sheets_16" / it["account"] / f"{it['id']}.jpg"
+        src_sheet = s16 if s16.exists() else Path(it["sheet_path"])
+        rel = f"assets/sheets/{it['account']}__{it['id']}.jpg"
+        if src_sheet.exists():
+            copy_compressed_jpg(src_sheet, DOCS / rel, max_w=700, quality=64)
+        safe_segs = [s for s in (it.get("usable_segments") or []) if it["people_allowed"] or not s.get("has_people")]
+        vid_web.append({
+            "key": it["key"], "acc": it["account"], "pol": it["policy_status"],
+            "cat": it["primary_category"], "q": it.get("visual_quality", 0), "h": it.get("hook_potential", 0),
+            "dur": it.get("duration", 0), "txt": bool(it.get("burned_in_text")),
+            "styles": it.get("rug_styles") or [], "colors": it.get("dominant_colors") or [],
+            "motion": it.get("camera_motion", ""), "sum": it.get("summary_es", ""),
+            "segs": safe_segs, "sheet": rel, "f16": s16.exists(),
+        })
+
+    # 4) Music catalog (138+ high-taste tracks across 12 playlists)
+    mus = json.loads((SRC / "music_library_pro" / "music_catalog.json").read_text(encoding="utf-8"))
+    mus_web = {
+        "playlists": mus["playlists"],
+        "tracks": [
+            {
+                "pl": t["playlist_id"], "pln": t["playlist_name"], "title": t["title"],
+                "url": t["url"], "dur": t["duration"], "bpm": t.get("est_bpm", 100),
+                "groove": t.get("groove_score", 5), "start": t.get("best_start_sec", 15),
+                "energy": t.get("mood_energy", ""), "file": Path(t["file_path"]).name,
+            }
+            for t in mus["tracks"]
+        ],
+    }
+
+    presets = json.loads((SRC / "brand_references" / "presets" / "color_grades.json").read_text(encoding="utf-8"))
+    trans = json.loads((SRC / "brand_references" / "presets" / "transitions_and_motion.json").read_text(encoding="utf-8"))
+    dna = json.loads((SRC / "brand_references" / "brand_dna_master.json").read_text(encoding="utf-8"))
+    sfx_files = sorted(p.name for p in (ASSETS / "sfx").glob("*.wav"))
+    skill_md = (REPO / "skill" / "anatolia-creative-director" / "SKILL.md").read_text(encoding="utf-8")
+    vo_md = (REPO / "skill" / "anatolia-creative-director" / "references" / "voiceover_and_offer_playbook.md").read_text(encoding="utf-8")
+    antislop_md = (REPO / "skill" / "anatolia-creative-director" / "references" / "anti_slop_and_transitions_mastery.md").read_text(encoding="utf-8")
+
+    # Save clean data JSONs into docs/data/ so the portal loads asynchronously and fast!
+    (DOCS / "data" / "videos.json").write_text(json.dumps(vid_web, ensure_ascii=False), encoding="utf-8")
+    (DOCS / "data" / "benchmarks.json").write_text(json.dumps(bm_web, ensure_ascii=False), encoding="utf-8")
+    (DOCS / "data" / "music.json").write_text(json.dumps(mus_web, ensure_ascii=False), encoding="utf-8")
+    (DOCS / "data" / "presets.json").write_text(json.dumps({
+        "grades": presets["color_grades"],
+        "combos": presets["color_combinations_for_ads"],
+        "transitions": trans,
+        "brands": dna["brands"],
+        "sfx": sfx_files,
+        "stats": {
+            "total_disk_videos": len(inv),
+            "unique_analyzed": len(vid_web),
+            "benchmarks": len(bm_web),
+            "music_tracks": len(mus_web["tracks"]),
+            "music_playlists": len(mus_web["playlists"]),
+            "fonts": len(list((ASSETS / "fonts").glob("*.ttf"))),
+            "sfx": len(sfx_files),
+        },
+        "docs": {
+            "skill_md": skill_md,
+            "vo_md": vo_md,
+            "antislop_md": antislop_md,
+        },
+    }, ensure_ascii=False), encoding="utf-8")
+
+    # 5) Build luxury PIN-1410 Protected Single-Page Production Portal (`docs/index.html`)
+    font_css = "".join(
+        f"@font-face {{ font-family:'{f.stem}'; src:url('assets/fonts/{f.name}') format('truetype'); font-display:swap; }}"
+        for f in sorted((ASSETS / "fonts").glob("*.ttf"))
+    )
+
+    index_html = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub</title>
+<style>
+  {font_css}
+  :root {{ --bg:#0b0c10; --card:#14161e; --card2:#1a1d27; --border:#262a38; --text:#eef0f6; --muted:#9aa0b4; --gold:#d4af68; --terracotta:#934b32; }}
+  * {{ box-sizing:border-box; }}
+  body {{ margin:0; font-family:'Inter-Regular',system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }}
+  /* PIN Gate */
+  #gate {{ position:fixed; inset:0; z-index:9999; background:radial-gradient(circle at 50% 35%, #1d1a16, #090a0d 80%); display:flex; align-items:center; justify-content:center; padding:24px; }}
+  .gbox {{ width:100%; max-width:400px; background:rgba(20,22,30,.92); border:1px solid rgba(212,175,104,.35); padding:38px 32px; text-align:center; backdrop-filter:blur(12px); }}
+  .gbox .ey {{ font-family:'Jost-Light',sans-serif; font-size:11px; letter-spacing:.32em; color:var(--gold); text-transform:uppercase; }}
+  .gbox h1 {{ font-family:'CormorantGaramond-SemiBold',serif; font-size:38px; margin:10px 0 6px; color:#fff; font-weight:600; }}
+  .gbox p {{ color:var(--muted); font-size:13px; margin:0 0 22px; }}
+  .gbox input {{ width:100%; padding:14px; text-align:center; font-family:'SpaceMono-Bold',monospace; font-size:24px; letter-spacing:.45em; background:#0b0c10; color:#fff; border:1px solid var(--border); outline:none; margin-bottom:14px; }}
+  .gbox input:focus {{ border-color:var(--gold); }}
+  .gbox button {{ width:100%; padding:13px; background:var(--gold); color:#0b0c10; border:none; font-family:'Jost-SemiBold',sans-serif; font-size:13px; letter-spacing:.2em; text-transform:uppercase; cursor:pointer; }}
+  .gbox button:hover {{ filter:brightness(1.08); }}
+  .gerr {{ color:#f87171; font-size:12px; min-height:18px; margin-top:10px; }}
+  /* App Shell */
+  #app {{ display:none; max-width:1540px; margin:0 auto; padding:20px 24px 60px; }}
+  header {{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:18px; }}
+  .brand h1 {{ font-family:'CormorantGaramond-SemiBold',serif; font-size:34px; margin:0; color:var(--gold); }}
+  .brand .sub {{ color:var(--muted); font-size:13px; margin-top:3px; }}
+  .kpis {{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px; }}
+  .kpi {{ background:var(--card); border:1px solid var(--border); padding:10px 16px; flex:1; min-width:150px; }}
+  .kpi b {{ display:block; font-family:'Jost-SemiBold',sans-serif; font-size:24px; color:#fff; }}
+  .kpi span {{ font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }}
+  .tabs {{ display:flex; flex-wrap:wrap; gap:6px; position:sticky; top:0; z-index:30; background:rgba(11,12,16,.95); backdrop-filter:blur(10px); padding:10px 0; border-bottom:1px solid var(--border); margin-bottom:18px; }}
+  .tab {{ background:var(--card); color:#cbd5e1; border:1px solid var(--border); padding:9px 15px; cursor:pointer; font-family:'Jost-Medium',sans-serif; font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; }}
+  .tab.active {{ background:var(--gold); color:#0b0c10; border-color:var(--gold); font-weight:700; }}
+  .panel {{ display:none; }}
+  .panel.active {{ display:block; }}
+  .bar {{ display:flex; flex-wrap:wrap; gap:8px; background:var(--card); padding:12px; border:1px solid var(--border); margin-bottom:16px; align-items:center; }}
+  select, input.flt {{ background:#0b0c10; color:#fff; border:1px solid var(--border); padding:8px 10px; font-size:13px; }}
+  .grid {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(370px, 1fr)); gap:16px; }}
+  .grid-wide {{ display:grid; grid-template-columns:repeat(auto-fill, minmax(460px, 1fr)); gap:18px; }}
+  .card {{ background:var(--card); border:1px solid var(--border); overflow:hidden; display:flex; flex-direction:column; }}
+  .card img {{ width:100%; display:block; cursor:zoom-in; background:#000; }}
+  .cbody {{ padding:13px; font-size:12.5px; display:flex; flex-direction:column; gap:7px; line-height:1.42; }}
+  .tag {{ font-family:'SpaceMono-Regular',monospace; font-size:10.5px; background:#0d0f16; color:#a5b4fc; padding:3px 7px; display:inline-block; margin:2px 4px 2px 0; }}
+  .b {{ padding:2px 8px; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; display:inline-block; }}
+  .b-full {{ background:#1d4ed8; color:#dbeafe; }}
+  .b-clean {{ background:#15803d; color:#dcfce7; }}
+  .b-trim {{ background:#a16207; color:#fef9c3; }}
+  .b-block {{ background:#b91c1c; color:#fee2e2; }}
+  .b-gold {{ background:#27241b; color:var(--gold); border:1px solid rgba(212,175,104,.35); }}
+  .segs {{ background:#0b0c10; padding:8px; font-size:11.5px; color:#cbd5e1; border-left:2px solid var(--gold); }}
+  .offer-grid {{ display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:24px; }}
+  .offer-prev {{ height:245px; padding:18px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; position:relative; }}
+  .combo-bar {{ display:flex; height:50px; }}
+  .combo-bar div {{ flex:1; display:flex; align-items:flex-end; justify-content:center; padding-bottom:4px; font-family:'SpaceMono-Regular',monospace; font-size:10px; text-shadow:0 1px 2px #000; }}
+  pre.doc {{ background:#0d0f16; border:1px solid var(--border); padding:18px; overflow:auto; font-family:'SpaceMono-Regular',monospace; font-size:12px; line-height:1.55; color:#dce2f0; white-space:pre-wrap; max-height:72vh; }}
+  a.lnk {{ color:var(--gold); text-decoration:none; font-weight:600; }}
+  a.lnk:hover {{ text-decoration:underline; }}
+  audio {{ width:100%; height:34px; }}
+  .lockbtn {{ background:transparent; color:var(--muted); border:1px solid var(--border); padding:7px 12px; cursor:pointer; font-size:12px; }}
+  .lockbtn:hover {{ color:#fff; border-color:var(--gold); }}
+  /* Lightbox */
+  #lb {{ position:fixed; inset:0; z-index:9998; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; padding:20px; cursor:zoom-out; }}
+  #lb img {{ max-width:95vw; max-height:94vh; border:1px solid var(--gold); }}
+</style>
+</head>
+<body>
+<div id="gate">
+  <div class="gbox">
+    <div class="ey">Anatolia Concept · Bolivia</div>
+    <h1>Creative Studio</h1>
+    <p>Ingresa la clave de acceso para abrir la biblioteca visual, los 48 Reels mundiales, 138 músicas PRO y el Skill Opus 5.5.</p>
+    <input id="pinIn" type="password" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off" />
+    <button id="pinBtn">Entrar al Studio</button>
+    <div class="gerr" id="pinErr"></div>
+  </div>
+</div>
+
+<div id="lb" onclick="this.style.display='none'"><img id="lbImg" src="" alt="Preview" /></div>
+
+<div id="app">
+  <header>
+    <div class="brand">
+      <h1>Anatolia Creative Studio <span style="font-size:18px;color:#fff;font-family:'SpaceMono-Regular',monospace;">v4.0 · OPUS 5.5</span></h1>
+      <div class="sub">Biblioteca 16-fotogramas (4x4) &middot; 48 Reels Mundiales &middot; 138 Músicas PRO &middot; 32 Fuentes &middot; Skill Maestro Anti-Slop</div>
+    </div>
+    <button class="lockbtn" onclick="lockApp()">🔒 Bloquear</button>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="tabs">
+    <button class="tab active" data-t="pVideos">🎬 Videos Analizados (16f)</button>
+    <button class="tab" data-t="pBench">🌍 48 Reels Mundiales (16f)</button>
+    <button class="tab" data-t="pMusic">🎵 138 Músicas PRO (12 Playlists)</button>
+    <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
+    <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
+    <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.0</button>
+  </div>
+
+  <!-- TAB 1: VIDEOS -->
+  <section id="pVideos" class="panel active">
+    <div class="bar">
+      <select id="vAcc"><option value="">Todas las cuentas</option></select>
+      <select id="vPol">
+        <option value="">Todas las políticas</option>
+        <option value="USABLE_FULL">FB/TT Bolivia — Personas SÍ</option>
+        <option value="USABLE_CLEAN_NO_PEOPLE">IG/Perú — 100% Sin Personas</option>
+        <option value="USABLE_TRIM_ONLY_NO_PEOPLE">IG/Perú — Tramos Limpios</option>
+        <option value="BLOCKED_HAS_PEOPLE">Bloqueado (Personas)</option>
+      </select>
+      <select id="vCat"><option value="">Todas las categorías</option></select>
+      <select id="vTxt">
+        <option value="">Texto: Todos</option>
+        <option value="no">Sin texto quemado (B-roll puro)</option>
+        <option value="yes">Con texto quemado</option>
+      </select>
+      <select id="vQ">
+        <option value="0">Calidad: Todas</option>
+        <option value="8">Top Q &ge; 8</option>
+        <option value="7">Q &ge; 7</option>
+      </select>
+      <input class="flt" id="vSearch" placeholder="Buscar estilo, color, resumen..." size="24" />
+      <span id="vCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div class="grid" id="vGrid"></div>
+    <div style="text-align:center;margin-top:18px;">
+      <button id="vMore" class="tab" style="display:none;">Cargar más videos...</button>
+    </div>
+  </section>
+
+  <!-- TAB 2: BENCHMARKS -->
+  <section id="pBench" class="panel">
+    <div class="bar">
+      <select id="bBrand"><option value="">Todas las marcas referentes</option></select>
+      <input class="flt" id="bSearch" placeholder="Buscar apertura, transición, oferta, estilo..." size="30" />
+      <span id="bCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div class="grid-wide" id="bGrid"></div>
+  </section>
+
+  <!-- TAB 3: MUSIC -->
+  <section id="pMusic" class="panel">
+    <div class="bar">
+      <select id="mPl"><option value="">Todas las 12 playlists PRO</option></select>
+      <select id="mGroove">
+        <option value="0">Groove: Todos</option>
+        <option value="7">Groove Top &ge; 7</option>
+        <option value="5">Groove &ge; 5</option>
+      </select>
+      <input class="flt" id="mSearch" placeholder="Buscar título, BPM, estilo..." size="26" />
+      <span id="mCnt" style="margin-left:auto;color:var(--gold);font-weight:700;"></span>
+    </div>
+    <div id="mDesc" style="color:var(--muted);font-size:13px;margin-bottom:14px;"></div>
+    <div class="grid" id="mGrid"></div>
+  </section>
+
+  <!-- TAB 4: OFFERS, FONTS, COLOR & SFX -->
+  <section id="pDesign" class="panel">
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">Los 5 Sistemas Maestros de Ofertas (Preview Vivo con tus 32 .TTF)</h2>
+    <div class="offer-grid">
+      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 40%,#3a231b,#0e0d0c 85%);">
+        <div style="font-family:'Jost-Light';font-size:12px;letter-spacing:.28em;color:#fff;">ANATOLIA CONCEPT</div>
+        <div style="font-family:'Jost-Bold';font-size:58px;letter-spacing:.08em;color:#fff;margin:6px 0;">SALE</div>
+        <div style="font-family:'Manrope-Bold';font-size:11px;letter-spacing:.16em;color:#f6f4ef;">500+ ALFOMBRAS TURCAS &nbsp;|&nbsp; HASTA 50% OFF</div>
+      </div><div class="cbody"><b>1. Jaipur Rugs — Luxury Badge-Free SALE</b><span class="tag">Jost-Bold + Manrope-Bold</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:linear-gradient(155deg,#2a241f,#1a1817);">
+        <div style="font-family:'PlayfairDisplay-RegularItalic';font-size:22px;color:#f6f4ef;">Presentando</div>
+        <div style="font-family:'Manrope-ExtraBold';font-size:10.5px;letter-spacing:.22em;color:#ebe8dd;margin:4px 0;">FÁCIL LIMPIEZA · HIPOALERGÉNICA</div>
+        <div style="font-family:'PlayfairDisplay-Bold';font-size:40px;color:#fff;">SEDA TURCA</div>
+        <div style="margin-top:12px;background:#934b32;color:#fff;font-family:'Manrope-Bold';font-size:11px;letter-spacing:.12em;padding:6px 14px;">2+ ALFOMBRAS · 20% OFF</div>
+      </div><div class="cbody"><b>2. Ruggable — High-CTR Performance Stack</b><span class="tag">PlayfairDisplay + Manrope</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:linear-gradient(160deg,#4b3d33,#23221e);">
+        <div style="font-family:'SpaceMono-Regular';font-size:12px;letter-spacing:.14em;color:#eceae2;">[ Historia 01 ]</div>
+        <div style="font-family:'CormorantGaramond-SemiBold';font-size:40px;color:#fff;margin:8px 0 4px;">Navidad en Casa</div>
+        <div style="font-family:'CormorantGaramond-RegularItalic';font-size:18px;color:#eceae2;">( Santa Cruz · Cochabamba · La Paz )</div>
+      </div><div class="cbody"><b>3. Zara Home — Editorial Story Lockup</b><span class="tag">SpaceMono + CormorantGaramond</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 45%,#2b241d,#121110 85%);">
+        <div style="font-family:'Jost-Regular';font-size:10px;letter-spacing:.32em;color:#fcfaee;position:absolute;top:16px;">ANATOLIA CONCEPT</div>
+        <div style="font-family:'CormorantGaramond-SemiBoldItalic';font-size:56px;color:#d4af68;">ESENCIA</div>
+        <div style="font-family:'Jost-Light';font-size:10px;letter-spacing:.24em;color:#aca69f;margin-top:6px;">COLECCIÓN MÁRMOL &amp; ORO</div>
+      </div><div class="cbody"><b>4. Nordic Knots + RH — Quiet Luxury Gold</b><span class="tag">CormorantGaramond-SemiBoldItalic</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#8e0000;">
+        <div style="font-family:'SpaceMono-Bold';font-size:11px;letter-spacing:.16em;color:#fdeee3;">CAPÍTULO 03 · OFICIO</div>
+        <div style="font-family:'Jost-SemiBold';font-size:32px;letter-spacing:.06em;color:#fff;margin:8px 0;">HECHO A MEDIDA</div>
+        <div style="font-family:'Inter-SemiBold';font-size:12.5px;color:#f2ca56;margin-top:12px;">“Cada curva se corta y remalla a mano.”</div>
+      </div><div class="cbody"><b>5. cc-tapis + Nanimarquina — Arte &amp; Cine</b><span class="tag">SpaceMono + Jost + #F2CA56</span></div></div>
+    </div>
+
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">8 Combinaciones de Color &amp; 6 Perfiles FFmpeg Color Grading</h2>
+    <div class="grid" id="cCombos"></div>
+    <div class="grid" id="cGrades" style="margin-top:14px;"></div>
+
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);margin-top:26px;">8 Sonidos SFX de Estudio (Escuchar en Vivo)</h2>
+    <div class="grid" id="cSfx"></div>
+  </section>
+
+  <!-- TAB 5: TRANSITIONS & ANTI-SLOP -->
+  <section id="pTrans" class="panel">
+    <div class="grid" id="tGrid" style="margin-bottom:20px;"></div>
+    <pre class="doc" id="docAntiSlop"></pre>
+  </section>
+
+  <!-- TAB 6: VOICEOVER & SCRIPTS -->
+  <section id="pVoice" class="panel">
+    <pre class="doc" id="docVoice"></pre>
+  </section>
+
+  <!-- TAB 7: OPUS 5.5 SKILL -->
+  <section id="pSkill" class="panel">
+    <div class="bar">
+      <span style="color:#cbd5e1;font-size:13px;">Skill maestro v4.0 optimizado para <b>Opus 5.5</b> (también instalado globalmente en <code>C:\\Users\\alios\\.agents\\skills\\anatolia-creative-director</code>).</span>
+      <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
+    </div>
+    <pre class="doc" id="docSkill"></pre>
+  </section>
+</div>
+
+<script>
+const ACCESS_KEY = "1410";
+const gate = document.getElementById('gate');
+const app = document.getElementById('app');
+const pinIn = document.getElementById('pinIn');
+const pinErr = document.getElementById('pinErr');
+
+function unlock() {{
+  sessionStorage.setItem('anatolia_pin_ok', '1');
+  gate.style.display = 'none';
+  app.style.display = 'block';
+  bootApp();
+}}
+function lockApp() {{
+  sessionStorage.removeItem('anatolia_pin_ok');
+  location.reload();
+}}
+function tryPin() {{
+  if (pinIn.value.trim() === ACCESS_KEY) {{
+    pinErr.textContent = '';
+    unlock();
+  }} else {{
+    pinErr.textContent = 'Clave incorrecta. Intenta de nuevo.';
+    pinIn.value = '';
+    pinIn.focus();
+  }}
+}}
+document.getElementById('pinBtn').onclick = tryPin;
+pinIn.onkeydown = e => {{ if (e.key === 'Enter') tryPin(); }};
+if (sessionStorage.getItem('anatolia_pin_ok') === '1') unlock(); else pinIn.focus();
+
+// Tabs
+document.querySelectorAll('.tab[data-t]').forEach(btn => {{
+  btn.onclick = () => {{
+    document.querySelectorAll('.tab[data-t]').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.t).classList.add('active');
+  }};
+}});
+
+function zoom(src) {{
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lb').style.display = 'flex';
+}}
+
+let booted = false;
+let VIDEOS = [], BENCH = [], MUSIC = null, PRESETS = null;
+let vFiltered = [], vShown = 60;
+
+async function bootApp() {{
+  if (booted) return;
+  booted = true;
+  const [v, b, m, p] = await Promise.all([
+    fetch('data/videos.json').then(r => r.json()),
+    fetch('data/benchmarks.json').then(r => r.json()),
+    fetch('data/music.json').then(r => r.json()),
+    fetch('data/presets.json').then(r => r.json()),
+  ]);
+  VIDEOS = v; BENCH = b; MUSIC = m; PRESETS = p;
+
+  const s = p.stats;
+  document.getElementById('kpis').innerHTML = [
+    [s.total_disk_videos, 'Videos Descargados'],
+    [s.unique_analyzed, 'Únicos Analizados (16f)'],
+    [s.benchmarks, 'Reels Mundiales (16f)'],
+    [s.music_tracks, 'Músicas PRO (12 Playlists)'],
+    [s.fonts, 'Fuentes .TTF Lujo'],
+    [s.sfx, 'SFX de Estudio .WAV'],
+  ].map(([n, l]) => `<div class="kpi"><b>${{n}}</b><span>${{l}}</span></div>`).join('');
+
+  // Populate Video filters
+  [...new Set(VIDEOS.map(x => x.acc))].sort().forEach(a => vAcc.innerHTML += `<option value="${{a}}">${{a}}</option>`);
+  [...new Set(VIDEOS.map(x => x.cat))].sort().forEach(c => vCat.innerHTML += `<option value="${{c}}">${{c}}</option>`);
+  [vAcc, vPol, vCat, vTxt, vQ].forEach(el => el.onchange = () => {{ vShown = 60; renderVideos(); }});
+  vSearch.oninput = () => {{ vShown = 60; renderVideos(); }};
+  vMore.onclick = () => {{ vShown += 60; renderVideos(true); }};
+  renderVideos();
+
+  // Populate Benchmarks
+  [...new Set(BENCH.map(x => x.brand))].sort().forEach(br => bBrand.innerHTML += `<option value="${{br}}">${{br.toUpperCase()}}</option>`);
+  bBrand.onchange = renderBench;
+  bSearch.oninput = renderBench;
+  renderBench();
+
+  // Populate Music
+  MUSIC.playlists.forEach(pl => mPl.innerHTML += `<option value="${{pl.id}}">${{pl.name}} (${{pl.brands_ref}})</option>`);
+  mPl.onchange = renderMusic;
+  mGroove.onchange = renderMusic;
+  mSearch.oninput = renderMusic;
+  renderMusic();
+
+  // Design tab
+  cCombos.innerHTML = p.combos.map(c => `
+    <div class="card">
+      <div class="combo-bar">
+        <div style="background:${{c.bg}};color:#fff">${{c.bg}}</div>
+        <div style="background:${{c.card}};color:#fff">${{c.card}}</div>
+        <div style="background:${{c.text}};color:#111">${{c.text}}</div>
+        <div style="background:${{c.accent}};color:#fff">${{c.accent}}</div>
+      </div>
+      <div class="cbody"><b>${{c.name}}</b> <span class="b b-gold">${{c.ref}}</span><span style="color:var(--muted)">${{c.use}}</span></div>
+    </div>
+  `).join('');
+
+  cGrades.innerHTML = Object.entries(p.grades).map(([k, g]) => `
+    <div class="card"><div class="cbody">
+      <div><span class="tag">--grade ${{k}}</span> <span class="b b-gold">${{g.brand_ref}}</span></div>
+      <div>${{g.mood}}</div>
+      <div style="font-family:'SpaceMono-Regular';font-size:10.5px;color:var(--muted);word-break:break-all;">${{g.ffmpeg_vf}}</div>
+    </div></div>
+  `).join('');
+
+  cSfx.innerHTML = p.sfx.map(f => `
+    <div class="card"><div class="cbody">
+      <span class="tag">${{f}}</span>
+      <audio controls preload="none" src="assets/sfx/${{f}}"></audio>
+    </div></div>
+  `).join('');
+
+  // Transitions tab
+  const trCards = [
+    ...Object.values(p.transitions.audio_bridges).map(a => `<div class="card"><div class="cbody"><span class="b b-gold">PUENTE DE AUDIO</span><b>${{a.name}}</b><div>${{a.why}}</div><div style="color:var(--muted)"><b>Cuándo:</b> ${{a.when_to_use}}</div></div></div>`),
+    ...p.transitions.visual_transitions.map(t => `<div class="card"><div class="cbody"><span class="tag">${{t.id}} (${{t.duration_sec}}s)</span><b>${{t.name}}</b><div>${{t.rule}}</div><div style="color:var(--muted)"><b>Cuándo:</b> ${{t.when}}</div></div></div>`),
+  ];
+  tGrid.innerHTML = trCards.join('');
+  docAntiSlop.textContent = p.docs.antislop_md;
+  docVoice.textContent = p.docs.vo_md;
+  docSkill.textContent = p.docs.skill_md;
+}}
+
+function polTag(p) {{
+  if (p==='USABLE_FULL') return '<span class="b b-full">Bolivia · Personas SÍ</span>';
+  if (p==='USABLE_CLEAN_NO_PEOPLE') return '<span class="b b-clean">IG/Perú · 100% Limpio</span>';
+  if (p==='USABLE_TRIM_ONLY_NO_PEOPLE') return '<span class="b b-trim">IG/Perú · Solo Tramos</span>';
+  return '<span class="b b-block">Bloqueado</span>';
+}}
+
+function renderVideos() {{
+  const acc = vAcc.value, pol = vPol.value, cat = vCat.value, txt = vTxt.value, mq = +vQ.value, q = vSearch.value.toLowerCase();
+  vFiltered = VIDEOS.filter(x =>
+    (!acc || x.acc===acc) && (!pol || x.pol===pol) && (!cat || x.cat===cat) &&
+    (!txt || (txt==='no' ? !x.txt : x.txt)) && (x.q >= mq) &&
+    (!q || (x.sum+' '+x.styles.join(' ')+' '+x.colors.join(' ')+' '+x.key).toLowerCase().includes(q))
+  );
+  vCnt.textContent = `${{vFiltered.length}} videos`;
+  const slice = vFiltered.slice(0, vShown);
+  vGrid.innerHTML = slice.map(x => `
+    <div class="card">
+      <img loading="lazy" src="${{x.sheet}}" alt="${{x.key}}" onclick="zoom('${{x.sheet}}')" />
+      <div class="cbody">
+        <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+          <b style="font-family:'SpaceMono-Regular';font-size:11.5px;color:#fff;">${{x.key}}</b>
+          <span style="color:var(--muted);font-size:11.5px;">Q:${{x.q}} · H:${{x.h}} · ${{x.dur}}s ${{x.f16?'· 16f':''}}</span>
+        </div>
+        <div>${{polTag(x.pol)}} <span class="tag">${{x.cat}}</span> ${{x.txt?'<span class="tag">TXT</span>':'<span class="b b-clean">B-ROLL LIMPIO</span>'}}</div>
+        <div>${{x.sum}}</div>
+        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${{x.styles.join(', ')}} · <b>Colores:</b> ${{x.colors.join(', ')}}</div>
+        <div class="segs">${{x.segs.length ? x.segs.map(s => `${{s.start}}s–${{s.end}}s (${{s.has_people?'Personas OK':'Limpio'}}): ${{s.desc}}`).join('<br/>') : 'Sin tramos limpios'}}</div>
+      </div>
+    </div>
+  `).join('');
+  vMore.style.display = vFiltered.length > vShown ? 'inline-block' : 'none';
+}}
+
+function renderBench() {{
+  const br = bBrand.value, q = bSearch.value.toLowerCase();
+  const list = BENCH.filter(x => (!br || x.brand===br) && (!q || JSON.stringify(x).toLowerCase().includes(q)));
+  bCnt.textContent = `${{list.length}} Reels mundiales`;
+  bGrid.innerHTML = list.map(t => `
+    <div class="card">
+      <img loading="lazy" src="${{t.sheet}}" alt="${{t.key}}" onclick="zoom('${{t.sheet}}')" />
+      <div class="cbody">
+        <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+          <b style="color:#fff;">${{t.brand.toUpperCase()}} · ${{t.archetype}}</b>
+          <span class="b b-gold">${{t.dur}}s · ${{t.shots}} planos (${{t.avg}}s/corte)</span>
+        </div>
+        <div><b>Apertura 0–2s:</b> ${{t.opening}}</div>
+        <div><b>Transiciones:</b> ${{t.trans.join(' · ')}}</div>
+        <div><b>Luz &amp; Color:</b> ${{t.grade}}</div>
+        <div><b>Texto / Oferta:</b> ${{t.text}}</div>
+        <div class="segs"><b>Adaptación Anatolia:</b> ${{t.adapt}}</div>
+        <a class="lnk" href="${{t.url}}" target="_blank">Abrir Reel original en Instagram &rarr;</a>
+      </div>
+    </div>
+  `).join('');
+}}
+
+function renderMusic() {{
+  const pl = mPl.value, mg = +mGroove.value, q = mSearch.value.toLowerCase();
+  const pObj = MUSIC.playlists.find(x => x.id === pl);
+  mDesc.textContent = pObj ? `${{pObj.use_for}} · Voz en off: ${{pObj.voiceover_fit || 'Apta con ducking'}}` : `Catálogo completo de ${{MUSIC.tracks.length}} pistas PRO instaladas localmente en music_library_pro/.`;
+  const list = MUSIC.tracks.filter(t => (!pl || t.pl===pl) && (t.groove >= mg) && (!q || (t.title+' '+t.pln+' '+t.file).toLowerCase().includes(q)));
+  mCnt.textContent = `${{list.length}} canciones`;
+  mGrid.innerHTML = list.map(t => `
+    <div class="card"><div class="cbody">
+      <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
+        <b style="color:#fff;">${{t.title.slice(0,58)}}</b>
+        <span class="b b-gold">BPM~${{t.bpm}} · G:${{t.groove}}</span>
+      </div>
+      <div style="color:var(--muted);font-size:11.5px;">${{t.pln}} · ${{t.dur}}s · mejor inicio: <b style="color:var(--gold);">${{t.start}}s</b> · ${{t.energy}}</div>
+      <div class="tag">${{t.file}}</div>
+      <a class="lnk" href="${{t.url}}" target="_blank">Escuchar referencia en YouTube &rarr;</a>
+    </div></div>
+  `).join('');
+}}
+
+function copySkill() {{
+  navigator.clipboard.writeText(docSkill.textContent);
+  alert('SKILL.md v4.0 copiado al portapapeles.');
+}}
+</script>
+</body>
+</html>"""
+    (DOCS / "index.html").write_text(index_html, encoding="utf-8")
+
+    # 6) README.md + .gitignore
+    readme = f"""# Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub
+
+Sistema profesional de dirección creativa, referencias mundiales, activos tipográficos/sonoros y automatización de video para **Anatolia Concept (Bolivia)**.
+
+- **Portal Live (GitHub Pages):** protegido con clave simple `1410` (`docs/index.html`).
+- **Skill Maestro para Agentes (Opus 5.5 / Antigravity):** [`skill/anatolia-creative-director/SKILL.md`](skill/anatolia-creative-director/SKILL.md)
+- **Activos incluidos en este repositorio:**
+  - **{len(bm_web)} Reels Mundiales** deconstruidos plano a plano con vistas previas de **16 fotogramas (4x4)**.
+  - **{len(vid_web)} videos únicos analizados** con sus vistas previas 4x4, políticas de personas y segmentos limpios.
+  - **Catálogo completo de {len(mus_web['tracks'])} canciones PRO** en **{len(mus_web['playlists'])} playlists** (archivos `.mp3` locales instalados con `scripts/taste_music_installer.py` + `scripts/music_library_v2_expand.py`).
+  - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **6 Color Grades FFmpeg** + **7 Transiciones y Puentes J-Cut/L-Cut**.
+  - **Suite completa de automatización (`scripts/`)**: `query_assets.py`, `master_ad_engine.py`, `bulk_downloader.py`, `extract_frames_16.py`, `taste_music_installer.py`, `analyze_workflow.py`.
+"""
+    (REPO / "README.md").write_text(readme, encoding="utf-8")
+    (REPO / ".gitignore").write_text("*.mp4\n*.mp3\n*.mkv\n__pycache__/\n.tmp_*\n", encoding="utf-8")
+
+    # Check total repo size in MB
+    total_bytes = sum(p.stat().st_size for p in REPO.rglob("*") if p.is_file() and ".git" not in p.parts)
+    print(f"=== PORTAL REPO BUILT: {REPO} ({total_bytes / 1e6:.1f} MB total) ===")
+    print(f"  Videos indexed in portal:     {len(vid_web)}")
+    print(f"  Global benchmarks in portal:  {len(bm_web)}")
+    print(f"  High-taste music tracks:      {len(mus_web['tracks'])}")
+
+
+if __name__ == "__main__":
+    update_skill_v4()
+    build_repo()

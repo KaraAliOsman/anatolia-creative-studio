@@ -1,0 +1,158 @@
+{
+  "color_grades": {
+    "nordic_chiaroscuro": {
+      "brand_ref": "Nordic Knots",
+      "mood": "Calidez escandinava sobria, sombras profundas con maderas cálidas y blancos crema suaves.",
+      "ffmpeg_vf": "eq=contrast=1.06:brightness=-0.02:saturation=0.92:gamma=0.98,colorbalance=rs=0.03:gs=0.01:bs=-0.03:rm=0.02:bm=-0.02:rh=0.02:bh=-0.01,noise=alls=4:allf=t+u",
+      "palette": {
+        "bg": "#1A1817",
+        "surface": "#F7F7F7",
+        "text": "#FFFFFF",
+        "accent": "#D4AF68",
+        "secondary": "#5B2525"
+      }
+    },
+    "zara_golden_editorial": {
+      "brand_ref": "Zara Home + McGee & Co.",
+      "mood": "Luz dorada de revista europea, negros ligeramente levantados y grano fino cinematográfico.",
+      "ffmpeg_vf": "eq=contrast=1.03:brightness=0.01:saturation=0.96:gamma=1.02,colorbalance=rs=0.04:gs=0.02:bs=-0.04:rh=0.04:gh=0.02:bh=-0.03,noise=alls=5:allf=t+u",
+      "palette": {
+        "bg": "#23221E",
+        "surface": "#F8F7F3",
+        "text": "#FFFFFF",
+        "accent": "#C2BCAC",
+        "secondary": "#CA462A"
+      }
+    },
+    "ruggable_crisp_daylight": {
+      "brand_ref": "Ruggable",
+      "mood": "Luz natural limpia, blancos fieles, micro-contraste nítido para máximo CTR en anuncios.",
+      "ffmpeg_vf": "eq=contrast=1.08:brightness=0.02:saturation=1.06:gamma=1.01,unsharp=5:5:0.45:5:5:0.0",
+      "palette": {
+        "bg": "#1A1817",
+        "surface": "#F6F4EF",
+        "text": "#FFFFFF",
+        "accent": "#934B32",
+        "secondary": "#657567"
+      }
+    },
+    "rh_dark_luxury": {
+      "brand_ref": "RH + Bang & Olufsen",
+      "mood": "Obsidiana profunda, reflejos dorados realzados, alto contraste nocturno de ticket alto.",
+      "ffmpeg_vf": "eq=contrast=1.14:brightness=-0.05:saturation=0.90:gamma=0.94,colorbalance=rs=0.02:bs=-0.02:rh=0.05:gh=0.03:bh=-0.04,vignette=PI/5",
+      "palette": {
+        "bg": "#121110",
+        "surface": "#191817",
+        "text": "#FCFAEE",
+        "accent": "#D4AF68",
+        "secondary": "#ACA69F"
+      }
+    },
+    "cctapis_gallery_rich": {
+      "brand_ref": "cc-tapis + Loewe",
+      "mood": "Colores de galería saturados y fieles (rojo carmesí, esmeralda, turquesa, terracota) con blancos limpios.",
+      "ffmpeg_vf": "eq=contrast=1.10:brightness=0.00:saturation=1.16:gamma=0.99,unsharp=5:5:0.5:5:5:0.0",
+      "palette": {
+        "bg": "#000000",
+        "surface": "#F0F0F0",
+        "text": "#FFFFFF",
+        "accent": "#8E0000",
+        "secondary": "#F2CA56"
+      }
+    },
+    "jaipur_warm_heritage": {
+      "brand_ref": "Jaipur Rugs + Beni Rugs",
+      "mood": "Calidez artesanal ámbar/terracota con riqueza en tonos rojos, índigo y lana cruda.",
+      "ffmpeg_vf": "eq=contrast=1.07:brightness=-0.01:saturation=1.08:gamma=0.98,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.03:bm=-0.02,vignette=PI/6",
+      "palette": {
+        "bg": "#1A1412",
+        "surface": "#F1EEE8",
+        "text": "#FFFFFF",
+        "accent": "#D4AF68",
+        "secondary": "#453820"
+      }
+    }
+  },
+  "color_combinations_for_ads": [
+    {
+      "id": "combo_01_obsidian_gold",
+      "name": "Obsidiana & Oro Champán",
+      "ref": "RH / Nordic Knots / B&O",
+      "bg": "#141312",
+      "card": "#1F1D1B",
+      "text": "#FCFAEE",
+      "accent": "#D4AF68",
+      "use": "Dark Luxury, Mármol & Oro, Colección Premium"
+    },
+    {
+      "id": "combo_02_linen_terracotta",
+      "name": "Lino Crudo & Terracota",
+      "ref": "Ruggable / McGee & Co.",
+      "bg": "#F6F4EF",
+      "card": "#EBE8DD",
+      "text": "#1A1817",
+      "accent": "#934B32",
+      "use": "Anuncios de conversión, 2x1, Guías prácticas"
+    },
+    {
+      "id": "combo_03_wool_olive",
+      "name": "Lana Cruda & Bronce Oliva",
+      "ref": "Beni Rugs / Nanimarquina",
+      "bg": "#F1EEE8",
+      "card": "#E7E1D5",
+      "text": "#0A0A0A",
+      "accent": "#453820",
+      "use": "Artesanía, fibras naturales, corte a medida"
+    },
+    {
+      "id": "combo_04_gallery_crimson",
+      "name": "Galería Carmesí & Azafrán",
+      "ref": "cc-tapis / Loewe",
+      "bg": "#0C0C0C",
+      "card": "#8E0000",
+      "text": "#FFFFFF",
+      "accent": "#F2CA56",
+      "use": "Anti-Beige, Kazak, Persa Tabriz, Subtítulos cine"
+    },
+    {
+      "id": "combo_05_emerald_ivory",
+      "name": "Esmeralda & Marfil Festivo",
+      "ref": "Zara Home / cc-tapis",
+      "bg": "#0D3B2A",
+      "card": "#0D613E",
+      "text": "#F8F7F3",
+      "accent": "#EEC67F",
+      "use": "Campaña Navidad / Diciembre sin cliché rojo barato"
+    },
+    {
+      "id": "combo_06_stone_sage",
+      "name": "Piedra Cálida & Verde Salvia",
+      "ref": "Nanimarquina / Ruggable",
+      "bg": "#ECEAE2",
+      "card": "#DCE0D8",
+      "text": "#23221E",
+      "accent": "#657567",
+      "use": "Nórdico, pelo alto, dormitorios relajantes"
+    },
+    {
+      "id": "combo_07_jaipur_sale",
+      "name": "Ébano Cálido & Blanco Puro",
+      "ref": "Jaipur Rugs SALE",
+      "bg": "#151210",
+      "card": "#261F1C",
+      "text": "#FFFFFF",
+      "accent": "#D4AF68",
+      "use": "Descuentos 30–60% OFF elegantes sin badges"
+    },
+    {
+      "id": "combo_08_sun_ochre_sky",
+      "name": "Ocre Mediterráneo & Tiza",
+      "ref": "Jacquemus",
+      "bg": "#F7F4EC",
+      "card": "#E9DFC8",
+      "text": "#121212",
+      "accent": "#B86B35",
+      "use": "Editorial Outdoor (playa, palacio, parque)"
+    }
+  ]
+}

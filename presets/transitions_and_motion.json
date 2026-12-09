@@ -1,0 +1,88 @@
+{
+  "version": "4.0-opus55",
+  "philosophy": "Las transiciones profesionales son invisibles o emocionalmente motivadas. Si el espectador nota el 'efecto de transición', probablemente parece slop de plantilla barata.",
+  "audio_bridges": {
+    "j_cut": {
+      "name": "J-Cut (El audio entra antes que la imagen)",
+      "lead_sec": "0.35 - 0.65",
+      "why": "El secreto #1 del cine comercial real: el sonido del siguiente plano (nueva frase de voz, entrada del bajo, o roce de alfombra) entra 0.4s ANTES del corte visual. Elimina por completo la sensación robótica de clips pegados.",
+      "when_to_use": "Antes de un reveal de sala, antes de anunciar el porcentaje de descuento, o al entrar desde exterior hacia interior."
+    },
+    "l_cut": {
+      "name": "L-Cut (El audio sigue mientras ya cambió la imagen)",
+      "trail_sec": "0.35 - 0.60",
+      "why": "Permite que una frase de locución termine suavemente mientras el espectador ya está viendo el detalle macro de la alfombra.",
+      "when_to_use": "Transición de presentador Bolivia (FB/TT) hacia B-roll limpio de texturas."
+    },
+    "beat_breath_drop": {
+      "name": "Silencio Estratégico Pre-Reveal (0.25s)",
+      "drop_sec": "0.20 - 0.30",
+      "why": "Cortar la música 0.25s justo antes de pasar de piso vacío a sala vestida (o antes de la tarjeta 50% OFF) multiplica el impacto percibido sin subir el volumen.",
+      "when_to_use": "Antes -> Después y revelación final de oferta."
+    }
+  },
+  "visual_transitions": [
+    {
+      "id": "dry_cut_on_motion",
+      "name": "Corte Seco en Movimiento (Cut on Action)",
+      "duration_sec": 0.0,
+      "ffmpeg_xfade": null,
+      "when": "80% de los cortes en anuncios modernos (Ruggable, Jacquemus, cc-tapis, Loewe).",
+      "rule": "Corta exactamente mientras la cámara o la alfombra están en movimiento y alterna SIEMPRE escala (Plano General -> Macro -> Plano Medio). Nunca pegues dos planos de igual distancia."
+    },
+    {
+      "id": "focal_match_cut",
+      "name": "Match-Cut de Punto Focal / Forma",
+      "duration_sec": 0.0,
+      "ffmpeg_xfade": null,
+      "when": "Lanzar rollo -> cae extendido en dormitorio, o centro de medallón -> centro de comedor.",
+      "rule": "Alinea el objeto protagonista en el mismo tercio de pantalla (x, y) en el último frame del clip A y primer frame del clip B."
+    },
+    {
+      "id": "silk_film_dissolve",
+      "name": "Disolvencia Cinematográfica Corta",
+      "duration_sec": 0.40,
+      "ffmpeg_xfade": "dissolve",
+      "when": "Solo en piezas Quiet Luxury (Nordic Knots, Zara Home, RH) para cambios de capítulo o hacia la placa final.",
+      "rule": "Nunca usar más de 2 disolvencias en un mismo anuncio de 20s; abusar vuelve lento y pegado el video."
+    },
+    {
+      "id": "optical_dip_black",
+      "name": "Dip to Black Editorial (Respiro de Acto)",
+      "duration_sec": 0.32,
+      "ffmpeg_xfade": "fadeblack",
+      "when": "Separar el problema (piso vacío / taller) de la solución (sala de lujo terminada) o entrar a la placa final.",
+      "rule": "Máximo 1 vez por comercial. Acompañar con entrada del pulso musical."
+    },
+    {
+      "id": "whip_slide_clean",
+      "name": "Barrido Lateral Limpio (Comparativa A/B/C)",
+      "duration_sec": 0.18,
+      "ffmpeg_xfade": "smoothleft",
+      "when": "Comparativas rápidas de 3 opciones de diseño o color ('¿Opción A, B o C?').",
+      "rule": "Duración estricta <= 0.22s para sentirse veloz y nítido (nunca lento)."
+    },
+    {
+      "id": "color_chapter_card",
+      "name": "Tarjeta de Color Mate Capítulo (Estilo Nanimarquina / cc-tapis)",
+      "duration_sec": 0.65,
+      "ffmpeg_xfade": null,
+      "when": "Dividir colecciones distintas (ej. '01 · CLÁSICA' -> '02 · MODERNA') sin chocar paletas de luz.",
+      "rule": "Color sólido mate de paleta (`#8E0000`, `#0D613E`, `#191817`, `#F6F4EF`), `0px` bordes, tipografía `SpaceMono` + `Jost`."
+    },
+    {
+      "id": "exposure_flash_cut",
+      "name": "Flash Cálido de Obturador (2–3 frames)",
+      "duration_sec": 0.10,
+      "ffmpeg_xfade": "fadewhite",
+      "when": "Estilo editorial fotográfico (Jacquemus / Zara Home) acompañado de `camera_shutter_soft.wav`.",
+      "rule": "Ultra breve (`0.08–0.12s`), nunca cegador."
+    }
+  ],
+  "banned_slop_transitions": [
+    "CapCut 3D cube spin / zoom bounce / glitch RGB",
+    "Corazones, estrellas, fuego, destellos neón",
+    "Whoosh ruidoso repetido en cada corte",
+    "Ralentización artificial `setpts` sobre clips de 24-30 fps (provoca efecto 10fps)"
+  ]
+}

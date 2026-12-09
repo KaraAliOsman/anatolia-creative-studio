@@ -1,0 +1,691 @@
+{
+  "meta": {
+    "brand": "Anatolia Concept (Bolivia)",
+    "generated_from": "Live CSS extraction (12 global sites) + Live Instagram analysis (9 profiles) + 32 downloaded OFL .ttf fonts",
+    "fonts_dir": "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\brand_references\\fonts",
+    "video_catalog_path": "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\analysis\\catalog.json"
+  },
+  "offer_typography_systems": [
+    {
+      "id": "jaipur_luxury_sale",
+      "name": "Jaipur Rugs — Luxury Badge-Free SALE",
+      "when_to_use": "Descuentos fuertes (30%–60% OFF, Black Friday, Navidad) SIN parecer flyer barato.",
+      "rules": [
+        "CERO cajas neón, CERO estrellas de explosión, CERO bordes redondeados gruesos.",
+        "Fondo: video editorial cálido/oscuro con gradiente sutil negro 35% detrás del texto.",
+        "Jerarquía centrada en 3 líneas: Micro-marca fina -> Titular gigante -> Subtítulo con separador |."
+      ],
+      "fonts": {
+        "eyebrow": {
+          "file": "Jost-Light.ttf",
+          "size_px": 28,
+          "tracking": "0.28em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "headline": {
+          "file": "Jost-Bold.ttf",
+          "size_px": 116,
+          "tracking": "0.08em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "subline": {
+          "file": "Manrope-Bold.ttf",
+          "size_px": 30,
+          "tracking": "0.18em",
+          "case": "UPPERCASE",
+          "color": "#F6F4EF"
+        }
+      },
+      "example_copy": {
+        "eyebrow": "ANATOLIA CONCEPT",
+        "headline": "SALE",
+        "subline": "500+ ALFOMBRAS TURCAS  |  HASTA 50% OFF"
+      },
+      "palette": [
+        "#0E0D0C",
+        "#FFFFFF",
+        "#F6F4EF",
+        "#D4AF68"
+      ]
+    },
+    {
+      "id": "ruggable_performance_stack",
+      "name": "Ruggable — High-CTR Performance Stack",
+      "when_to_use": "Anuncios de conversión directa en Reels/TikTok (lanzamientos, 2x1, promos con código, guías).",
+      "rules": [
+        "Combina serif cálida (deseo) + sans geométrica limpia (precio/oferta).",
+        "Usa etiqueta rectangular limpia (`0px` o pill `999px` en terracota `#934B32` o carmesí `#B30000`) solo para la serie o el código.",
+        "Subtítulos abajo centrados en `Manrope-SemiBold` blanco con sombra suave."
+      ],
+      "fonts": {
+        "eyebrow": {
+          "file": "PlayfairDisplay-RegularItalic.ttf",
+          "size_px": 46,
+          "tracking": "0.02em",
+          "case": "Title Case",
+          "color": "#F6F4EF"
+        },
+        "kicker": {
+          "file": "Manrope-ExtraBold.ttf",
+          "size_px": 28,
+          "tracking": "0.20em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "headline": {
+          "file": "PlayfairDisplay-Bold.ttf",
+          "size_px": 92,
+          "tracking": "-0.01em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "badge_bg": "#934B32",
+        "badge_text": "#FFFFFF"
+      },
+      "example_copy": {
+        "eyebrow": "Presentando",
+        "kicker": "FÁCIL LIMPIEZA · HIPOALERGÉNICA",
+        "headline": "SEDA TURCA",
+        "badge": "2+ ALFOMBRAS · 15% OFF"
+      },
+      "palette": [
+        "#1A1817",
+        "#F6F4EF",
+        "#EBE8DD",
+        "#934B32",
+        "#657567",
+        "#B30000"
+      ]
+    },
+    {
+      "id": "zara_home_story_lockup",
+      "name": "Zara Home — Editorial Story Lockup",
+      "when_to_use": "Campañas de temporada (Navidad, Invierno), tours de sala/dormitorio, contenido aspiracional sin descuento.",
+      "rules": [
+        "Usa corchetes `[ Historia 01 ]` en monospace arriba para convertir tus videos en una serie coleccionable.",
+        "Título en serif editorial limpia + ubicación en itálica entre paréntesis.",
+        "Luz cálida, ritmo pausado (2.5–4s por plano), cero signos de exclamación."
+      ],
+      "fonts": {
+        "eyebrow": {
+          "file": "SpaceMono-Regular.ttf",
+          "size_px": 24,
+          "tracking": "0.12em",
+          "case": "Title Case",
+          "color": "#F8F7F3"
+        },
+        "headline": {
+          "file": "CormorantGaramond-SemiBold.ttf",
+          "size_px": 84,
+          "tracking": "0.02em",
+          "case": "Title Case",
+          "color": "#FFFFFF"
+        },
+        "subline": {
+          "file": "CormorantGaramond-RegularItalic.ttf",
+          "size_px": 40,
+          "tracking": "0.04em",
+          "case": "Title Case",
+          "color": "#ECEAE2"
+        }
+      },
+      "example_copy": {
+        "eyebrow": "[ Historia 01 ]",
+        "headline": "Navidad en Casa",
+        "subline": "( Santa Cruz · Cochabamba · La Paz )"
+      },
+      "palette": [
+        "#23221E",
+        "#F8F7F3",
+        "#ECEAE2",
+        "#C2BCAC",
+        "#656159"
+      ]
+    },
+    {
+      "id": "nordic_knots_gold_whisper",
+      "name": "Nordic Knots — Quiet Luxury Gold Serif",
+      "when_to_use": "Lanzamiento de colección premium, Dark Luxury Mármol & Oro, arquitectura de ticket alto.",
+      "rules": [
+        "UNA sola palabra protagonista en serif itálica dorada (`#D4AF68`) sobre video limpio.",
+        "Micro-marca en sans geométrica ultra-espaciada en borde superior o inferior.",
+        "`border-radius: 0px` siempre. Cero texto extra durante el resto del video."
+      ],
+      "fonts": {
+        "eyebrow": {
+          "file": "Jost-Regular.ttf",
+          "size_px": 22,
+          "tracking": "0.32em",
+          "case": "UPPERCASE",
+          "color": "#FCFAEE"
+        },
+        "headline": {
+          "file": "CormorantGaramond-SemiBoldItalic.ttf",
+          "size_px": 124,
+          "tracking": "0.04em",
+          "case": "UPPERCASE",
+          "color": "#D4AF68"
+        }
+      },
+      "example_copy": {
+        "eyebrow": "ANATOLIA CONCEPT",
+        "headline": "ESENCIA",
+        "subline": "COLECCIÓN MÁRMOL & ORO"
+      },
+      "palette": [
+        "#191817",
+        "#FCFAEE",
+        "#D4AF68",
+        "#453820",
+        "#5B2525",
+        "#334F34"
+      ]
+    },
+    {
+      "id": "cctapis_craft_documentary",
+      "name": "cc-tapis + Nanimarquina — Arte, Color & Subtítulo Cine",
+      "when_to_use": "Artesanía, lavado vintage, corte ovalado a medida, seda tejida a mano, manifiesto Anti-Beige.",
+      "rules": [
+        "Portada: tarjeta de color mate galería (`#8E0000` rojo, `#0D613E` esmeralda, `#453820` oliva) con `SpaceMono` + `Jost`.",
+        "Durante el video: subtítulos estilo cine documental abajo en amarillo Loewe/cc-tapis (`#F2CA56`) con contorno negro fino."
+      ],
+      "fonts": {
+        "eyebrow": {
+          "file": "SpaceMono-Bold.ttf",
+          "size_px": 24,
+          "tracking": "0.16em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "headline": {
+          "file": "Jost-SemiBold.ttf",
+          "size_px": 72,
+          "tracking": "0.06em",
+          "case": "UPPERCASE",
+          "color": "#FFFFFF"
+        },
+        "subtitle": {
+          "file": "Inter-SemiBold.ttf",
+          "size_px": 34,
+          "tracking": "0.01em",
+          "case": "Sentence case",
+          "color": "#F2CA56"
+        }
+      },
+      "example_copy": {
+        "eyebrow": "CAPÍTULO 03 · OFICIO",
+        "headline": "HECHO A MEDIDA",
+        "subline": "\"Cada curva se corta y remalla a mano para tu espacio.\""
+      },
+      "palette": [
+        "#000000",
+        "#8E0000",
+        "#0D613E",
+        "#F2CA56",
+        "#FDEEE3",
+        "#453820"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "nordic_knots",
+      "name": "Nordic Knots",
+      "country": "Suecia",
+      "category": "Alfombras Élite",
+      "real_fonts": [
+        "NordicSans"
+      ],
+      "free_ttf_match": [
+        "Jost-Regular.ttf",
+        "CormorantGaramond-SemiBoldItalic.ttf"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#000000",
+        "#F7F7F7",
+        "#6A6A6A",
+        "#5B2525",
+        "#334F34",
+        "#D4AF68"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "button_case": "UPPERCASE",
+        "offer_style": "Sin badges; usa 'NEW IN', 'GIFT SHOP', 'Schedule a free consultation'"
+      },
+      "social_handle": "@nordicknots (519K)",
+      "what_to_steal": "Portadas de Reels con 1 palabra en serif itálica dorada ('GRACE') + micro-marca espaciada; recorridos 'Hanging With...' en casas reales; cero flyers.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/nordicknots/reel/DdZVgq3ubUX/",
+          "why": "Portada 'GRACE' en serif itálica dorada sobre rojo profundo — molde exacto para lanzamientos premium."
+        },
+        {
+          "url": "https://www.instagram.com/nordicknots/reel/DYxEpb7vJv9/",
+          "why": "286K vistas: tour de casa real con tipografía sans finísima en márgenes."
+        },
+        {
+          "url": "https://www.instagram.com/nordicknots/reel/Dfktv4PAP3O/",
+          "why": "101K vistas: movimiento/danza sobre alfombra demostrando textura sin texto."
+        },
+        {
+          "url": "https://www.instagram.com/nordicknots/reel/DaQUP_Tp4ya/",
+          "why": "133K vistas: campaña surreal de cancha verde de tenis hecha con alfombra."
+        }
+      ]
+    },
+    {
+      "id": "beni_rugs",
+      "name": "Beni Rugs",
+      "country": "Marruecos / EE.UU.",
+      "category": "Alfombras Élite",
+      "real_fonts": [
+        "Arizona Flare",
+        "Suisse Intl",
+        "Inter"
+      ],
+      "free_ttf_match": [
+        "CormorantGaramond-Regular.ttf",
+        "Inter-Regular.ttf",
+        "Inter-Bold.ttf"
+      ],
+      "palette": [
+        "#F1EEE8",
+        "#E7E1D5",
+        "#453820",
+        "#0A0A0A",
+        "#8B0000",
+        "#FFFFFF"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "letter_spacing": "0.12em–0.14em",
+        "offer_style": "'The Holiday Edit', 'Custom Sizing', 'Trade Program'"
+      },
+      "social_handle": "benirugs.com",
+      "what_to_steal": "Paleta lana cruda (`#F1EEE8`) + bronce oliva (`#453820`) + serif editorial + botones rectos 0px; equilibrio perfecto entre oficio ancestral y casa moderna.",
+      "reference_urls": [
+        {
+          "url": "https://www.benirugs.com",
+          "why": "Sistema tipográfico Arizona Flare + Inter con botones 0px y paleta cálida natural."
+        },
+        {
+          "url": "https://www.instagram.com/benirugs/p/BOzW7NShCp8/",
+          "why": "Plano cenital limpio con luz de día mostrando densidad del tejido."
+        }
+      ]
+    },
+    {
+      "id": "ruggable",
+      "name": "Ruggable",
+      "country": "EE.UU.",
+      "category": "Conversión & Ofertas",
+      "real_fonts": [
+        "aprisRuggable",
+        "Manrope"
+      ],
+      "free_ttf_match": [
+        "PlayfairDisplay-Bold.ttf",
+        "PlayfairDisplay-RegularItalic.ttf",
+        "Manrope-Bold.ttf",
+        "Manrope-ExtraBold.ttf"
+      ],
+      "palette": [
+        "#1A1817",
+        "#F6F4EF",
+        "#EBE8DD",
+        "#934B32",
+        "#657567",
+        "#B30000"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px / pill 50px",
+        "offer_style": "Buy 2+ Rugs Get 15% Off | Code BUY2GET15; portadas de serie en cajas limpias"
+      },
+      "social_handle": "@ruggable (1.7M)",
+      "what_to_steal": "La mejor jerarquía tipográfica de ofertas y portadas de Reels del mundo: serif itálica + sans tracking + serif gigante; cajas sólidas de serie ('Hosting 101'); ganchos de vida real (bebés, limpieza, recibidores).",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/ruggable/reel/DePGl2miE5v/",
+          "why": "Portada 'Introducing EASY CARE WOOL' directamente sobre macro de textura — fórmula maestra."
+        },
+        {
+          "url": "https://www.instagram.com/ruggable/reel/Df77QmFyPFc/",
+          "why": "Gancho 'ENTRY UPGRADE (!)' con creadora sosteniendo alfombra enrollada."
+        },
+        {
+          "url": "https://www.instagram.com/grossypelosi/reel/DgDLcHLizmv/",
+          "why": "61K vistas: caja roja limpia de serie ('Hosting 101') súper replicable."
+        },
+        {
+          "url": "https://www.instagram.com/ruggable/p/DgiQh_OmIbG/",
+          "why": "Carrusel minimalista crema 'RUGGABLE UNROLLED / 2026' para tendencias."
+        }
+      ]
+    },
+    {
+      "id": "cc_tapis",
+      "name": "cc-tapis",
+      "country": "Italia (Milán)",
+      "category": "Arte & Anti-Beige",
+      "real_fonts": [
+        "Apercu Mono",
+        "Neue Haas Unica",
+        "Alte Haas Grotesk"
+      ],
+      "free_ttf_match": [
+        "SpaceMono-Regular.ttf",
+        "Inter-SemiBold.ttf"
+      ],
+      "palette": [
+        "#000000",
+        "#8E0000",
+        "#0D613E",
+        "#FDEEE3",
+        "#EEC67F",
+        "#F0F0F0"
+      ],
+      "ui_tokens": {
+        "border_radius": "2px–4px",
+        "offer_style": "Cero descuentos; usa 'Request a quote', 'Explore all collections'"
+      },
+      "social_handle": "@cc_tapis (164K)",
+      "what_to_steal": "Subtítulos amarillos estilo cine documental en procesos reales + clips crudos de procedencia (como una alfombra viajando en moto, 335K vistas) + color valiente.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/cc_tapis/reel/DRCghE3DHDt/",
+          "why": "335K vistas: alfombra atada a una moto — demuestra que un plano crudo real gana a un comercial rígido."
+        },
+        {
+          "url": "https://www.instagram.com/cc_tapis/reel/DYr0Xe2s693/",
+          "why": "Subtítulos amarillos de cine documental sobre proceso creativo cenital."
+        },
+        {
+          "url": "https://www.instagram.com/cc_tapis/p/DgiOFJ1ApDQ/",
+          "why": "Interior milanés con alfombra mostaza geométrica y sillón negro escultórico."
+        }
+      ]
+    },
+    {
+      "id": "jaipur_rugs",
+      "name": "Jaipur Rugs",
+      "country": "India",
+      "category": "Patrimonio & SALE Lujo",
+      "real_fonts": [
+        "Geometric Sans + Condensed Display"
+      ],
+      "free_ttf_match": [
+        "Jost-Light.ttf",
+        "Jost-Bold.ttf",
+        "Oswald-Bold.ttf",
+        "Manrope-Bold.ttf"
+      ],
+      "palette": [
+        "#1A1412",
+        "#FFFFFF",
+        "#D4AF68",
+        "#8B1E24",
+        "#23395B",
+        "#F4EFE6"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "offer_style": "SALE gigante blanco limpio sin cajas: 'JAIPUR RUGS / SALE / 10,000+ CARPETS | UPTO 60% OFF'"
+      },
+      "social_handle": "@jaipurrugs (241K)",
+      "what_to_steal": "Cómo anunciar 50%–60% OFF SIN bajar el estatus de marca (texto blanco gigante limpio sin cajas neón sobre video real de calidad) + planos cenitales monumentales.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/jaipurrugs/reel/Dd04QKZTmGY/",
+          "why": "Plantilla exacta de 'SALE | UPTO 60% OFF' elegante sin badges baratos."
+        },
+        {
+          "url": "https://www.instagram.com/jaipurrugs/reel/Dgjoc6ntPDU/",
+          "why": "Portada 'THE CRAFT EDIT' condensada + subtítulo dorado espaciado."
+        },
+        {
+          "url": "https://www.instagram.com/jaipurrugs/reel/DfZDfqaP4-q/",
+          "why": "70K vistas: plano cenital a la luz de velas sobre alfombras superpuestas."
+        },
+        {
+          "url": "https://www.instagram.com/jaipurrugs/reel/DdWPHAEPrUD/",
+          "why": "Alfombra monumental en exteriores naturales (contraste surreal)."
+        }
+      ]
+    },
+    {
+      "id": "nanimarquina",
+      "name": "Nanimarquina",
+      "country": "España (Barcelona)",
+      "category": "Autoridad Arquitectónica",
+      "real_fonts": [
+        "Jost",
+        "Futura"
+      ],
+      "free_ttf_match": [
+        "Jost-Light.ttf",
+        "Jost-Medium.ttf",
+        "Jost-Bold.ttf"
+      ],
+      "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#EEECEA",
+        "#E4B497",
+        "#156064",
+        "#505050"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "offer_style": "'Regala diseño', 'Envío gratuito', 'Edición limitada'"
+      },
+      "social_handle": "@nanimarquina_official (105K)",
+      "what_to_steal": "Tarjetas de capítulo sobre bloques de color mate ('Chapter 1, 2, 3'), muestras de texturas sobre pisos reales y Reels lentos de proceso artesanal.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/nanimarquina_official/reel/DgQb4ELCglD/",
+          "why": "Tipografía limpia sobre muestras de bloque de color anunciando nueva paleta."
+        },
+        {
+          "url": "https://www.instagram.com/nanimarquina_official/reel/De1lL5nlc2d/",
+          "why": "26K vistas: mini-documental silencioso de oficio artesanal."
+        },
+        {
+          "url": "https://www.instagram.com/nanimarquina_official/p/DglCQ-vDufb/",
+          "why": "Encuadre arquitectónico limpio y calmo en sala bañada de sol."
+        }
+      ]
+    },
+    {
+      "id": "zara_home",
+      "name": "Zara Home",
+      "country": "España",
+      "category": "Editorial & Temporada",
+      "real_fonts": [
+        "Editorial Serif + Bracketed Mono + Script"
+      ],
+      "free_ttf_match": [
+        "CormorantGaramond-SemiBold.ttf",
+        "CormorantGaramond-RegularItalic.ttf",
+        "SpaceMono-Regular.ttf"
+      ],
+      "palette": [
+        "#23221E",
+        "#F8F7F3",
+        "#ECEAE2",
+        "#8C6D53",
+        "#4A3B32"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "offer_style": "Narrativa de temporada: '[ Story 11 ]', 'Christmas at...', 'Gift Ideas'"
+      },
+      "social_handle": "@zarahome (8.1M)",
+      "what_to_steal": "Sistema de títulos `[ Story 11 ] / Título / ( Ciudad )`, luz cálida cinematográfica, rituales de diciembre y props inesperados que modernizan alfombras clásicas.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/zarahome/reel/DgcW6IKoMmO/",
+          "why": "Lockup tipográfico `[ Story 11 ]` + serif + itálica centrado sobre video cálido."
+        },
+        {
+          "url": "https://www.instagram.com/zarahome/p/DgrogINitim/",
+          "why": "Cómo un objeto moderno (guitarra/mesa cubo) rejuvenece una alfombra crema clásica."
+        },
+        {
+          "url": "https://www.instagram.com/zarahome/p/DgHgMxTjZV3/",
+          "why": "Referencia maestra de sala navideña elegante con velas (cero cliché barato)."
+        }
+      ]
+    },
+    {
+      "id": "jacquemus",
+      "name": "Jacquemus",
+      "country": "Francia",
+      "category": "Surrealismo Outdoor",
+      "real_fonts": [
+        "Clean Geometric Sans (Zero overlay on grid)"
+      ],
+      "free_ttf_match": [
+        "Jost-Medium.ttf",
+        "Inter-Medium.ttf"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#000000",
+        "#D4A853",
+        "#8E4B32",
+        "#556B2F",
+        "#87CEEB"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px",
+        "offer_style": "Cero texto sobre imagen; diario de fechas ('8 de diciembre') y ganchos cómicos 2s"
+      },
+      "social_handle": "@jacquemus (6.8M)",
+      "what_to_steal": "Contraste exterior poético (encaja 100% con tus clips en playa de piedras, escalinatas palaciegas y parque) + comedia seca de 2 segundos.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/jacquemus/p/DgsK8PVoIxZ/",
+          "why": "Diario visual minimalista de diciembre con solo la fecha como caption."
+        },
+        {
+          "url": "https://www.instagram.com/jacquemus/reel/Ddoo-a8o2WM/",
+          "why": "2.1M vistas: gancho humorístico de 2 segundos + producto escultórico."
+        }
+      ]
+    },
+    {
+      "id": "loewe",
+      "name": "Loewe",
+      "country": "España",
+      "category": "Artesanía + Humor TikTok",
+      "real_fonts": [
+        "Loewe",
+        "Avus",
+        "Poppins"
+      ],
+      "free_ttf_match": [
+        "CormorantGaramond-Bold.ttf",
+        "Inter-SemiBold.ttf"
+      ],
+      "palette": [
+        "#000000",
+        "#F8F8F8",
+        "#F2CA56",
+        "#D87D41",
+        "#AE3433",
+        "#56923B"
+      ],
+      "ui_tokens": {
+        "border_radius": "10px",
+        "offer_style": "'The gift of craft' — lujo artesanal mezclado con humor y color audaz"
+      },
+      "social_handle": "@loewe (6.8M)",
+      "what_to_steal": "Sello tipográfico grande en amarillo azafrán (`#F2CA56`) en una esquina sobre bodegón limpio + macro hipnótico de textura suave + permiso para humor inteligente.",
+      "reference_urls": [
+        {
+          "url": "https://www.instagram.com/loewe/p/Dgct6B2iE0P/",
+          "why": "Marca serif amarilla en esquina superior derecha sobre composición surreal."
+        },
+        {
+          "url": "https://www.instagram.com/loewe/reel/DgNRNSkIJjl/",
+          "why": "2.9M vistas: macro de caída y suavidad de material — traducible directo a fibras y flecos."
+        }
+      ]
+    },
+    {
+      "id": "bang_olufsen",
+      "name": "Bang & Olufsen",
+      "country": "Dinamarca",
+      "category": "Dark Luxury & ASMR",
+      "real_fonts": [
+        "BeoSupreme",
+        "BeoLogue",
+        "Lexend Deca"
+      ],
+      "free_ttf_match": [
+        "Jost-Medium.ttf",
+        "CormorantGaramond-BoldItalic.ttf"
+      ],
+      "palette": [
+        "#191817",
+        "#FCFAEE",
+        "#555555",
+        "#ACA69F",
+        "#BF2839"
+      ],
+      "ui_tokens": {
+        "border_radius": "0px / 24px",
+        "letter_spacing": "1px–2px",
+        "offer_style": "'Find the perfect gift', 'Some moments call for something extraordinary.'"
+      },
+      "social_handle": "bang-olufsen.com",
+      "what_to_steal": "Paleta obsidiana (`#191817`) + marfil champagne (`#FCFAEE`), macros lentos de textura y diseño sonoro ASMR que hace sentir el producto a través de la pantalla.",
+      "reference_urls": [
+        {
+          "url": "https://www.bang-olufsen.com/en/us",
+          "why": "Referencia definitiva de Dark Luxury, espaciado amplio y tono solemne."
+        }
+      ]
+    },
+    {
+      "id": "studio_mcgee",
+      "name": "McGee & Co.",
+      "country": "EE.UU.",
+      "category": "Interiores Cálidos & Urgencia Elegante",
+      "real_fonts": [
+        "Sainte Colombe",
+        "Instrument Sans",
+        "Neue Haas"
+      ],
+      "free_ttf_match": [
+        "CormorantGaramond-Regular.ttf",
+        "InstrumentSans-Regular.ttf",
+        "InstrumentSans-SemiBold.ttf"
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#F8F7F3",
+        "#ECEAE2",
+        "#C2BCAC",
+        "#2C2C2C",
+        "#CA462A"
+      ],
+      "ui_tokens": {
+        "border_radius": "2px–3px",
+        "offer_style": "Urgencia elegante sin gritar: '2 Days Left To Get In-Stock by Christmas'"
+      },
+      "social_handle": "mcgeeandco.com",
+      "what_to_steal": "Cómo comunicar urgencia real de stock en diciembre ('Últimos días para entrega antes de Navidad') usando serif fina + Instrument Sans en paleta marfil/piedra/terracota.",
+      "reference_urls": [
+        {
+          "url": "https://www.mcgeeandco.com",
+          "why": "Paleta cálida exacta (`#F8F7F3`, `#ECEAE2`, `#2C2C2C`, `#CA462A`) y copy de urgencia limpia."
+        }
+      ]
+    }
+  ]
+}

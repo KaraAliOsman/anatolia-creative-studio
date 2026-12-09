@@ -1,0 +1,48 @@
+{
+  "output_name": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
+  "style": "Campaña Diciembre / Navidad Editorial de Lujo (100% SIN personas, CERO flyer barato) — Árbol de alfombras, rojo/esmeralda, negro y oro",
+  "clips": [
+    {
+      "key": "tt_anatoliaconcept/7451696004384050438",
+      "start": 1.0,
+      "end": 5.5,
+      "has_people": false,
+      "note": "Hook diciembre: showroom y árbol de Navidad hecho de alfombras"
+    },
+    {
+      "key": "tt_anatoliaconcept/7455422131111873798",
+      "start": 0.2,
+      "end": 4.2,
+      "has_people": false,
+      "note": "Interiores maximalistas rojo carmesí y verde esmeralda Q=9"
+    },
+    {
+      "key": "tt_anatoliaconcept/7713418644394413333",
+      "start": 2.5,
+      "end": 5.2,
+      "has_people": false,
+      "note": "Alfombra negra con paisley dorado y plateado Q=9"
+    },
+    {
+      "key": "ig_alfombras_turcas/DaeBzg-D5mT",
+      "start": 3.2,
+      "end": 6.8,
+      "has_people": false,
+      "note": "Comedor festivo negro, mármol y oro Q=9"
+    },
+    {
+      "key": "tt_anatoliaconcept/7441635408716320055",
+      "start": 0.5,
+      "end": 4.0,
+      "has_people": false,
+      "note": "Arte textil en maniquíes sobre fondo oscuro Q=8"
+    },
+    {
+      "key": "tt_anatoliaconcept/7451696004384050438",
+      "start": 14.0,
+      "end": 18.0,
+      "has_people": false,
+      "note": "Cierre sala clásica elegante en showroom"
+    }
+  ]
+}

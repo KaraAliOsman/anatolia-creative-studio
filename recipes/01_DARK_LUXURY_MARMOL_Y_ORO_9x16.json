@@ -1,0 +1,48 @@
+{
+  "output_name": "01_DARK_LUXURY_MARMOL_Y_ORO_9x16",
+  "style": "Quiet Luxury Dark Mode — Negro, Mármol y Oro (100% SIN personas, estética editorial nocturna)",
+  "clips": [
+    {
+      "key": "fb_AnatoliaconceptSC/1574520983582936",
+      "start": 0.3,
+      "end": 3.2,
+      "has_people": false,
+      "note": "Hook macro cinemático Q10 textura petróleo/oro"
+    },
+    {
+      "key": "ig_alfombras_turcas/DaeBzg-D5mT",
+      "start": 3.2,
+      "end": 6.4,
+      "has_people": false,
+      "note": "Comedor moderno negro/mármol/dorado"
+    },
+    {
+      "key": "ig_casalfombras/DbBUzfLOuPe",
+      "start": 2.5,
+      "end": 4.5,
+      "has_people": false,
+      "note": "Macro relieve vetas doradas"
+    },
+    {
+      "key": "ig_alfombras_turcas/Dej8JogisDY",
+      "start": 15.0,
+      "end": 18.2,
+      "has_people": false,
+      "note": "Texturas mármol negro y dorado"
+    },
+    {
+      "key": "ig_casalfombras/DTlDLmGAdMj",
+      "start": 8.5,
+      "end": 11.8,
+      "has_people": false,
+      "note": "Exhibición marmolada y petróleo"
+    },
+    {
+      "key": "ig_alfombras_turcas/DaeBzg-D5mT",
+      "start": 14.0,
+      "end": 17.5,
+      "has_people": false,
+      "note": "Cierre elegante esquina comedor"
+    }
+  ]
+}

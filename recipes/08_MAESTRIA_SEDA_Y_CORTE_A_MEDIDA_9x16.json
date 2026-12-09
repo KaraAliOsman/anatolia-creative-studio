@@ -1,0 +1,48 @@
+{
+  "output_name": "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16",
+  "style": "Alta Artesanía & Bespoke Craft (100% SIN personas) — Mandala iridiscente, medallón botánico, corte ovalado a medida y desenrollado cenital",
+  "clips": [
+    {
+      "key": "tt_anatoliaconcept/7626900505473731861",
+      "start": 0.5,
+      "end": 4.2,
+      "has_people": false,
+      "note": "Hook Q=9: alfombra oscura con medallón botánico y flecos blancos"
+    },
+    {
+      "key": "tt_anatoliaconcept/7534483677875572024",
+      "start": 2.0,
+      "end": 5.5,
+      "has_people": false,
+      "note": "Alfombra mandala iridiscente azul, lila y dorado"
+    },
+    {
+      "key": "tt_anatoliaconcept/7471333536209980677",
+      "start": 4.0,
+      "end": 7.8,
+      "has_people": false,
+      "note": "Proceso real de corte ovalado a medida y remallado"
+    },
+    {
+      "key": "tt_anatoliaconcept/7503672694638955831",
+      "start": 0.5,
+      "end": 4.5,
+      "has_people": false,
+      "note": "Desenrollado cenital limpio de alfombras vintage"
+    },
+    {
+      "key": "tt_anatoliaconcept/7713418644394413333",
+      "start": 6.2,
+      "end": 10.2,
+      "has_people": false,
+      "note": "Alfombra negra paisley dorado y plateado Q=9"
+    },
+    {
+      "key": "tt_anatoliaconcept_s/7648369095829671189",
+      "start": 5.0,
+      "end": 9.0,
+      "has_people": false,
+      "note": "Detalle limpio de flecos, borde y reverso"
+    }
+  ]
+}

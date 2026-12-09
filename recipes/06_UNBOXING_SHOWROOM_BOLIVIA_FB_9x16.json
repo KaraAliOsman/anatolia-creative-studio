@@ -1,0 +1,41 @@
+{
+  "output_name": "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16",
+  "style": "Documental / Behind-the-Scenes Showroom (SOLO FB Personas Permitidas) — De recién llegada en plástico hasta instalada en casa",
+  "clips": [
+    {
+      "key": "fb_AnatoliaconceptSC/1418413160340213",
+      "start": 0.5,
+      "end": 4.5,
+      "has_people": true,
+      "note": "Hook unboxing: abriendo plástico de alfombra recién llegada"
+    },
+    {
+      "key": "fb_anatoliabolivia/1513225430771064",
+      "start": 16.5,
+      "end": 20.5,
+      "has_people": true,
+      "note": "Presentadora en pasillo central del showroom"
+    },
+    {
+      "key": "fb_anatoliaconcept_lp/1539889840409158",
+      "start": 42.0,
+      "end": 46.5,
+      "has_people": true,
+      "note": "Pareja revisando texturas en tienda La Paz"
+    },
+    {
+      "key": "fb_AnatoliaconceptSC/1433568901965615",
+      "start": 2.5,
+      "end": 6.5,
+      "has_people": false,
+      "note": "Transición a sala real elegante instalada"
+    },
+    {
+      "key": "fb_anatoliabolivia/1496482475608354",
+      "start": 5.3,
+      "end": 9.0,
+      "has_people": false,
+      "note": "Salas modernas minimalistas cierre aspiracional"
+    }
+  ]
+}
