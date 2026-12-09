@@ -1,0 +1,118 @@
+{
+  "01_DARK_LUXURY_MARMOL_Y_ORO_9x16": {
+    "duracion_tomas": 21.5,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatoliaconcept/7626900505473731861"
+    ],
+    "problemas": [
+      "1 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16": {
+    "duracion_tomas": 23.4,
+    "bloques_texto": 0,
+    "sin_indice": [
+      "tt_anatoliaconcept/7086951043115912453",
+      "tt_anatoliaconcept/7553004981360626952",
+      "tt_anatoliaconcept/7534483677875572024"
+    ],
+    "problemas": [
+      "texts_json no es JSON: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)",
+      "3 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16": {
+    "duracion_tomas": 22.7,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatoliaconcept/7658446535864159509",
+      "tt_anatoliaconcept/7626900505473731861",
+      "tt_anatoliaconcept/7534483677875572024"
+    ],
+    "problemas": [
+      "3 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16": {
+    "duracion_tomas": 22.4,
+    "bloques_texto": 6,
+    "sin_indice": [],
+    "problemas": [],
+    "veredicto_critica": "corregir"
+  },
+  "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16": {
+    "duracion_tomas": 21.0,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatolia_concept_cbba/7628641669621091591",
+      "tt_anatoliaconcept/7086526040587242758"
+    ],
+    "problemas": [
+      "2 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16": {
+    "duracion_tomas": 21.25,
+    "bloques_texto": 6,
+    "sin_indice": [],
+    "problemas": [],
+    "veredicto_critica": "corregir"
+  },
+  "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16": {
+    "duracion_tomas": 23.0,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatoliaconcept/7553004981360626952",
+      "tt_anatoliaconcept/7288869889379486982",
+      "tt_anatoliaconcept/7475812223617666310",
+      "tt_anatoliaconcept/7420136274012409094"
+    ],
+    "problemas": [
+      "4 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16": {
+    "duracion_tomas": 19.7,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatoliaconcept/7658446535864159509",
+      "tt_anatoliaconcept_s/7675831665117236487"
+    ],
+    "problemas": [
+      "2 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16": {
+    "duracion_tomas": 19.9,
+    "bloques_texto": 5,
+    "sin_indice": [
+      "tt_anatoliaconcept/7086951043115912453",
+      "tt_anatoliaconcept/7090605546893626629",
+      "tt_anatoliaconcept_s/7626498537588821268"
+    ],
+    "problemas": [
+      "3 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  },
+  "10_NAVIDAD_LUXURY_DICIEMBRE_9x16": {
+    "duracion_tomas": 23.4,
+    "bloques_texto": 6,
+    "sin_indice": [
+      "tt_anatoliaconcept/7086951043115912453",
+      "tt_anatoliaconcept/7534483677875572024",
+      "tt_anatoliaconcept/7713418644394413333"
+    ],
+    "problemas": [
+      "3 claves sin indice: render fallaria"
+    ],
+    "veredicto_critica": "corregir"
+  }
+}

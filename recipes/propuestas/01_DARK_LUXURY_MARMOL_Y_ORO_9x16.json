@@ -1,0 +1,123 @@
+{
+  "recipe_id": "01_DARK_LUXURY_MARMOL_Y_ORO_9x16",
+  "propuesta": {
+    "recipe_id": "01_DARK_LUXURY_MARMOL_Y_ORO_9x16",
+    "clips": [
+      {
+        "key": "tt_anatoliaconcept/7626900505473731861",
+        "start": 11,
+        "end": 14.5,
+        "has_people": false,
+        "nota": "Hook: macro del medallón azul marino y dorado. Cuenta NO_PEOPLE, sin personas ni texto en todo el video. Ficha calidad 9, riesgo ninguno."
+      },
+      {
+        "key": "ig_alfombras_turcas/DaeBzg-D5mT",
+        "start": 3,
+        "end": 6.5,
+        "has_people": false,
+        "nota": "Comedor negro, mármol y dorado; tramo dentro de la ventana verificada. Riesgo recortar: la ficha no indica la zona concreta, revisar bordes al reproducir. El hombre (1,1 s) queda fuera del tramo."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CnmtEkLqxyn",
+        "start": 2.5,
+        "end": 6.5,
+        "has_people": false,
+        "nota": "Medallón central azul y crema, plano limpio sin personas, marcas ni texto. Ficha calidad 8, riesgo ninguno."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CwGbvQpp1G9",
+        "start": 14.5,
+        "end": 18,
+        "above_note": null,
+        "has_people": false,
+        "nota": "Campo marrón y negro con cenefa dorada. Sin personas ni texto. El borde de suelo de 11,2 s queda fuera del tramo."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/1053169369672448",
+        "start": 12.5,
+        "end": 16,
+        "has_people": false,
+        "nota": "Recorrido de casa con mármol y alfombra persa. Cuenta PEOPLE_OK, pero sin personas en la ventana. Evitar 43-51 s (robot aspirador o cable)."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CeXKNj4pJ4t",
+        "start": 28,
+        "end": 31.5,
+        "has_people": false,
+        "nota": "Cierre: mesa de mármol y nogal sobre alfombra gris y dorada. Sin personas, texto ni cortes en el tramo."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":3.2,\"kicker\":\"EDICIÓN NOCTURNA\",\"lines\":[[\"Lujo que\",\"white\",150],[\"se pisa\",\"gold\",150]],\"size\":150},{\"type\":\"caption\",\"at\":3.6,\"until\":6.8,\"text\":\"Negro, mármol y *oro*\"},{\"type\":\"caption\",\"at\":7.2,\"until\":10.5,\"text\":\"Diseño clásico con *carácter*\"},{\"type\":\"tag\",\"at\":11.3,\"until\":14.2,\"label\":\"COLECCIÓN\",\"title\":\"Lujo oscuro\"},{\"type\":\"caption\",\"at\":14.8,\"until\":17.6,\"text\":\"Mármol y *oro* en cada estancia\"},{\"type\":\"caption\",\"at\":18.2,\"until\":21.2,\"text\":\"Un rincón que *brilla*\"}]",
+    "endcard_title": "Alfombras turcas",
+    "endcard_line": "Diseño que *transforma* tu casa",
+    "cambios": [
+      "Clips: pasé de 6 a 6 tomas con key distinta (21,5 s en total, dentro de 18-24 s). Cada tramo cae dentro de la ventana de su ficha (validado con script, ver razón).",
+      "Quité ig_casalfombras/DbBUzfLOuPe (2,5-4,5 s): ese tramo cae en la zona con personas (0-4,5 s) y fuera de su ventana verificada (14,8-16,6 s). Tenía has_people=false, así que el dato era incorrecto.",
+      "Quité ig_alfombras_turcas/Dej8JogisDY (15-18,2 s): fuera de su ventana verificada (0,5-4,5 s).",
+      "Quité la segunda aparición de ig_alfombras_turcas/DaeBzg-D5mT (14-17,5 s): fuera de la ventana verificada (3-6,5 s). La conservé una sola vez en 3,0-6,5 s.",
+      "Quité fb_AnatoliaconceptSC/1574520983582936 (hook original): no figura con la receta 01 en el campo recetas de fichas.json. Quité ig_casalfombras/DTlDLmGAdMj (cal 8, limpia) para dar más peso a macro de mármol y oro.",
+      "Hook nuevo: tt_anatoliaconcept/7626900505473731861 (cal 9, riesgo ninguno, sin personas).",
+      "Hero: el kicker 'ANATOLIA CONCEPT' era nombre de tienda, así que lo cambié por 'EDICIÓN NOCTURNA'. El hero usa lines en formato [texto, color, tamaño] según la especificación, con size 150.",
+      "Dark Luxury pasó a 'Lujo oscuro' en español. Todos los textos tienen 6 palabras o menos por línea, sin precios, porcentajes, descuentos, teléfonos, direcciones ni la palabra Navidad.",
+      "Endcard sin cambios. Duda: 'Alfombras turcas' coincide con el nombre de la cuenta ig_alfombras_turcas. Si lo consideras nombre de tienda, cámbialo.",
+      "Pendiente: ig_alfombras_turcas/DaeBzg-D5mT tiene riesgo recortar sin zona indicada en la ficha. Revisar al renderizar."
+    ],
+    "razon": "Elegí 6 tomas de fichas con calidad 8-9, que incluyen la receta 01 y tienen riesgo distinto de bloqueado y uso distinto de no_usar; cinco tienen riesgo ninguno y la del comedor, que conservo, tiene riesgo recortar. Verifiqué con un script (validar.py en C:/Users/alios/AppData/Local/Temp/claude/s/678769382644/scratchpad) que las keys son únicas, que cada tramo cae dentro de la ventana de su ficha y que la duración total es 21,5 s. Las tomas originales DbBUzfLOuPe, Dej8JogisDY y la segunda de DaeBzg usaban tramos fuera de las ventanas verificadas, y DbBUzfLOuPe además tenía personas en su zona inicial, por eso las reemplacé."
+  },
+  "critica": {
+    "recipe_id": "01_DARK_LUXURY_MARMOL_Y_ORO_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "clave_no_indexada",
+        "severidad": "alta",
+        "detalle": "El hook tt_anatoliaconcept/7626900505473731861 no existe en inventory.json (807 entradas) ni en analysis/catalog.json. Comprobado con load_index de scripts/render_pro.py: 'NO META'. load_index solo fusiona analysis/per_video cuando la key ya está en el índice (render_pro.py:50), y ese per_video no trae video_path ni timestamps. recipe_to_spec lanzaría 'No esta en el catalogo/inventario' (render_pro.py:77) y el render no arranca. El archivo sí existe en raw/tt_anatoliaconcept/7626900505473731861.mp4. Verificado sin falla: las 6 keys son únicas; los 6 tramos caen dentro de la ventana de su ficha; policy_check pasa en las 5 keys indexadas (DaeBzg: people_frames [1] a 1,1 s, fuera de 3-6,5 s); DbBUzfLOuPe falla con 'tiene personas en 3.52s' (la retirada está justificada); la duración de shots es 21,5 s."
+      },
+      {
+        "tipo": "textos_no_conectados",
+        "severidad": "alta",
+        "detalle": "render_pro.py lee texts, endcard y music de recipes/pro_textos.json, indexado por output_name (render_pro.py:108 y 114). Los campos texts_json (cadena JSON), endcard_title, endcard_line y el hero de la propuesta no se leen en ningún punto. Si se renderiza así, sale sin error el texto actual de pro_textos.json: kicker 'ANATOLIA CONCEPT', tag 'Dark Luxury' en inglés, hero 0-2,9 s, caption 6,4-9,5 s y tag 11,6-14,8 s. Los cambios de texto de la propuesta no llegan al video."
+      },
+      {
+        "tipo": "duracion_total",
+        "severidad": "media",
+        "detalle": "El cierre se añade después de los shots con dur por defecto 4,0 s (render_pro.py:87; engine.py:468-469 y 540-543). El total renderizado sería 21,5 + 4,0 = 25,5 s, por encima del máximo de 24 s, si el límite incluye el cierre. La propuesta solo cuenta 21,5 s de tomas."
+      },
+      {
+        "tipo": "esquema_receta",
+        "severidad": "media",
+        "detalle": "La propuesta no trae output_name (usa recipe_id). render_pro.py:89 toma recipe.get('output_name','receta'), así que el spec queda como 'receta__<tienda>' y el mp4 de engine.py:585 también. Además se pierden style y output_name del archivo original. Las notas en 'nota' no las lee el render, así que no afectan al video."
+      },
+      {
+        "tipo": "paleta_no_dark",
+        "severidad": "media",
+        "detalle": "El estilo declarado es 'Quiet Luxury Dark Mode — Negro, Mármol y Oro'. Según las fichas, tres de las seis tomas no son oscuras: CnmtEkLqxyn (2,5-6,5 s) es alfombra crema con bordes azul marino; CeXKNj4pJ4t (28-31,5 s) es alfombra gris con motivos dorados y puf amarillo; fb_anatoliaconcept_lp (12,5-16 s) es recibidor de mármol y salón con alfombra gris desgastada. Solo DaeBzg (negro), CwGbvQpp1G9 (marrón y negro) y tt (azul marino) son oscuras. La propuesta cambió la selección por calidad y no por tono."
+      },
+      {
+        "tipo": "repeticion_visual",
+        "severidad": "baja",
+        "detalle": "Tres de las seis tomas son macros de alfombra con medallón central dentro de 14,5 s: tt (0-3,5 s, azul marino y dorado con medallón crema), CnmtEkLqxyn (7-11 s, azul y crema con medallón) y CwGbvQpp1G9 (11-14,5 s, campo marrón con medallón). Las dos primeras son casi el mismo motivo y van seguidas por otra macro, sin plano de ambiente entre ellas."
+      },
+      {
+        "tipo": "claims_textos",
+        "severidad": "baja",
+        "detalle": "'Negro, mármol y oro': la ficha de DaeBzg dice 'alfombra negra de efecto mármol', no mármol real; el texto puede leerse como material. 'Mármol y oro en cada estancia' generaliza a todas las estancias con tres ambientes. Revisar redacción, por ejemplo 'efecto mármol'. Verificado sin falla: sin precios, porcentajes, teléfonos ni 'Navidad'; ortografía correcta; líneas de 6 palabras o menos; el formato de hero lines [texto, color, tamaño] sí lo acepta engine.py:207-222; el endcard 'Alfombras turcas' es el valor por defecto del pipeline (render_pro.py:86 y pro_textos), no una marca ajena; el audio de origen se descarta (-an en engine.py:135)."
+      },
+      {
+        "tipo": "autoreporte_inexacto",
+        "severidad": "baja",
+        "detalle": "La propuesta dice que DaeBzg no indica la zona concreta. La ficha sí indica 'Ventana 3.0-6.5 limpia' y el hombre aparece a 1,1 s. Además, 'Cuenta PEOPLE_OK' de fb_anatoliaconcept_lp no aparece en su ficha, que dice 'sin personas, texto ni marcas en los 9 frames'. La conclusión de la ventana es correcta; el texto de la nota no."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Añadir tt_anatoliaconcept/7626900505473731861 a inventory.json y analysis/catalog.json (video_path raw/tt_anatoliaconcept/7626900505473731861.mp4, timestamps y people_frames del per_video), o sustituir el hook por una key ya indexada, y luego correr python scripts/render_pro.py recipes/01_DARK_LUXURY_MARMOL_Y_ORO_9x16.json --store cbba --snap para que policy_check valide las ventanas.",
+      "Actualizar recipes/pro_textos.json bajo la clave 01_DARK_LUXURY_MARMOL_Y_ORO_9x16 con la lista texts como objetos (no como cadena JSON) y con el endcard propuesto. Quitar texts_json, endcard_title y endcard_line de la receta para no dejar campos muertos.",
+      "Incluir output_name '01_DARK_LUXURY_MARMOL_Y_ORO_9x16' en la receta y conservar style.",
+      "Fijar la duración final: bajar endcard.dur a 2,5-3 s en pro_textos.json o recortar tomas para que video + cierre queden en 24 s o menos. Si el límite de 18-24 s no incluye el cierre, dejarlo documentado.",
+      "Reemplazar una o dos tomas claras (CnmtEkLqxyn, CeXKNj4pJ4t o fb_anatoliaconcept_lp) por tomas oscuras limpias de la receta 01 para cumplir 'Dark Mode'. Buscar en fichas.json con recetas que incluya 01 y riesgo_politica ninguno.",
+      "Separar las dos macros de medallón seguidas (CnmtEkLqxyn y CwGbvQpp1G9) con un plano de ambiente, o sustituir una.",
+      "Cambiar 'Negro, mármol y oro' por 'Negro, efecto mármol y oro' y revisar 'en cada estancia'.",
+      "Corregir la nota de DaeBzg: la ventana 3,0-6,5 s está indicada como limpia en la ficha, y el hombre está a 1,1 s."
+    ]
+  }
+}

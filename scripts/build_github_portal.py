@@ -78,80 +78,73 @@ def update_skill_v4():
     bm = json.loads((SRC / "brand_references" / "benchmark_teardowns.json").read_text(encoding="utf-8"))
     uniq_cat = [x for x in cat if not x.get("duplicate_of")]
 
-    skill_v4 = f"""---
+    skill_v5 = f"""---
 name: anatolia-creative-director
-description: Executive Creative Director, Cross-Video Remix Architect, Anti-Slop Quality Controller, High-Taste Offer Designer, and Voiceover Ad Engineer for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Optimized for Opus 5.5 and frontier creative agents to produce agency-grade Reels, TikToks, and Meta Ads without generic AI slop.
+description: Creative Director asset index, brand boundaries, and production toolkit for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Designed for frontier models (Opus 5.5+) with maximum creative freedom, originality, and zero rigid templates.
 ---
 
-# Anatolia Concept — Executive Creative Director Skill (v4.1 · Opus 5.5 Edition)
+# Anatolia Concept — Creative Studio (v5.0 · High-Agency Edition)
 
-> **Scale of Verified Assets Ready for You:**
-> - **{len(inv)} videos downloaded** on disk across 12 FB/IG/TikTok accounts (**{len(uniq_cat)} unique videos**, **100% equipped with rich agent descriptions + original social post context + organic views/likes + remix roles + VO compatibility** + **16-frame 4x4 previews** in `contact_sheets_16/` + **201+ unbroken single-take shots**).
-> - **{len(bm)} Global Benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, Architectural Digest, Aesop) fully deconstructed with **16-frame 4x4 contact sheets**.
-> - **{len(mus['tracks'])} High-Taste Editorial & Commercial Music Tracks** across **{len(mus['playlists'])} playlists** (`music_library_pro/`), measured for BPM, `groove_score`, and `best_start_sec`.
-> - **32 Commercial-Free `.ttf` Fonts**, **8 Studio `.wav` SFX**, **6 Executable FFmpeg Color Grades**, **8 Ad Color Combos**, and **7 Pro Transitions + J-Cut/L-Cut Bridges**.
+You have **full creative freedom** as Executive Creative Director and Film Editor for **Anatolia Concept** (luxury Turkish & Persian rugs in Bolivia: Cochabamba, Santa Cruz, La Paz).
+
+**Creative Ethos:** Never force a campaign into a template, checklist, or recycled formula. Treat every Reel, TikTok, or Meta Ad as an original piece of craft — invent fresh visual narratives, unexpected hooks, cross-video remixes, bespoke typography, original pacing, sound design, and color moods tailored to the exact rug, city, and offer. Everything in `references/` is **optional inspiration**, never a cage.
 
 ---
 
-## 1. Zero-Context-Waste Discovery (Read Descriptions + Inspect 16-Frame Sheets!)
+## 1. The Only 3 Hard Boundaries
 
-Never load huge catalogs raw into context. Query exact assets with FULL visual descriptions, original social captions, views/likes, remix roles, and VO compatibility in 1 second:
+1. **People & Origin Policy (Strict):**
+   - **Bolivia (people allowed):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Bolivia IG mirrors).
+   - **External / Lima-Perú (ZERO people, ZERO Peru addresses/logos):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`. Use only segments verified clean (`has_people: false`); never use `BLOCKED_HAS_PEOPLE`.
+2. **Real Craft & Motion Physics:**
+   - Keep `24–30 fps` clips at native `1.00x` speed (slowing them via `setpts` causes choppy stutter; slow-motion only works cleanly on `>=50/60 fps` clips).
+   - Never ship robotic TTS (`edge-tts`) in final ads; use real human or high-quality **ElevenLabs** voiceovers (local samples in `c:\\Users\\alios\\Downloads\\ElevenLabs_*.mp3`) with clean music ducking.
+3. **See What You Cut:**
+   - Visually inspect each clip's **16-frame (4×4) preview** (`contact_sheets_16/<account>/<id>.jpg`) before editing, and inspect rendered frames before delivering.
+
+---
+
+## 2. Raw Asset Library & Fast Discovery
+
+Root workspace: `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\`
+
+- **{len(inv)} downloaded `.mp4` videos** across 12 FB/IG/TikTok accounts -> **{len(uniq_cat)} unique videos** with factual descriptions, original social post captions, organic views/likes, timestamps, and **16-frame (4×4) previews** (`contact_sheets_16/`).
+- **201 unbroken single-take shots (`>=3.8s`)** verified free of hidden internal cuts (`analysis/unbroken_long_shots.json`).
+- **{len(mus['tracks'])} instrumental `.mp3` tracks** across **{len(mus['playlists'])} playlists** (`music_library_pro/`), with measured BPM, groove score, and drop timestamps.
+- **{len(bm)} global luxury benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, AD, Aesop) with 16-frame sheets (`brand_references/benchmark_sheets_16/`).
+- **32 commercial-free `.ttf` fonts** (`brand_references/fonts/`) + **8 studio `.wav` SFX** (`brand_references/sfx/`).
+
+### Fast CLI Queries (inspect without bloating context)
 
 ```powershell
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" stats
-py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --role HOOK_0_2S --vo-clean --full --limit 12
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --search "marmol" --no-people --full --limit 12
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" videos --sort viral --full --limit 10
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" describe fb_AnatoliaconceptSC/1574520983582936
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" longshots --min-dur 4.0 --no-people --limit 15
-py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" music --min-groove 7.5 --limit 15
+py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" music --min-groove 7.0 --limit 15
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" benchmarks --brand zarahome
 ```
 
-**Mandatory 2-Step Verification Before Cutting:**
-1. Run `query_assets.py describe <key>` (or check `analysis/video_descriptions_by_account/<account>.md` / `analysis/video_descriptions_master.json`) to understand the **exact visual scene, original post context, branch/city, policy rule, remix role, VO fit, and native FPS**.
-2. **ALWAYS visually inspect the 16-frame (4x4) preview sheet (`contact_sheets_16/<account>/<id>.jpg`) with `read_file`** before writing a script or cutting a single frame.
+Full factual video dossiers are also browsable in `analysis/video_descriptions_master.json` and `analysis/video_descriptions_by_account/<account>.md`. For rendering, you may use `scripts/master_ad_engine.py` **or** write your own custom FFmpeg / Python / Remotion pipeline whenever your creative concept calls for something more original.
 
 ---
 
-## 2. Non-Negotiable Quality & Anti-Slop Laws
+## 3. Optional Inspiration Archive (`references/`)
 
-1. **ZERO AI SLOP:** Read `references/anti_slop_and_transitions_mastery.md`. Ban robotic TTS (`edge-tts` is ONLY for internal timing drafts — use real human or calibrated **ElevenLabs** voiceovers for final ads), ban cliché openers (*"Transforma tu espacio"*, *"Eleva tu hogar"*), ban identical centered captions on every single clip, and ban whoosh spamming.
-2. **NATIVE `1.00x` SMOOTH 30FPS ALWAYS:** NEVER slow `24–30 fps` clips via `setpts` (causes choppy 10fps stutter). Slow motion is ONLY valid on verified `>=50/60 fps` footage.
-3. **DYNAMIC ACCORDION RHYTHM + J-CUTS / L-CUTS:** Combine clips from different videos using the **4 Continuity Locks** (`references/cross_video_remix_grammar.md`): alternate scale (`Wide -> Macro -> Medium -> Wide`), match camera vector, harmonize light/grade across FB+IG+TikTok, and lead cuts with **J-Cut audio bridges (`0.35–0.55s`)**.
-4. **STRICT PEOPLE POLICY (ZERO EXCEPTIONS):**
-   - **`PEOPLE_OK` (Bolivia):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Anatolia Bolivia IG mirrors).
-   - **`NO_PEOPLE` (External/Peru):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`. ONLY use segments verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE`.
-5. **HIGH-TASTE OFFERS & VOICEOVER DUCKING:** Mix voiceover at `-14 LUFS` with `sidechaincompress` ducking music `-12 dB` automatically (`master_ad_engine.py`). On screen, show ONLY 2–4 kinetic power words synced to spoken beats + 1 of our 4 Luxury Offer Cards (*Jaipur Clean Sale*, *Ruggable Terracotta*, *McGee Urgency*, *Zara Holiday Gold*).
-6. **MANDATORY VISUAL QA:** Before presenting any rendered video to the user, extract 4 frames and inspect them via `read_file` to verify crisp typography readability, bright unobstructed rugs, and zero policy violations.
+Browse selectively only when you want raw inspiration, font metrics, brand color tokens, or study notes — never treat these as mandatory rules:
 
----
-
-## 3. Complete Reference Bibles (`references/`)
-
-| File | Purpose for Opus 5.5 Agents |
-| :--- | :--- |
-| `references/video_descriptions_index.md` | Master guide to all **621 video descriptions & social context dossiers**, viral top-15, and top VO-clean clips. |
-| `references/anti_slop_and_transitions_mastery.md` | 8 Deadly Sins of AI Slop, J-Cut/L-Cut audio bridges, visual transition matrix, 5-step Opus 5.5 workflow. |
-| `references/cross_video_remix_grammar.md` | Native 30fps smoothness laws, FB+IG+TikTok optical harmonization, 4 Continuity Locks, 6 remix blueprints. |
-| `references/taste_and_rhythm_bible.md` | 7-dimension High-Taste vs Amateur checklist, 5 dynamic pacing curves, music blacklist. |
-| `references/voiceover_and_offer_playbook.md` | Exact VO word budgets (`15s/22s/30s`), 4 Voice Personas, ElevenLabs params, ducking spec, 8 Bolivia VO+Offer scripts. |
-| `references/ad_blueprints_teardown.md` | Director-level 16-frame teardown of all **{len(bm)} Global Benchmark Reels**. |
-| `references/music_library_pro_index.md` | Full index of all **{len(mus['tracks'])} High-Taste Music Tracks** across 12 playlists. |
-| `references/forensic_audio_music_analysis.md` | Empirical BPM, spectral warmth (Hz), speech %, and real transcripts of global luxury Reels. |
-| `references/offer_typography_recipes.md` | Pixel-exact 9:16 layouts & `.ttf` font pairings for all 5 Offer/Cover Systems. |
-| `references/color_and_grading_palettes.md` | 6 FFmpeg Color Grading filters + 8 curated multi-color ad palettes. |
-| `references/camera_openings_and_transitions.md` | 12 proven 0–2s camera openings + 8 approved transitions. |
-| `references/social_benchmarks.md` | Verified live Instagram & Web reference URLs across 11 global brands. |
-| `references/brand_tokens.json` | Machine-readable JSON of all extracted global brand design tokens. |
+- **Catalogs & Indexes:** `video_descriptions_index.md`, `music_library_pro_index.md`, `brand_tokens.json`, `social_benchmarks.md`.
+- **Global Study & Inspiration:** `ad_blueprints_teardown.md` (48 global Reels), `forensic_audio_music_analysis.md`, `offer_typography_recipes.md`, `color_and_grading_palettes.md`, `camera_openings_and_transitions.md`.
+- **Creative Notes (use or break freely):** `anti_slop_and_transitions_mastery.md`, `cross_video_remix_grammar.md`, `taste_and_rhythm_bible.md`, `voiceover_and_offer_playbook.md`.
 """
-    (skill_dir / "SKILL.md").write_text(skill_v4, encoding="utf-8")
+    (skill_dir / "SKILL.md").write_text(skill_v5, encoding="utf-8")
 
     # Sync globally to C:\Users\alios\.agents\skills\anatolia-creative-director
     if GLOBAL_SKILL.exists():
         shutil.rmtree(GLOBAL_SKILL)
     shutil.copytree(skill_dir, GLOBAL_SKILL)
-    print(f"[SKILL v4.0 SYNCED GLOBALLY] -> {GLOBAL_SKILL}")
+    print(f"[SKILL v5.0 HIGH-AGENCY SYNCED GLOBALLY] -> {GLOBAL_SKILL}")
 
 
 def build_repo():
@@ -389,7 +382,7 @@ def build_repo():
     <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.1</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.0 (Alta Libertad)</button>
   </div>
 
   <!-- TAB 1: VIDEOS -->
@@ -510,7 +503,7 @@ def build_repo():
   <!-- TAB 7: OPUS 5.5 SKILL -->
   <section id="pSkill" class="panel">
     <div class="bar">
-      <span style="color:#cbd5e1;font-size:13px;">Skill maestro v4.0 optimizado para <b>Opus 5.5</b> (también instalado globalmente en <code>C:\\Users\\alios\\.agents\\skills\\anatolia-creative-director</code>).</span>
+      <span style="color:#cbd5e1;font-size:13px;">Skill v5.0 de <b>máxima libertad creativa</b> para <b>Opus 5.5</b> (sin plantillas rígidas; sincronizado en <code>C:\\Users\\alios\\.agents\\skills\\anatolia-creative-director</code>).</span>
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
@@ -694,8 +687,7 @@ function renderVideos() {{
         <div style="display:flex;flex-wrap:wrap;gap:4px;">${{(x.roles||[]).slice(0,4).map(r => `<span class="tag" style="color:var(--gold);">${{r}}</span>`).join('')}}</div>
         <div><b>Descripción visual:</b> ${{esc(x.sum)}}</div>
         ${{x.cap ? `<div style="font-size:11.5px;color:#d6d1c7;background:rgba(255,255,255,.03);border-left:2px solid var(--gold);padding:6px 8px;"><b>Contexto original (${{esc(x.city)}}${{x.date?' · '+x.date:''}}):</b> ${{esc(x.cap.slice(0,220))}}${{x.cap.length>220?'…':''}}</div>` : ''}}
-        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${{x.styles.join(', ')}} · <b>Colores:</b> ${{x.colors.join(', ')}}</div>
-        <div style="color:var(--muted);font-size:11px;"><b>Música sugerida:</b> ${{(x.pl||[]).join(', ')}} · <b>Grade:</b> <code>${{x.grade||''}}</code></div>
+        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${{x.styles.join(', ')}} · <b>Colores:</b> ${{x.colors.join(', ')}} · <b>Cámara:</b> ${{esc(x.motion)}}</div>
         <div class="segs">${{x.segs.length ? x.segs.map(s => `${{s.start}}s–${{s.end}}s (${{s.has_people?'Personas OK':'Limpio'}}): ${{s.desc}}`).join('<br/>') : 'Sin tramos limpios'}}</div>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
           <button class="tab" style="padding:4px 10px;font-size:11px;" onclick="copyVideoContext('${{x.key}}');this.textContent='✅ Dossier copiado';setTimeout(()=>this.textContent='📋 Copiar Dossier Agente',1400)">📋 Copiar Dossier Agente</button>
@@ -751,7 +743,7 @@ function renderMusic() {{
 
 function copySkill() {{
   navigator.clipboard.writeText(docSkill.textContent);
-  alert('SKILL.md v4.0 copiado al portapapeles.');
+  alert('SKILL.md v5.0 copiado al portapapeles.');
 }}
 </script>
 </body>

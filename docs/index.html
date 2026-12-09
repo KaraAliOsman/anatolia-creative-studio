@@ -96,7 +96,7 @@
     <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v4.1</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.0 (Alta Libertad)</button>
   </div>
 
   <!-- TAB 1: VIDEOS -->
@@ -217,7 +217,7 @@
   <!-- TAB 7: OPUS 5.5 SKILL -->
   <section id="pSkill" class="panel">
     <div class="bar">
-      <span style="color:#cbd5e1;font-size:13px;">Skill maestro v4.0 optimizado para <b>Opus 5.5</b> (también instalado globalmente en <code>C:\Users\alios\.agents\skills\anatolia-creative-director</code>).</span>
+      <span style="color:#cbd5e1;font-size:13px;">Skill v5.0 de <b>máxima libertad creativa</b> para <b>Opus 5.5</b> (sin plantillas rígidas; sincronizado en <code>C:\Users\alios\.agents\skills\anatolia-creative-director</code>).</span>
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
@@ -401,8 +401,7 @@ function renderVideos() {
         <div style="display:flex;flex-wrap:wrap;gap:4px;">${(x.roles||[]).slice(0,4).map(r => `<span class="tag" style="color:var(--gold);">${r}</span>`).join('')}</div>
         <div><b>Descripción visual:</b> ${esc(x.sum)}</div>
         ${x.cap ? `<div style="font-size:11.5px;color:#d6d1c7;background:rgba(255,255,255,.03);border-left:2px solid var(--gold);padding:6px 8px;"><b>Contexto original (${esc(x.city)}${x.date?' · '+x.date:''}):</b> ${esc(x.cap.slice(0,220))}${x.cap.length>220?'…':''}</div>` : ''}
-        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${x.styles.join(', ')} · <b>Colores:</b> ${x.colors.join(', ')}</div>
-        <div style="color:var(--muted);font-size:11px;"><b>Música sugerida:</b> ${(x.pl||[]).join(', ')} · <b>Grade:</b> <code>${x.grade||''}</code></div>
+        <div style="color:var(--muted);font-size:11.5px;"><b>Estilos:</b> ${x.styles.join(', ')} · <b>Colores:</b> ${x.colors.join(', ')} · <b>Cámara:</b> ${esc(x.motion)}</div>
         <div class="segs">${x.segs.length ? x.segs.map(s => `${s.start}s–${s.end}s (${s.has_people?'Personas OK':'Limpio'}): ${s.desc}`).join('<br/>') : 'Sin tramos limpios'}</div>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
           <button class="tab" style="padding:4px 10px;font-size:11px;" onclick="copyVideoContext('${x.key}');this.textContent='✅ Dossier copiado';setTimeout(()=>this.textContent='📋 Copiar Dossier Agente',1400)">📋 Copiar Dossier Agente</button>
@@ -458,7 +457,7 @@ function renderMusic() {
 
 function copySkill() {
   navigator.clipboard.writeText(docSkill.textContent);
-  alert('SKILL.md v4.0 copiado al portapapeles.');
+  alert('SKILL.md v5.0 copiado al portapapeles.');
 }
 </script>
 </body>

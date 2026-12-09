@@ -1,0 +1,117 @@
+{
+  "recipe_id": "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16",
+  "propuesta": {
+    "recipe_id": "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16",
+    "clips": [
+      {
+        "key": "tt_anatoliaconcept/7086951043115912453",
+        "start": 0.5,
+        "end": 3.9,
+        "has_people": false,
+        "nota": "Alfombra roja enrollada que se desenrolla, sin personas ni texto (per_video: tramo 0.5-3.9 limpio). Cuenta sin personas. No está en inventory.json ni catalog.json."
+      },
+      {
+        "key": "tt_anatoliaconcept/7090605546893626629",
+        "start": 0.6,
+        "end": 4.6,
+        "has_people": false,
+        "nota": "Macro de textura gris con relieve, sin personas (per_video: limpio 0.5-4.8). La sala aparece desde 5.5 s, fuera del tramo. Cuenta sin personas. No está indexada."
+      },
+      {
+        "key": "tt_anatoliaconcept_s/7626498537588821268",
+        "start": 11.5,
+        "end": 16,
+        "has_people": false,
+        "nota": "Medallón crema y burdeos desplegado, sin personas (per_video: tramo limpio 9.7-16.3). Las manos de 1-7.5 s quedan fuera. No está indexada."
+      },
+      {
+        "key": "tt_anatolia_concept_cbba/7674268864208702727",
+        "start": 24,
+        "end": 28,
+        "has_people": false,
+        "nota": "Sala con alfombra beige lineal, sin personas en 24-28 s. Persona en 28,55 s queda fuera al acotar a 28 s. Texto quemado del inicio fuera del tramo."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/3982606468670038",
+        "start": 0,
+        "end": 4,
+        "has_people": true,
+        "nota": "Una persona despliega la alfombra en 0-2,8 s y la sujeta en 2,8-4 s (per_video confirma personas). Cuenta PEOPLE_OK y la receta 09 lo permite. Sin logo ni texto."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":2.9,\"kicker\":\"ALFOMBRAS TURCAS\",\"lines\":[\"Color que\",[\"se despliega\",\"gold\"]]},{\"type\":\"caption\",\"at\":3.6,\"until\":6.8,\"text\":\"Cada hilo con *relieve*\"},{\"type\":\"caption\",\"at\":7.6,\"until\":11.4,\"text\":\"Medallón crema y *burdeos*\"},{\"type\":\"caption\",\"at\":12.1,\"until\":15.4,\"text\":\"Tu sala, *más acogedora*\"},{\"type\":\"caption\",\"at\":16.1,\"until\":19.4,\"text\":\"El color que *eleva* tu espacio\"}]",
+    "endcard_title": "Encuentra la tuya",
+    "endcard_line": "Modernas y clásicas para *tu espacio*",
+    "cambios": [
+      "Sustituí las 5 tomas originales por 5 tomas de fichas con recetas que incluyen 09, riesgo_politica 'ninguno', uso hook/b_roll y calidad 7-8. Las originales (7662473025308167432, 7655073607361662228, 7678438284728519944, 7654723983358594311, 7665460666798509332) no aparecen entre las 40 candidatas de fichas, así que no pude comprobarlas.",
+      "Cuatro de las cinco tomas nuevas no tienen personas en el tramo; la quinta (fb_anatoliaconcept_lp, cuenta PEOPLE_OK) tiene persona y la receta 09 lo permite. Ninguna toma lleva riesgo 'recortar', así que no hay zonas que recortar.",
+      "Tramos acotados para no incluir personas o texto quemado: 7674268864208702727 pasa de 24-29 s a 24-28 s porque hay persona en 28,55 s.",
+      "Quité el texto 'Cuando solo quieres una cosa…' (se refería al celular rechazado, que ya no está) y el tag 'MISMA SALA / Otro diseño' (las tomas nuevas no son la misma sala). Textos nuevos: máximo 4-6 palabras por línea, sin precios, descuentos, teléfonos, direcciones ni nombres de tienda, sin 'Navidad' y sin afirmaciones de origen.",
+      "Endcard: 'Modernas y clásicas, en todos los tamaños' (7 palabras) pasa a 'Modernas y clásicas para tu espacio' (6 palabras). El título se mantiene.",
+      "Duración: clips 19,9 s (3,4 + 4,0 + 4,5 + 4,0 + 4,0) dentro de 18-24 s; con el endcard de 4 s el total es 23,9 s.",
+      "BLOQUEO: 3 de las 5 claves (tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7090605546893626629 y tt_anatoliaconcept_s/7626498537588821268) tienen datos en analysis/per_video pero no aparecen en inventory.json ni analysis/catalog.json. render_pro.py sale con 'No esta en el catalogo/inventario' hasta regenerar el índice. Las otras 2 sí están indexadas."
+    ],
+    "razon": "Las cinco tomas nuevas salen de fichas con recetas que incluyen 09, riesgo 'ninguno', uso hook o b_roll y calidad 7-8, y sus tramos se comprobaron en analysis/per_video (usable_segments y people_frames). Cuatro no tienen personas y la quinta tiene una persona que la receta 09 permite; el total de clips es 19,9 s y con el endcard 23,9 s. Antes de renderizar hay que regenerar el inventario, porque tres claves no están en inventory.json ni en catalog.json y render_pro.py se detendría; no modifiqué ningún archivo."
+  },
+  "critica": {
+    "recipe_id": "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "integracion_render",
+        "severidad": "alta",
+        "detalle": "Los textos y el endcard propuestos (texts_json, endcard_title, endcard_line) están dentro del JSON de receta, pero scripts/render_pro.py (líneas 113-114) toma los textos de recipes/pro_textos.json indexados por output_name, y ese archivo no se toca en la propuesta. La entrada '09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16' de pro_textos.json sigue con los textos antiguos: 'Cuando solo quieres *una cosa*' (0.2-5.5 s), el tag 'MISMA SALA / Otro diseño' (9.7-14.5 s), 'Tu rincón *favorito*' (14.7-19.0 s) y el endcard 'Modernas y clásicas, en *todos los tamaños*'. Al renderizar saldrían exactamente los textos que la propuesta dice haber quitado, incluido el tag falso 'MISMA SALA'. El campo output_name tampoco existe en el JSON propuesto (usa recipe_id), así que la búsqueda de textos depende del nombre del archivo."
+      },
+      {
+        "tipo": "inventario",
+        "severidad": "alta",
+        "detalle": "Verificado con un script contra inventory.json y analysis/catalog.json: tres claves no están indexadas: tt_anatoliaconcept/7086951043115912453 (clip 1), tt_anatoliaconcept/7090605546893626629 (clip 2) y tt_anatoliaconcept_s/7626498537588821268 (clip 3). Sí existen en analysis/per_video. render_pro.py línea 77 lanza 'No esta en el catalogo/inventario' y no renderiza. La propuesta lo declara, pero el resultado no es renderizable hasta regenerar el índice (build_catalog.py) o cambiar esas tomas."
+      },
+      {
+        "tipo": "alcance_cuenta",
+        "severidad": "media",
+        "detalle": "La receta declara 'SOLO Bolivia PEOPLE_OK'. Los clips 1 y 2 (tt_anatoliaconcept, 7.4 s de los 19.9 s, incluido el gancho) vienen de analysis/video_descriptions_by_account/tt_anatoliaconcept.md, que dice 'Origen: Cuenta hermana Lima @anatoliaconcept (TikTok) (Externa / Lima, Perú (SOLO PRODUCTO))'. La ficha de la clip 1 además pone tiendas ['cbba'], lo que contradice el origen. La propuesta no menciona el origen. Los tramos no tienen personas, así que la política de personas se cumple; el problema es el alcance Bolivia. Hay que confirmar con el usuario si una cuenta externa de Lima entra en esta receta o sustituir esas dos tomas por cuentas bolivianas."
+      },
+      {
+        "tipo": "claim_origen",
+        "severidad": "media",
+        "detalle": "El kicker del hero es 'ALFOMBRAS TURCAS'. La ficha de la clip 1 describe la alfombra como 'Alfombra afgana roja con gules geométricos', así que el texto contradice la fuente. Además, la propia propuesta declara 'sin afirmaciones de origen' en sus textos nuevos, y este kicker lo incumple. Es una afirmación de origen no verificada en la primera pantalla."
+      },
+      {
+        "tipo": "clip_calidad",
+        "severidad": "baja",
+        "detalle": "El clip 5 (fb_anatoliaconcept_lp/3982606468670038) viene de una fuente de 360x640 según per_video (visual_quality 6, hook_potential 6), más baja que el resto, y se usa como cierre antes del endcard, con una persona sujetando la alfombra en 0-4 s. Está permitido (cuenta cbba PEOPLE_OK), pero el cierre queda débil y el escalado a 1080x1920 puede verse blando. La ficha ofrece una ventana sin personas (17,2-20,3 s; per_video marca limpio 17,5-20,48 s)."
+      },
+      {
+        "tipo": "arco_repeticion",
+        "severidad": "baja",
+        "detalle": "Tres de los cinco clips son acciones de desenrollado: la clip 1 (alfombra roja afgana), la clip 3 (medallón crema y burdeos) y la clip 5 (alfombra roja con medallón y borde azul). Las clips 1 y 5 se parecen en color y acción, así que el cierre repite el gancho. Al final de la pieza el arco es hook -> textura -> medallón -> sala -> desenrollado con persona -> endcard, y el cierre no aporta una resolución distinta."
+      },
+      {
+        "tipo": "esquema_receta",
+        "severidad": "baja",
+        "detalle": "El JSON propuesto usa recipe_id en lugar de output_name y 'nota' en lugar de 'note'; no tiene 'style' ni 'output_name'. El 'style' del original sigue describiendo el concepto descartado (mano que rechaza celular, rincón de lectura, cenital). Si la propuesta reemplaza el archivo original, el estilo queda desactualizado y render_pro no encuentra el nombre de salida."
+      },
+      {
+        "tipo": "cambio_mal_justificado",
+        "severidad": "baja",
+        "detalle": "El cambio 1 afirma que las cinco claves originales (7662473025308167432, 7655073607361662228, 7678438284728519944, 7654723983358594311, 7665460666798509332) no aparecen en fichas.json y que por eso no pudo comprobarlas. Las cinco sí están en fichas.json, con ventana y notas. La justificación es incorrecta, aunque no cambia el resultado porque ya no se usan."
+      },
+      {
+        "tipo": "verificacion_clip4",
+        "severidad": "baja",
+        "detalle": "La clip 4 (tt_anatolia_concept_cbba/7674268864208702727) recorta a 24-28 s porque el cambio 3 dice que hay una persona en 28,55 s. La ficha dice 'Ventana 24-29 s sin personas', y per_video marca como limpio el segmento 21-47 s. El recorte es conservador y la ventana 24-28 cae dentro de la ficha, pero la afirmación de la persona en 28,55 s no está respaldada por las fuentes revisadas."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Pasar los textos y el endcard a recipes/pro_textos.json bajo la clave '09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16' (formato texts/endcard) y quitar texts_json del JSON de receta. Confirmar que el render lee la entrada nueva y no la antigua.",
+      "Regenerar el inventario y el catálogo (build_catalog.py / organize_library.py) y volver a comprobar que las cinco claves estén indexadas antes de render_pro.py. Alternativa: sustituir las tres claves no indexadas por fichas ya indexadas.",
+      "Preguntar al usuario si la cuenta externa tt_anatoliaconcept (Lima, Perú) puede entrar en una receta 'SOLO Bolivia'. Si no, sustituir clips 1 y 2 por tomas de cuentas bolivianas con persona-policy compatible.",
+      "Quitar 'ALFOMBRAS TURCAS' del kicker, o usar un kicker sin afirmación de origen, y mantener la regla de la propuesta de no afirmar origen.",
+      "Cambiar el clip 5 por la ventana sin personas 17,5-20,4 s de la misma clave (per_video la marca limpia) y ajustar la duración total.",
+      "Renombrar recipe_id a output_name, usar 'note' en vez de 'nota', y actualizar 'style' al concepto final. Confirmar el nombre del archivo para que la búsqueda de textos por nombre funcione.",
+      "Corregir la justificación del cambio 1: las cinco claves originales sí están en fichas.json.",
+      "Reducir la repetición de desenrollados en el arco, por ejemplo cambiando el cierre por una toma de sala sin desenrollado."
+    ]
+  }
+}

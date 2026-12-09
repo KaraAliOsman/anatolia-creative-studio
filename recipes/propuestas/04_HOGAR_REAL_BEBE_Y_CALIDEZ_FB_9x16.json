@@ -1,0 +1,120 @@
+{
+  "recipe_id": "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16",
+  "propuesta": {
+    "recipe_id": "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16",
+    "clips": [
+      {
+        "key": "ig_casalfombras/DSk-E7lgegZ",
+        "start": 0.5,
+        "end": 4.5,
+        "has_people": false,
+        "nota": "Dormitorio con alfombra bajo la cama. Cuenta NO_PEOPLE, sin personas ni manos. Destello blanco en 6,5 s, fuera del tramo."
+      },
+      {
+        "key": "fb_anatoliabolivia/5607235719393192",
+        "start": 6,
+        "end": 9.4,
+        "has_people": false,
+        "nota": "Primer plano de textura en sala. Sin personas ni texto. Empieza en 6,0 s porque el baul sale del encuadre. Audio no revisado: silenciar."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/495923059280563",
+        "start": 4.6,
+        "end": 8.6,
+        "has_people": false,
+        "nota": "Reveal de alfombra a sala, plano continuo. Sin personas, texto ni logo. Audio no caracterizado: no usar el audio original."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CnzWeF6t8Cn",
+        "start": 4.2,
+        "end": 7.7,
+        "has_people": false,
+        "nota": "Textura gris con grietas, cortes de 1-3 s. Cuenta NO_PEOPLE, sin personas ni texto. Tramo mas nitido 4,2-5,4 s. Audio no verificable."
+      },
+      {
+        "key": "fb_anatoliabolivia/569306829336455",
+        "start": 15.4,
+        "end": 18.9,
+        "has_people": false,
+        "nota": "Sala luminosa con alfombra completa, vertical 9:16 limpio. Sin personas, texto ni logo."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/1053169369672448",
+        "start": 12.5,
+        "end": 16.5,
+        "has_people": false,
+        "nota": "Plano secuencia de casa en ambientes reales. Sin personas, texto ni marcas. No usar 43-51 s (objeto en el suelo). Sin riesgo de recorte en la ventana."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":3.3,\"lines\":[[\"Donde\",\"white\"],[\"crecen\",\"gold\"]],\"sub\":\"los mejores recuerdos\"},{\"type\":\"caption\",\"at\":3.5,\"until\":6.8,\"text\":\"Suave para *cada paso*\"},{\"type\":\"tag\",\"at\":7.6,\"until\":10.8,\"label\":\"CADA DETALLE\",\"title\":\"Pura suavidad\"},{\"type\":\"caption\",\"at\":11.8,\"until\":14.6,\"text\":\"Calidez en *cada ambiente*\"},{\"type\":\"caption\",\"at\":15.2,\"until\":18.2,\"text\":\"Textura que *abraza* el suelo\"},{\"type\":\"caption\",\"at\":18.6,\"until\":21.8,\"text\":\"Para *los que más quieres*\"}]",
+    "endcard_title": "Tu hogar, más cálido",
+    "endcard_line": "Alfombras turcas para *toda la familia*",
+    "cambios": [
+      "Verificacion: filtre fichas.json con python (792 fichas; 112 con la receta 04; tras excluir bloqueado y no_usar quedaron 111: 84 con riesgo ninguno y 27 con recortar). Elegi 6 tomas con riesgo ninguno, uso b_roll/textura_macro/hook y calidad 7-8.",
+      "Sustitui las 6 tomas originales. Quite las dos con bebe: fb_AnatoliaconceptSC/1480658350465544 (el fichas indica menor identificable con consentimiento sin confirmar, calidad 6) y ig_anatolia_santacruz/DchOCM2J4vE (no existe en fichas.json, sin verificar). Quite fb_AnatoliaconceptSC/1649910816557600 (calidad 9, pero hay una persona en 6-7 s dentro de su ventana) y fb_anatoliabolivia/815567013612406 (calidad 7).",
+      "Todas las tomas quedan con has_people = false. Ninguna toma con personas, calidad 7 o mas y riesgo distinto de bloqueado tiene una ventana limpia verificada, asi que la parte humana y el bebe de la receta original se pierden. Es la decision a revisar si quieres mantener el estilo de personas.",
+      "Duracion total 22,4 s (4,0 + 3,4 + 4,0 + 3,5 + 3,5 + 4,0), dentro de 18-24 s, con tomas de 3,4 a 4,0 s.",
+      "Textos reescritos: maximo 6 palabras por linea, sin precios, descuentos, telefonos, direcciones ni nombres de tienda, sin la palabra Navidad y sin afirmaciones de origen. Mantuve el hero original con 'los mejores recuerdos' y el endcard original.",
+      "Formato de lines: use [[texto, color]] como indica la especificacion. El pro_textos.json actual mezcla strings y arrays ([texto, color]); conviene comprobar que render_pro acepte este formato antes de renderizar.",
+      "Audio: varias fichas dicen 'audio no revisado' o 'no verificable'. Recomiendo silenciar o usar la musica de la receta en las 6 tomas."
+    ],
+    "razon": "Propongo sustituir las seis tomas por clips sin personas, con riesgo_politica 'ninguno', calidad 7-8 y recetas que incluyen el id 04, para que la receta cumpla las reglas de personas en cualquiera de sus cuentas sin depender de revisar cada fotograma. Quito el bebe porque el menor es identificable y el consentimiento no esta verificado. El precio de esta version es que pierde el componente humano del estilo, y esa decision queda para ti. Los textos son breves, en espanol y sin datos no verificables."
+  },
+  "critica": {
+    "recipe_id": "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "pipeline_textos_no_aplicados",
+        "severidad": "alta",
+        "detalle": "La propuesta pone los textos y el endcard en campos de la receta (texts_json, endcard_title, endcard_line) que ningun codigo lee. render_pro.py toma los textos de C:/Users/alios/Downloads/anatolia_video_factory/recipes/pro_textos.json (TEXTOS_PATH, linea 33) indexados por output_name (linea 114: textos.get(output_name)). Un grep de 'texts_json|endcard_title' en el proyecto no devuelve ningun lector. Sin error, el render usaria la entrada actual de 04 en pro_textos.json (hero, 'Suave para cada paso' 3,5-6,8 s, 'Calidez en cada ambiente' 15,4-19,2 s y el endcard), sin los 3 textos nuevos ni el tag 'CADA DETALLE' de 7,6 s. Ademas, el cambio de formato de lines a [[texto,color]] no se comprobo contra render_pro, aunque la propuesta lo reconoce."
+      },
+      {
+        "tipo": "estilo_receta_sin_personas",
+        "severidad": "alta",
+        "detalle": "La receta se define como 'Human Storytelling Emocional... bebe jugando, calidez familiar' y la propuesta deja 6/6 clips con has_people=false y quita el bebe. Los textos siguen hablando de personas ('Para los que mas quieres', 'toda la familia', 'Calidez...') sobre planos sin personas. La propuesta lo declara como decision para el usuario, pero el resultado ya no cumple la definicion de la receta 04 y no debe renderizarse sin esa decision."
+      },
+      {
+        "tipo": "duracion_total_fuera_de_rango",
+        "severidad": "media",
+        "detalle": "La duracion de 22,4 s solo suma los clips. render_pro.py (linea 87) aplica endcard dur 4,0 por defecto, porque el 04 de pro_textos.json no define dur, y engine.py (lineas 468-469) suma ese tiempo al total: rough_total = suma de shots + endd. El video renderizado seria de 26,4 s, por encima del rango 18-24 s que pide el control (4)."
+      },
+      {
+        "tipo": "contradiccion_regla_origen",
+        "severidad": "baja",
+        "detalle": "cambios dice 'sin afirmaciones de origen', pero el endcard 'Alfombras turcas para toda la familia' la hace. Ese copy es original (pro_textos.json, linea 37), asi que es una contradiccion de la propuesta con su propia regla y no un error nuevo."
+      },
+      {
+        "tipo": "cambio_no_declarado",
+        "severidad": "baja",
+        "detalle": "La caption original 'Calidez en cada ambiente' estaba en 15,4-19,2 s (pro_textos.json, linea 35) y la propuesta la mueve a 11,8-14,6 s sin mencionarlo en cambios. El hero y el endcard si coinciden con el original."
+      },
+      {
+        "tipo": "variedad_visual_baja",
+        "severidad": "baja",
+        "detalle": "Cuatro de las seis tomas son salas beige o grises con alfombra abstracta de composicion muy parecida: 5607235719393192 y 569306829336455 (fb_anatoliabolivia), 495923059280563 y 1053169369672448 (fb_anatoliaconcept_lp) y CnzWeF6t8Cn. El arco de 22 s se apoya en planos casi iguales."
+      },
+      {
+        "tipo": "metadatos_de_cambios_inexactos",
+        "severidad": "baja",
+        "detalle": "cambios dice calidad 7-8 para las tomas elegidas, pero ig_casalfombras/DSk-E7lgegZ tiene calidad_ficha 9 (fichas.json, linea 4418). La toma fb_anatoliaconcept_lp/495923059280563 es 720x1280 segun su ficha, por debajo del 1080x1920 de la especificacion; la propuesta no lo menciona."
+      },
+      {
+        "tipo": "verificacion_incompleta_catalogo",
+        "severidad": "baja",
+        "detalle": "Las keys se verificaron solo contra analysis/fichas/fichas.json. render_pro.py (recipe_to_spec y policy_check) las busca en load_index() y aplica people_frames de ese catalogo. La propuesta no comprobo que existan ahi ni que sus people_frames caigan fuera de las ventanas."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Mover texts y endcard a C:/Users/alios/Downloads/anatolia_video_factory/recipes/pro_textos.json, en la entrada '04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16' (o cambiar render_pro.py para leer texts_json). Incluir los 6 textos con sus tiempos y un dur explicito en el endcard. Despues ejecutar render_pro.py --snap sobre la receta y revisar el spec generado antes de renderizar.",
+      "Decidir con el usuario, antes de renderizar, si la pieza va sin personas. Si se mantiene, reescribir 'Para los que mas quieres' y 'toda la familia' para que no describan personas que no aparecen. Si no, cambiar el estilo de la receta o reincorporar clips con personas verificados.",
+      "Ajustar la duracion: fijar el dur del endcard y dejar clips + endcard dentro de 18-24 s. Con endcard de 4,0 s, los clips deben sumar 20 s o menos (hoy suman 22,4 s). Por ejemplo, recortar 5607235719393192 o quitar una toma de 3,5 s.",
+      "Corregir la regla de cambios: quitar 'sin afirmaciones de origen' o reconocer que el endcard 'turcas' se mantiene por ser copy original.",
+      "Reducir la similitud: sustituir una de las salas beige de fb_anatoliabolivia (5607235719393192 o 569306829336455) por una toma de composicion o color distintos, o documentar que se acepta.",
+      "Corregir cambios: DSk tiene calidad 9, no 7-8; reportar el movimiento de 'Calidez en cada ambiente' de 15,4 a 11,8 s; mencionar que 495923059280563 es 720x1280.",
+      "Confirmar, antes del render, que las 6 keys existen en load_index() (el catalogo que usa render_pro.py) y que sus people_frames no caen dentro de las ventanas.",
+      "No requiere cambio (verificado): las 6 keys existen en fichas.json (lineas 1439, 1478, 2414, 3725, 4403, 7446); cada tramo cae dentro de su ventana; riesgo_politica 'ninguno' en 6/6; las 6 incluyen la receta 04 (112 apariciones, igual al dato de la propuesta); no hay keys repetidas; clips suman 22,4 s; ningun texto menciona Navidad, precios ni telefonos. El audio original no es riesgo: engine.py (linea 508) pone los clips en muted."
+    ],
+    "level": "medium"
+  }
+}

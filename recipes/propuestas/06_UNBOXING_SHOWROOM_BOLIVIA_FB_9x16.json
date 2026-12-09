@@ -1,0 +1,131 @@
+{
+  "recipe_id": "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16",
+  "propuesta": {
+    "recipe_id": "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16",
+    "clips": [
+      {
+        "key": "fb_AnatoliaconceptSC/1418413160340213",
+        "start": 14.5,
+        "end": 17.5,
+        "has_people": false,
+        "nota": "Textura macro sin personas (hook). riesgo recortar: etiqueta blanca 'SUPER ROSE' (~19 s) y personas (19-26 s) quedan fuera; no alargar el tramo."
+      },
+      {
+        "key": "fb_anatoliabolivia/2166250553735844",
+        "start": 4.4,
+        "end": 7.15,
+        "has_people": false,
+        "nota": "Alfombra desplegada de la pared al suelo, sala instalada. Sin texto ni marca. Hombre de 0-3,6 s fuera de la ventana. 2,75 s, en el minimo permitido."
+      },
+      {
+        "key": "fb_AnatoliaconceptSC/2059227564720208",
+        "start": 7,
+        "end": 11,
+        "has_people": true,
+        "nota": "Asesora alisando la alfombra (permitido: cuenta PEOPLE_OK, receta 06). riesgo recortar: 'ALFOMBRAS TURCAS' (22,4 s), cartel 'precios accesibles' (1,3 s) y logo final (25,4 s) quedan fuera; no extender pasado ~21 s."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/885238971165519",
+        "start": 19,
+        "end": 22.5,
+        "has_people": false,
+        "nota": "Pasillo y sala moderna sin personas. Vendedora (4-17,5 s) y logo propio (25,8 s) fuera de la ventana."
+      },
+      {
+        "key": "fb_AnatoliaconceptSC/1841343224312333",
+        "start": 14.2,
+        "end": 18.2,
+        "has_people": false,
+        "nota": "Alfombras beige, gris y marmoladas en el suelo, calidad 8. Vendedora (3-12 s) y textos de 1 s y 3,8 s fuera. Tarjeta final con tienda y direccion fuera. Verificar en render."
+      },
+      {
+        "key": "fb_anatoliaconcept_lp/757091734135326",
+        "start": 49.5,
+        "end": 53.5,
+        "has_people": false,
+        "nota": "Sala con alfombra instalada, sin personas (cierre). Marca de agua propia @ANATOLIACONCEPT en esquina inferior derecha: se deja o se recorta segun se prefiera."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":3.0,\"kicker\":\"RECIÉN LLEGADAS\",\"lines\":[[\"Tu alfombra\",\"white\",150],[\"ya está aquí\",\"gold\",150]],\"size\":150},{\"type\":\"caption\",\"at\":3.0,\"until\":5.75,\"text\":\"Del rollo *al piso*\"},{\"type\":\"caption\",\"at\":5.75,\"until\":9.75,\"text\":\"Así se despliega *a la vista*\"},{\"type\":\"caption\",\"at\":9.75,\"until\":13.25,\"text\":\"Del showroom a *tu sala*\"},{\"type\":\"caption\",\"at\":13.25,\"until\":17.25,\"text\":\"Elígela *en tienda*\"},{\"type\":\"caption\",\"at\":17.25,\"until\":21.25,\"text\":\"Y disfrútala *en casa*\"}]",
+    "endcard_title": "Te esperamos",
+    "endcard_line": "Nueva colección *en tienda*",
+    "cambios": [
+      "Clips: de 5 tomas a 6, 21,25 s en total. Solo 1 toma con personas (2059227564720208, permitida porque la cuenta es PEOPLE_OK y la receta 06 las pide). Las demas son tramos sin personas verificados en las fichas.",
+      "Hook: el clip con personas 1418413160340213 (0,5-4,5 s) pasa a 14,5-17,5 s, tramo limpio de textura macro de la misma key. Riesgo recortar: la etiqueta 'SUPER ROSE' queda fuera de la ventana.",
+      "Sustituidos 1513225430771064 (no aparece como ficha de la receta 06 y tiene recetas vacias), 1539889840409158 (ventana con personas, riesgo recortar por cartel 'OFERTA -50%' a ~99 s), 1433568901965615 (ficha de la receta 04) y 1496482475608354 (ficha de la receta 05) por tomas de la receta 06 con calidad alta y riesgo ninguno o recortar controlado.",
+      "Hero: se quita 'Directo de Turquía'. Es una afirmacion de origen por pieza que no se puede verificar; el texto nuevo es 'Tu alfombra ya está aquí'. Si se quiere mantener el origen, habria que confirmarlo antes.",
+      "Textos: 'Elígela en tienda' y 'Y disfrútala en casa' se reutilizan de la receta original. Los demas captions son nuevos y describen lo que se ve en cada toma. Sin precios, porcentajes, telefonos, direcciones ni nombres de tienda. 'Navidad' no aparece.",
+      "Descartadas: fb_anatoliaconcept_lp/1711309933389726 (calidad 8, pero el subtitulo 'SE SIENTE COMPLETO' cae en la ventana), fb_anatoliaconcept_lp/2019853472084099 (subtitulos dentro de la ventana), tt_anatoliaconcept_s/7676589543268699413 (key tt_anatoliaconcept, cuenta NO_PEOPLE segun la regla, y con personas) y fb_anatoliabolivia/573669080834506 (calidad 4, 480x480).",
+      "Alternativa si se quieren mas personas: fb_anatoliaconcept_lp/1539889840409158 en 53-58 s. Tiene personas permitidas, pero la zona del cartel 'OFERTA -50%' debe quedar fuera (riesgo recortar)."
+    ],
+    "razon": "La receta original dependia de 3 tomas con personas y de un hero con 'Directo de Turquía', que no se puede verificar por pieza. La propuesta usa 6 tomas de fichas con riesgo ninguno o recortar controlado y calidad 6-8, y prefiere las que tienen el id 06 en recetas. Las ventanas y la ausencia de personas o textos vienen de las notas de cada ficha, que revise con el script; las 6 claves existen en fichas.json y ninguna se repite. Todo suma 21,25 s, dentro del rango de 18 a 24 s, y no toque ningun archivo: pro_textos.json queda sin cambios hasta que confirmes la propuesta."
+  },
+  "critica": {
+    "recipe_id": "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "duracion_minima_clip",
+        "severidad": "alta",
+        "detalle": "fb_anatoliabolivia/2166250553735844 dura 2,75 s (4,4-7,15). La regla del proyecto es minimo 3 s: fichas.json lo repite (linea 13994: 'mínimo permitido' de 3 s) y la propia ficha de 2166 (linea 972) dice que el tramo esta 'por debajo de 3 s'. La propuesta afirma 'en el minimo permitido', lo cual es falso. La ficha no verifica el tramo mas alla de 7,15 s, asi que extenderlo exige revisar la hoja de contactos."
+      },
+      {
+        "tipo": "duracion_total_render",
+        "severidad": "media",
+        "detalle": "La propuesta cuenta solo los clips (21,25 s). scripts/render_pro.py (recipe_to_spec, lineas 86-87) añade el endcard con dur por defecto 4.0 s, y engine/engine.py build() (lineas 468-485) calcula total = end_at + endd. El archivo final queda en ~25,25 s, por encima del rango 18-24 s que la propuesta dice cumplir. Con endcard de 4 s los clips deben sumar 20 s o menos; con clips de 21,25 s, endcard.dur debe ser de 2,75 s o menos.",
+        "failure_scenario": "Render con el spec propuesto produce un video de ~25,25 s, fuera del rango 18-24 s."
+      },
+      {
+        "tipo": "claim_no_verificable",
+        "severidad": "media",
+        "detalle": "El kicker del hero 'RECIÉN LLEGADAS' (heredado de la receta original, recipes/pro_textos.json linea 53) afirma frescura sin respaldo. La propuesta quita 'Directo de Turquía' por no ser verificable pero conserva este kicker con el mismo problema. Ninguno de los 6 tramos elegidos muestra plastico o llegada, asi que el kicker no lo respalda ni el material propuesto. El endcard 'Nueva colección' tiene el mismo tipo de afirmacion."
+      },
+      {
+        "tipo": "politica_marca_y_origen",
+        "severidad": "media",
+        "detalle": "fb_anatoliaconcept_lp/757091734135326 lleva la marca de agua '@ANATOLIACONCEPT' en casi todos los planos (ficha, notas). La propuesta deja la decision abierta ('se deja o se recorta segun se prefiera'), asi que la pieza no esta cerrada. Ademas, su tienda de origen es 'cl' (ficha, tiendas: [cl]), que en engine/engine.py STORES (lineas 40-41) es Concepcion, Chile, dentro de una pieza 'Showroom Bolivia'. La propuesta no lo menciona."
+      },
+      {
+        "tipo": "arco_narrativo",
+        "severidad": "media",
+        "detalle": "El estilo de la receta es 'De recien llegada en plastico hasta instalada en casa'. Ninguno de los 6 tramos muestra plastico ni desembalaje: el hook 14,5-17,5 (1418) es textura macro estatica, y 2166 (4,4-7,15) muestra la alfombra ya colocada porque su accion de desenrollado esta fuera de la ventana. El hook original 0,5-4,5 (1418, con personas abriendo el plastico) era valido por politica PEOPLE_OK y se descarto por riesgo de la ficha, no por politica. Se pierde el gancho de unboxing."
+      },
+      {
+        "tipo": "tramo_no_verificado",
+        "severidad": "media",
+        "detalle": "fb_AnatoliaconceptSC/1841343224312333 (14,2-18,2): la ficha dice que hay una tarjeta final con nombre de tienda y fragmento de direccion, pero no indica en que segundo empieza. La propuesta afirma 'fuera' sin evidencia, y sus propias reglas prohiben direcciones y nombres de tienda. Debe verificarse en la hoja de contactos antes de aprobar."
+      },
+      {
+        "tipo": "caption_no_coincide_con_toma",
+        "severidad": "baja",
+        "detalle": "El caption 'Del rollo al piso' (3,0-5,75) va sobre 2166, cuya ventana muestra la alfombra ya instalada. Segun la nota de la propuesta, el caption debe describir lo que se ve en cada toma, y aqui no lo hace."
+      },
+      {
+        "tipo": "redundancia_visual",
+        "severidad": "baja",
+        "detalle": "fb_anatoliaconcept_lp/885238971165519 (pasillo desenrollado, slot 4) y fb_AnatoliaconceptSC/1841343224312333 (demostracion de alfombras de pasillo, slot 5) son consecutivos y muestran el mismo concepto. 2166 y 757 son ambos 'desenrollado y sala instalada'. Son keys distintas, pero las tomas se parecen."
+      },
+      {
+        "tipo": "razon_de_descarte_incorrecta",
+        "severidad": "baja",
+        "detalle": "La propuesta descarta tt_anatoliaconcept_s/7676589543268699413 como 'cuenta NO_PEOPLE'. Segun analysis/.../anatolia-creative-director/SKILL.md linea 43, tt_anatoliaconcept_s es PEOPLE_OK; NO_PEOPLE es tt_anatoliaconcept (sin _s). La ficha dice 'Cuenta PEOPLE_OK' (linea 14462 aprox.). El descarte puede estar bien por otro motivo, pero la justificacion es falsa."
+      },
+      {
+        "tipo": "justificacion_no_soportada",
+        "severidad": "baja",
+        "detalle": "El cambio 1 afirma que 'la receta 06 las pide' (personas). El style de la receta dice 'SOLO FB Personas Permitidas': permite personas, no las exige. Ademas, la alternativa 1539889840409158 (53-58 s) dice que el cartel 'OFERTA -50%' debe quedar fuera, pero la ficha lo ubica hacia 99 s, ya fuera de esa ventana. La nota es confusa."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Reemplazar fb_anatoliabolivia/2166250553735844 por un tramo sin personas de al menos 3 s, o extender su ventana solo si la hoja de contactos confirma limpio 4,4-7,5 s o mas. Corregir el texto 'en el minimo permitido'.",
+      "Fijar endcard.dur explicitamente en pro_textos.json: con clips de 21,25 s debe ser de 2,75 s o menos para llegar a 24 s totales, o bien recortar clips a 20 s o menos con el endcard de 4 s por defecto. Documentar el total final (clips + endcard), no solo clips.",
+      "Quitar el kicker 'RECIÉN LLEGADAS' o sustituirlo por texto que no afirme frescura. Revisar 'Nueva colección' con el mismo criterio que 'Directo de Turquía'.",
+      "Decidir antes de render: recortar la marca @ANATOLIACONCEPT de 757 (si el recorte es viable) o cambiar ese clip por uno de sc/lp/cbba sin marca ajena. Confirmar si el footage de cl (Concepcion, Chile) es aceptable en una pieza Bolivia.",
+      "Recuperar el arco de plastico a instalada: evaluar si el hook original fb_AnatoliaconceptSC/1418413160340213 0,5-4,5 s (con personas, permitido por PEOPLE_OK) es utilizable tras verificarlo en la hoja de contactos, o agregar otro tramo con desembalaje. Ajustar el caption 'Del rollo al piso' a lo que realmente se ve.",
+      "Verificar en la hoja de contactos la posicion de la tarjeta final de fb_AnatoliaconceptSC/1841343224312333 antes de dejar la ventana 14,2-18,2 s.",
+      "Separar 885238971165519 y 1841343224312333 en la secuencia o reemplazar uno de ellos, porque ambos son pasillo desenrollado en slots consecutivos.",
+      "Corregir las justificaciones: tt_anatoliaconcept_s es PEOPLE_OK; la receta 06 permite personas, no las exige; ajustar la nota de la alternativa 1539889840409158 (cartel a ~99 s, fuera de 53-58 s).",
+      "No cambiar (verificado sin falla): las 6 keys existen en analysis/fichas/fichas.json, una vez cada una (lineas 2067, 956, 2242, 4202, 2222, 3936); los tramos caen dentro de la ventana de su ficha (2059 usa 7-11 dentro de 7-12; 885 usa 19-22,5 dentro de 18,8-23,5); las 6 son fb_ y sus cuentas son PEOPLE_OK; la suma de clips 21,25 s es correcta; no aparecen Navidad, precios, telefonos ni direcciones en los textos."
+    ]
+  }
+}

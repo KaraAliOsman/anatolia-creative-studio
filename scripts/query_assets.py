@@ -117,7 +117,7 @@ def cmd_videos(args):
             print(f"    VISUAL:  {r.get('summary_es', '')}")
             if sc.get("caption_clean"):
                 print(f"    CAPTION: {sc['caption_clean'][:280]}")
-            print(f"    MATCH:   colors={r.get('dominant_colors')} | styles={r.get('rug_styles')} | music={r.get('recommended_playlists')} | grade={r.get('recommended_grade')}")
+            print(f"    DETAILS: colors={r.get('dominant_colors')} | styles={r.get('rug_styles')} | motion={r.get('camera_motion','')}")
         else:
             print(f"    {r.get('summary_es', '')}")
             if sc.get("caption_clean"):

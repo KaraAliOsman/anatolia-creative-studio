@@ -1,0 +1,554 @@
+{
+  "01_DARK_LUXURY_MARMOL_Y_ORO_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.2,
+        "kicker": "EDICIÓN NOCTURNA",
+        "lines": [
+          [
+            "Lujo que",
+            "white",
+            150
+          ],
+          [
+            "se pisa",
+            "gold",
+            150
+          ]
+        ],
+        "size": 150
+      },
+      {
+        "type": "caption",
+        "at": 3.6,
+        "until": 6.8,
+        "text": "Negro, mármol y *oro*"
+      },
+      {
+        "type": "caption",
+        "at": 7.2,
+        "until": 10.5,
+        "text": "Diseño clásico con *carácter*"
+      },
+      {
+        "type": "tag",
+        "at": 11.3,
+        "until": 14.2,
+        "label": "COLECCIÓN",
+        "title": "Lujo oscuro"
+      },
+      {
+        "type": "caption",
+        "at": 14.8,
+        "until": 17.6,
+        "text": "Mármol y *oro* en cada estancia"
+      },
+      {
+        "type": "caption",
+        "at": 18.2,
+        "until": 21.2,
+        "text": "Un rincón que *brilla*"
+      }
+    ],
+    "endcard": {
+      "title": "Alfombras turcas",
+      "line": "Diseño que *transforma* tu casa"
+    }
+  },
+  "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 2.9,
+        "lines": [
+          "Textura que",
+          [
+            "se siente",
+            "gold"
+          ]
+        ],
+        "size": 150
+      },
+      {
+        "type": "caption",
+        "at": 3.6,
+        "until": 6.8,
+        "text": "Cada *hilo* cuenta"
+      },
+      {
+        "type": "list",
+        "at": 7.6,
+        "until": 11.2,
+        "kicker": "CADA DETALLE",
+        "items": [
+          "FLECOS",
+          "RELIEVE",
+          "FIBRA"
+        ]
+      },
+      {
+        "type": "caption",
+        "at": 11.6,
+        "until": 15.2,
+        "text": "Relieve, color y *tacto*"
+      },
+      {
+        "type": "caption",
+        "at": 15.6,
+        "until": 19.2,
+        "text": "Hecha para *tocarla*"
+      },
+      {
+        "type": "caption",
+        "at": 19.6,
+        "until": 23.0,
+        "text": "Tu rincón *favorito*"
+      }
+    ],
+    "endcard": {
+      "title": "Siente la diferencia",
+      "line": "Visítanos y tócala en *tienda*"
+    }
+  },
+  "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 2.9,
+        "kicker": "SIN MIEDO AL COLOR",
+        "lines": [
+          "Adiós al",
+          [
+            "beige",
+            "gold"
+          ]
+        ]
+      },
+      {
+        "type": "caption",
+        "at": 3.0,
+        "until": 7.6,
+        "text": "Flecos blancos y *borde azul*"
+      },
+      {
+        "type": "list",
+        "at": 8.2,
+        "until": 12.0,
+        "kicker": "COLOR CON CARÁCTER",
+        "items": [
+          "KAZAK",
+          "KILIM",
+          "MEDALLÓN"
+        ]
+      },
+      {
+        "type": "caption",
+        "at": 12.3,
+        "until": 15.6,
+        "text": "Azul marino, *dorado* y turquesa"
+      },
+      {
+        "type": "caption",
+        "at": 15.9,
+        "until": 18.6,
+        "text": "Rojo y azul, *en cada pieza*"
+      },
+      {
+        "type": "caption",
+        "at": 19.0,
+        "until": 22.2,
+        "text": "Color que *transforma* tu sala"
+      }
+    ],
+    "endcard": {
+      "title": "Color que se queda",
+      "line": "Modernas y clásicas, en *todos los tamaños*"
+    }
+  },
+  "04_HOGAR_REAL_BEBE_Y_CALIDEZ_FB_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.3,
+        "lines": [
+          [
+            "Donde",
+            "white"
+          ],
+          [
+            "crecen",
+            "gold"
+          ]
+        ],
+        "sub": "los mejores recuerdos"
+      },
+      {
+        "type": "caption",
+        "at": 3.5,
+        "until": 6.8,
+        "text": "Suave para *cada paso*"
+      },
+      {
+        "type": "tag",
+        "at": 7.6,
+        "until": 10.8,
+        "label": "CADA DETALLE",
+        "title": "Pura suavidad"
+      },
+      {
+        "type": "caption",
+        "at": 11.8,
+        "until": 14.6,
+        "text": "Calidez en *cada ambiente*"
+      },
+      {
+        "type": "caption",
+        "at": 15.2,
+        "until": 18.2,
+        "text": "Textura que *abraza* el suelo"
+      },
+      {
+        "type": "caption",
+        "at": 18.6,
+        "until": 21.8,
+        "text": "Para *los que más quieres*"
+      }
+    ],
+    "endcard": {
+      "title": "Tu hogar, más cálido",
+      "line": "Alfombras turcas para *toda la familia*"
+    }
+  },
+  "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.2,
+        "kicker": "UNA ALFOMBRA",
+        "lines": [
+          "Lo cambia",
+          [
+            "todo",
+            "gold"
+          ]
+        ],
+        "size": 160
+      },
+      {
+        "type": "tag",
+        "at": 3.8,
+        "until": 6.6,
+        "label": "AMBIENTE 01",
+        "title": "Dormitorio"
+      },
+      {
+        "type": "tag",
+        "at": 7.3,
+        "until": 10.1,
+        "label": "AMBIENTE 02",
+        "title": "Sala"
+      },
+      {
+        "type": "tag",
+        "at": 10.8,
+        "until": 13.6,
+        "label": "AMBIENTE 03",
+        "title": "Comedor"
+      },
+      {
+        "type": "caption",
+        "at": 14.3,
+        "until": 17.0,
+        "text": "Un mismo *estilo* en cada ambiente"
+      },
+      {
+        "type": "caption",
+        "at": 17.6,
+        "until": 20.6,
+        "text": "Tu casa, *transformada*"
+      }
+    ],
+    "endcard": {
+      "title": "Elige la tuya",
+      "line": "Para cada *ambiente* de tu casa"
+    }
+  },
+  "06_UNBOXING_SHOWROOM_BOLIVIA_FB_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.0,
+        "kicker": "RECIÉN LLEGADAS",
+        "lines": [
+          [
+            "Tu alfombra",
+            "white",
+            150
+          ],
+          [
+            "ya está aquí",
+            "gold",
+            150
+          ]
+        ],
+        "size": 150
+      },
+      {
+        "type": "caption",
+        "at": 3.0,
+        "until": 5.75,
+        "text": "Del rollo *al piso*"
+      },
+      {
+        "type": "caption",
+        "at": 5.75,
+        "until": 9.75,
+        "text": "Así se despliega *a la vista*"
+      },
+      {
+        "type": "caption",
+        "at": 9.75,
+        "until": 13.25,
+        "text": "Del showroom a *tu sala*"
+      },
+      {
+        "type": "caption",
+        "at": 13.25,
+        "until": 17.25,
+        "text": "Elígela *en tienda*"
+      },
+      {
+        "type": "caption",
+        "at": 17.25,
+        "until": 21.25,
+        "text": "Y disfrútala *en casa*"
+      }
+    ],
+    "endcard": {
+      "title": "Te esperamos",
+      "line": "Nueva colección *en tienda*"
+    }
+  },
+  "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.6,
+        "kicker": "COLECCIÓN AL AIRE LIBRE",
+        "lines": [
+          "Arte",
+          [
+            "sin paredes",
+            "gold"
+          ]
+        ],
+        "size": 160
+      },
+      {
+        "type": "caption",
+        "at": 4.2,
+        "until": 7.6,
+        "text": "Diseños que *destacan*"
+      },
+      {
+        "type": "caption",
+        "at": 8.3,
+        "until": 11.2,
+        "text": "Sobre escalinatas *clásicas*"
+      },
+      {
+        "type": "caption",
+        "at": 11.9,
+        "until": 15.0,
+        "text": "Geometría elegante para *cada espacio*"
+      },
+      {
+        "type": "caption",
+        "at": 16.0,
+        "until": 19.0,
+        "text": "Un paisaje con *carácter*"
+      },
+      {
+        "type": "caption",
+        "at": 19.6,
+        "until": 23.0,
+        "text": "Arte para *cada rincón*"
+      }
+    ],
+    "endcard": {
+      "title": "Alfombras turcas",
+      "line": "Piezas que *cuentan historias*"
+    }
+  },
+  "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.5,
+        "kicker": "ALTA ARTESANÍA",
+        "lines": [
+          "Hilo a hilo,",
+          [
+            "con maestría",
+            "gold"
+          ]
+        ],
+        "size": 160
+      },
+      {
+        "type": "caption",
+        "at": 4.6,
+        "until": 6.8,
+        "text": "Trazo a trazo, *sin prisa*"
+      },
+      {
+        "type": "tag",
+        "at": 7.2,
+        "until": 10.4,
+        "label": "SERVICIO",
+        "title": "Corte a medida"
+      },
+      {
+        "type": "caption",
+        "at": 10.8,
+        "until": 12.9,
+        "text": "Borde que *define* la pieza"
+      },
+      {
+        "type": "list",
+        "at": 13.3,
+        "until": 16.4,
+        "kicker": "CADA PASO",
+        "items": [
+          "CORTE",
+          "BORDE",
+          "ACABADO"
+        ]
+      },
+      {
+        "type": "caption",
+        "at": 16.9,
+        "until": 19.4,
+        "text": "Cada detalle *cuenta*"
+      }
+    ],
+    "endcard": {
+      "title": "Artesanía turca",
+      "line": "En el tamaño que *tu espacio* necesita"
+    }
+  },
+  "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16": {
+    "texts": [
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 2.9,
+        "kicker": "ALFOMBRAS TURCAS",
+        "lines": [
+          "Color que",
+          [
+            "se despliega",
+            "gold"
+          ]
+        ]
+      },
+      {
+        "type": "caption",
+        "at": 3.6,
+        "until": 6.8,
+        "text": "Cada hilo con *relieve*"
+      },
+      {
+        "type": "caption",
+        "at": 7.6,
+        "until": 11.4,
+        "text": "Medallón crema y *burdeos*"
+      },
+      {
+        "type": "caption",
+        "at": 12.1,
+        "until": 15.4,
+        "text": "Tu sala, *más acogedora*"
+      },
+      {
+        "type": "caption",
+        "at": 16.1,
+        "until": 19.4,
+        "text": "El color que *eleva* tu espacio"
+      }
+    ],
+    "endcard": {
+      "title": "Encuentra la tuya",
+      "line": "Modernas y clásicas para *tu espacio*"
+    }
+  },
+  "10_NAVIDAD_LUXURY_DICIEMBRE_9x16": {
+    "texts": [
+      {
+        "type": "sparkle",
+        "at": 0.0,
+        "until": "end",
+        "count": 12
+      },
+      {
+        "type": "hero",
+        "at": 0.0,
+        "until": 3.0,
+        "kicker": "ESTA NAVIDAD",
+        "lines": [
+          [
+            "Regala",
+            "white",
+            160
+          ],
+          [
+            "calidez",
+            "gold",
+            160
+          ]
+        ],
+        "size": 160
+      },
+      {
+        "type": "caption",
+        "at": 3.6,
+        "until": 7.0,
+        "text": "Navidad en cada *rincón*"
+      },
+      {
+        "type": "big",
+        "at": 8.5,
+        "until": 12.0,
+        "label": "NAVIDAD",
+        "value": "50%",
+        "sub": "OFF",
+        "note": "en modelos seleccionados"
+      },
+      {
+        "type": "caption",
+        "at": 14.8,
+        "until": 18.2,
+        "text": "El regalo que *se queda*"
+      },
+      {
+        "type": "caption",
+        "at": 19.6,
+        "until": 22.8,
+        "text": "Tu rincón *favorito*"
+      }
+    ],
+    "endcard": {
+      "title": "Esta Navidad",
+      "line": "50% OFF · en modelos seleccionados"
+    }
+  }
+}

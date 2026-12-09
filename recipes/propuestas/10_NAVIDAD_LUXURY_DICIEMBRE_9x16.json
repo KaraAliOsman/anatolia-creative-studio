@@ -1,0 +1,132 @@
+{
+  "recipe_id": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
+  "propuesta": {
+    "recipe_id": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
+    "clips": [
+      {
+        "key": "tt_anatoliaconcept/7086951043115912453",
+        "start": 0.5,
+        "end": 3.9,
+        "has_people": false,
+        "nota": "Hook rojo intenso: alfombra afgana desenrollada en primer plano. Ficha sin personas ni texto, riesgo ninguno, calidad 8."
+      },
+      {
+        "key": "ig_anatolia_santacruz/DYYBht0pD4j",
+        "start": 1.4,
+        "end": 5.4,
+        "has_people": false,
+        "nota": "Sala navideña con alfombra beige y motivos dorados, árbol con esferas doradas. Sin personas ni texto; el tramo está verificado limpio aunque la cuenta no es NO_PEOPLE. Riesgo ninguno."
+      },
+      {
+        "key": "tt_anatoliaconcept/7534483677875572024",
+        "start": 15,
+        "end": 19,
+        "has_people": false,
+        "nota": "Mandala iridiscente con borde negro, verde menta y dorado. Verificado sin personas, manos ni texto en 14,3, 18,5 y 22,7 s. Riesgo ninguno."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CwGbvQpp1G9",
+        "start": 14.5,
+        "end": 18.5,
+        "has_people": false,
+        "nota": "Campo marrón y negro con cenefa dorada y medallón central. Sin personas ni texto; el borde de suelo de 11,2 s queda fuera. Es muda: añadir música. Riesgo ninguno."
+      },
+      {
+        "key": "tt_anatoliaconcept/7713418644394413333",
+        "start": 5,
+        "end": 9,
+        "has_people": false,
+        "nota": "Negro con plateado y beige. RECORTAR: la tarjeta final de 16,4 s muestra dirección y teléfono; está fuera del tramo, no alargar la toma más allá de 9,5 s. Una persona de cuerpo entero aparece en ~0,9 s, también fuera del tramo."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CnM4ykho_UB",
+        "start": 16,
+        "end": 20,
+        "has_people": false,
+        "nota": "Medallón rojo y crema sobre campo azul marino con dorado. Sin personas ni texto. Es muda: añadir audio. Los primeros 6 s tienen desenfoque leve; el tramo 16-20 s es el medallón nítido. Riesgo ninguno."
+      }
+    ],
+    "texts_json": "[{\"type\": \"sparkle\", \"at\": 0.0, \"until\": \"end\", \"count\": 12}, {\"type\": \"hero\", \"at\": 0.0, \"until\": 3.0, \"kicker\": \"ESTA NAVIDAD\", \"lines\": [[\"Regala\", \"white\", 160], [\"calidez\", \"gold\", 160]], \"size\": 160}, {\"type\": \"caption\", \"at\": 3.6, \"until\": 7.0, \"text\": \"Navidad en cada *rincón*\"}, {\"type\": \"big\", \"at\": 8.5, \"until\": 12.0, \"label\": \"NAVIDAD\", \"value\": \"50%\", \"sub\": \"OFF\", \"note\": \"en modelos seleccionados\"}, {\"type\": \"caption\", \"at\": 14.8, \"until\": 18.2, \"text\": \"El regalo que *se queda*\"}, {\"type\": \"caption\", \"at\": 19.6, \"until\": 22.8, \"text\": \"Tu rincón *favorito*\"}]",
+    "endcard_title": "Esta Navidad",
+    "endcard_line": "50% OFF · en modelos seleccionados",
+    "cambios": [
+      "Tomas: sustituí las 6 originales por 6 tomas de fichas con riesgo distinto de bloqueado, uso distinto de no_usar, calidad 8 y tramo sin personas. La receta original repetía la clave tt_anatoliaconcept/7451696004384050438 (clips 1 y 6), lo que incumple la regla de una sola vez por clave.",
+      "Paleta: rojo (7086951043115912453), verde menta y dorado (7534483677875572024), negro y oro (CwGbvQpp1G9, 7713418644394413333) y medallón rojo sobre azul con dorado (CnM4ykho_UB). Solo 4 fichas citan esta receta; DYYBht0pD4j es la única con tono navideño, riesgo ninguno y calidad 8. Descarté ig_alfombras_turcas/Dgai-DpDf_L porque tiene un texto quemado de promoción.",
+      "Duración: 23,4 s en total, 6 tomas de 3,4 a 4,0 s (rango pedido 18-24 s y 2,5-5 s por toma). Textos reajustados a los cortes: hero 0-3 s, leyenda 3,6-7 s, big 8,5-12 s, leyenda 14,8-18,2 s y leyenda final 19,6-22,8 s.",
+      "Textos: no hay afirmaciones de origen ni historia. 'Navidad' aparece solo porque es la receta 10, y el 50% OFF se mantiene por la excepción de esta receta. Acorté el hero de 4,3 s a 3 s para que termine al cambiar de toma.",
+      "Endcard: el título pasa de 'NAVIDAD' a 'Esta Navidad'. La línea de descuento se conserva tal cual."
+    ],
+    "razon": "Elegí seis tomas de fichas con riesgo ninguno en cinco de los casos y con calidad 8, y todas tienen el tramo verificado sin personas según sus notas; la única con riesgo recortar tiene la zona indicada en su nota. La paleta rojo, verde, negro y oro se cubre con tomas que no repiten clave, y la duración queda en 23,4 s. Antes de renderizar hay que confirmar dos cosas: el alcance del 50% OFF, porque el texto quemado de otra ficha dice \"en todas las Alfombras Turcas sintéticas\" y no \"en modelos seleccionados\", y el formato de \"lines\", porque la receta actual usa [\"texto\", [\"palabra\", \"gold\"]] y la tarea pide [texto, color, tamaño]; no pude confirmar cuál lee el renderer, así que no hay una prueba de renderizado."
+  },
+  "critica": {
+    "recipe_id": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "clave-no-indexada",
+        "severidad": "alta",
+        "detalle": "3 de 6 claves no están en analysis/catalog.json ni en inventory.json: tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7534483677875572024 y tt_anatoliaconcept/7713418644394413333. Con load_index() de scripts/render_pro.py (807 entradas) el lookup devuelve vacío. recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario', así que la receta no renderiza. Solo 20 claves tt_anatoliaconcept están indexadas. Las fichas y los archivos raw (raw/tt_anatoliaconcept/<id>.mp4) sí existen. La receta original también tenía una clave sin indexar (7451696004384050438)."
+      },
+      {
+        "tipo": "integracion-textos-endcard",
+        "severidad": "alta",
+        "detalle": "render_pro.py toma texts y endcard de recipes/pro_textos.json, bajo la clave output_name, no de la receta. La propuesta usa texts_json (string), endcard_title y endcard_line, y ninguno de esos campos se lee. pro_textos.json ya tiene la entrada 10_NAVIDAD_LUXURY_DICIEMBRE_9x16 con hero hasta 4,3 s y endcard {title:'NAVIDAD', line:'50% OFF · en modelos seleccionados'}. Sin editar ese archivo, el render mantiene 4,3 s y 'NAVIDAD', no los 3 s y 'Esta Navidad' que describe la propuesta. Si no hay endcard, el default es 'Alfombras turcas'. El formato de lines sí es válido: engine.py t_hero acepta [texto, color, tamaño] y ['texto', 'gold'], así que la duda de la propuesta queda resuelta."
+      },
+      {
+        "tipo": "identificador-salida",
+        "severidad": "media",
+        "detalle": "La propuesta usa recipe_id y no incluye output_name. recipe_to_spec toma el id de output_name y, si falta, usa 'receta'. El spec queda como 'receta__<tienda>', que choca con otras recetas que usen el mismo fallback."
+      },
+      {
+        "tipo": "duracion",
+        "severidad": "media",
+        "detalle": "Las seis tomas suman 23,4 s, pero engine.py calcula total = end_at + endcard.dur. render_pro.py fija endcard.dur en 4,0 s por defecto, así que el MP4 dura 27,4 s, fuera del rango 18-24 s si el rango aplica al archivo final. La propuesta solo informa 23,4 s."
+      },
+      {
+        "tipo": "oferta-alcance",
+        "severidad": "media",
+        "detalle": "'50% OFF · en modelos seleccionados' aparece en el endcard y en el bloque big. El calificador 'en modelos seleccionados' no tiene respaldo en las fichas ni en la regla de memoria, que dice solo que las piezas de Navidad llevan 50% OFF. La única ficha con la promo (ig_alfombras_turcas/Dgai-DpDf_L, texto quemado) dice 'en todas las Alfombras Turcas sintéticas'. Publicar 'modelos seleccionados' puede ser una afirmación comercial falsa. Hay que confirmarlo con el usuario antes de renderizar."
+      },
+      {
+        "tipo": "arco-narrativa",
+        "severidad": "media",
+        "detalle": "Solo DYYBht0pD4j (1,4-5,4 s) tiene tono navideño. Las otras cinco tomas son alfombras de lujo sin elementos de Navidad, y los textos 'ESTA NAVIDAD', 'Navidad en cada rincón' y 'Esta Navidad' describen algo que no se ve. El concepto de la receta ('árbol de alfombras') se pierde. La propuesta no explica que el árbol de la clave 7451696 cae fuera de la ventana verificada (12-17 s). El gancho (alfombra roja desenrollándose, 0,5-3,9 s) y el cierre en medallón sí tienen sentido."
+      },
+      {
+        "tipo": "verificacion-ventana",
+        "severidad": "baja",
+        "detalle": "En 7534483677875572024, la nota cita verificaciones en 14,3 s y 22,7 s, fuera de la ventana de la ficha (14,5-20,5). Dentro del tramo elegido 15-19 s solo queda 18,5 s citado. Conviene verificar más fotogramas de 15 a 19 s."
+      },
+      {
+        "tipo": "politica-verificacion",
+        "severidad": "baja",
+        "detalle": "policy_check de render_pro.py lee meta['timestamps'], y en analysis/per_video no hay timestamps para 7713418644394413333 (people_frames [1]). Por eso el chequeo de personas se omite sin aviso para ese clip. El tramo 5-9 s es seguro solo por la nota de la ficha (persona a ~0,9 s). Para los clips de cuentas NO_PEOPLE, people_frames está vacío y la verificación pasa."
+      },
+      {
+        "tipo": "timing-textos",
+        "severidad": "baja",
+        "detalle": "Los cortes reales están en 3,4 / 7,4 / 11,4 / 15,4 / 19,4 s. El bloque big (8,5-12) cruza el corte de 11,4 s y la caption (14,8-18,2) cruza el de 15,4 s. El hero termina en 3,0 s, antes del corte. La frase 'textos reajustados a los cortes' no es exacta. engine.py además ajusta los cortes a beats con tolerancia de 0,3 s."
+      },
+      {
+        "tipo": "justificacion-inexacta",
+        "severidad": "baja",
+        "detalle": "'Solo 4 fichas citan esta receta' es falso: son 5 (fb_anatoliabolivia/1892304961362180, fb_anatoliaconcept_lp/1755730644906958, Dgai-DpDf_L, DgkqOepGfrI y DYYBht0pD4j). Además, al reemplazar las originales, la propuesta no menciona que sus tramos estaban fuera de la ventana de la ficha: 7451696004384050438 tiene ventana 12-17 s, y las tomas originales eran 1,0-5,5 s y 14-18 s."
+      },
+      {
+        "tipo": "repeticion-visual",
+        "severidad": "baja",
+        "detalle": "Dos tomas son medallón centrado (CwGbvQpp1G9 y CnM4ykho_UB) y dos son alfombras rojas (hook 7086951043115912453 y cierre CnM4ykho_UB). Son variaciones de encuadre parecido. Es un nit de variedad visual."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Indexar o sustituir las tres claves tt_anatoliaconcept no presentes en el catálogo (7086951043115912453, 7534483677875572024, 7713418644394413333). Ejecutar scripts/build_catalog.py y comprobar que load_index() las devuelva antes de render_pro.py.",
+      "Mover texts y endcard a recipes/pro_textos.json bajo la clave 10_NAVIDAD_LUXURY_DICIEMBRE_9x16, con el formato del archivo: lista texts y endcard {title, line, dur}. La receta debe conservar output_name, style, clips (key, start, end, has_people).",
+      "Decidir el cierre: con 23,4 s de tomas, el total queda en 18-24 s solo si el endcard dura como máximo 0,6 s. Si no, aceptar 27,4 s y reflejarlo en la propuesta.",
+      "Confirmar con el usuario el alcance de la oferta. Si no se confirma, usar '50% OFF' sin 'en modelos seleccionados' en el endcard y en el bloque big.",
+      "Corregir la justificación: son 5 fichas que citan la receta, no 4; las tomas originales quedaron fuera de la ventana de ficha; y 'textos reajustados a los cortes' no es exacto (big y caption cruzan cortes).",
+      "Verificar más fotogramas dentro de 15-19 s en 7534483677875572024 antes de render.",
+      "Opcional: reforzar la festividad con una toma navideña verificada y dentro de ventana, o reducir 'Navidad' a texto de apoyo para no describir lo que no se ve.",
+      "Antes de renderizar, correr el lookup de catálogo de render_pro.py (o render_pro.py --snap) para confirmar que la receta no falla. No se ejecutó ningún render en esta revisión."
+    ]
+  }
+}

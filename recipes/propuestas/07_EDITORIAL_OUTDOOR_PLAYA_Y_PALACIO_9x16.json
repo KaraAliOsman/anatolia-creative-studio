@@ -1,0 +1,113 @@
+{
+  "recipe_id": "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16",
+  "propuesta": {
+    "recipe_id": "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16",
+    "clips": [
+      {
+        "key": "tt_anatoliaconcept/7553004981360626952",
+        "start": 9.5,
+        "end": 13.5,
+        "has_people": false,
+        "nota": "Hook surreal: alfombra azul cobalto con flecos sobre playa de piedras. Ficha calidad 8, riesgo ninguno, sin personas. Tramo dentro de la ventana 9,5-14,5 s."
+      },
+      {
+        "key": "tt_anatoliaconcept/7288869889379486982",
+        "start": 4,
+        "end": 8,
+        "has_people": false,
+        "nota": "Balcon con vista al mar y alfombra gris. Ficha calidad 8, riesgo ninguno, sin personas ni manos en todo el clip. Tramo dentro de la ventana 4-9 s."
+      },
+      {
+        "key": "tt_anatoliaconcept/7463957926353374470",
+        "start": 13,
+        "end": 16.5,
+        "has_people": false,
+        "nota": "Alfombra roja y azul sobre escalinata. Riesgo recortar: zona a recortar = la modelo de vestido morado (fotogramas 1, 2, 3 y 6, fuera de la ventana) y la mano sobre la alfombra a 4,9 s. El tramo 13-16,5 s es solo alfombra."
+      },
+      {
+        "key": "tt_anatoliaconcept/7475812223617666310",
+        "start": 3,
+        "end": 7,
+        "has_people": false,
+        "nota": "Alfombra geometrica crema y dorada sobre escalinatas. Riesgo recortar: zona a recortar = piernas y zapatos de 0,4 a 2,1 s; por eso el clip empieza en 3,0 s. Tramo 3-7 s limpio."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CvsjrnUpOcr",
+        "start": 12,
+        "end": 16,
+        "has_people": false,
+        "nota": "Alfombra pictorica sobre casa de piedra en exterior, plano secuencia. Cuenta NO_PEOPLE. Riesgo ninguno, sin personas ni texto. Tramo dentro de 12-18 s."
+      },
+      {
+        "key": "tt_anatoliaconcept/7420136274012409094",
+        "start": 16,
+        "end": 19.5,
+        "has_people": false,
+        "nota": "Kazak dorado y azul en escalinata. Riesgo recortar: zona a recortar = hombre arriba a la izquierda y el texto superpuesto 'Unica pieza en el mundo!' (fotogramas 1-3, fuera de la ventana). No reutilizar esa afirmacion. Tramo 16-19,5 s limpio."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":3.6,\"kicker\":\"COLECCIÓN AL AIRE LIBRE\",\"lines\":[\"Arte\",[\"sin paredes\",\"gold\"]],\"size\":160},{\"type\":\"caption\",\"at\":4.2,\"until\":7.6,\"text\":\"Diseños que *destacan*\"},{\"type\":\"caption\",\"at\":8.3,\"until\":11.2,\"text\":\"Sobre escalinatas *clásicas*\"},{\"type\":\"caption\",\"at\":11.9,\"until\":15.0,\"text\":\"Geometría elegante para *cada espacio*\"},{\"type\":\"caption\",\"at\":16.0,\"until\":19.0,\"text\":\"Un paisaje con *carácter*\"},{\"type\":\"caption\",\"at\":19.6,\"until\":23.0,\"text\":\"Arte para *cada rincón*\"}]",
+    "endcard_title": "Alfombras turcas",
+    "endcard_line": "Piezas que *cuentan historias*",
+    "cambios": [
+      "Clips: se sustituyen los 6 clips originales por 6 tomas de fichas de la receta 07 (calidad 7-8, riesgo distinto de bloqueado, uso distinto de no_usar). Duracion total 23,0 s (antes 19,5 s), dentro del rango 18-24 s; cada toma dura entre 3,5 y 4,0 s.",
+      "Se elimina ig_mundo_de_alfombras/CvgJtxOpKUP en 14,8-17,0 s (2,2 s, bajo el minimo) y en 27,5-30,0 s (calzado posible en 28,8 s). Se usa ig_mundo_de_alfombras/CvsjrnUpOcr (calidad 7, riesgo ninguno, sin personas).",
+      "Se elimina tt_anatoliaconcept_s/7637924755328273684: no aparece entre las 11 fichas de la receta 07 del archivo de fichas, asi que no tiene ficha verificada para esta receta.",
+      "Hook: tt_anatoliaconcept/7553004981360626952 pasa de 0,5-4,2 s a 9,5-13,5 s, la ventana limpia que indica la ficha (calidad 8).",
+      "Textos: se reescriben para acompanar cada toma; se quita el tag 'Y EN TU SALA / El lugar perfecto' porque ya no hay tomas de interior. Ningun texto incluye precios, porcentajes, telefonos, direcciones, nombres de tienda ni afirmaciones de origen o historia. Se mantiene el endcard original.",
+      "Se descartan tomas con riesgo recortar sin zona limpia clara; las tres que quedan con riesgo recortar llevan en nota la zona exacta a recortar."
+    ],
+    "razon": "Filtré las 792 fichas con python: 11 corresponden a la receta 07, todas con riesgo distinto de bloqueado y uso distinto de no_usar, y elegí las de calidad 7-8 con tramos sin personas, todos con has_people=false y solo cuentas NO_PEOPLE o tramos verificados sin personas. Las tomas sin ficha limpia o demasiado cortas (ig_mundo CvgJtxOpKUP, tt_anatoliaconcept_s) salieron, y el texto de cada bloque sigue el texto_sugerido o la ficha original sin afirmaciones no verificables. La propuesta no se ha escrito en recipes ni en pro_textos.json ni se ha renderizado; las tomas con riesgo recortar deben revisarse en el video antes de publicar."
+  },
+  "critica": {
+    "recipe_id": "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "politica-personas",
+        "severidad": "media",
+        "detalle": "La toma tt_anatoliaconcept/7463957926353374470 (tramo 13,0-16,5 s) va con has_people=false, pero su ficha tiene riesgo 'recortar' con personas en los fotogramas 1, 2, 3 y 6 (modelo de vestido morado). Solo el fotograma 3 tiene tiempo documentado (4,9 s). La ficha afirma que la ventana 13-17 s queda limpia, pero no indica a qué segundo corresponde el fotograma 6, así que no se puede comprobar que no caiga dentro de 13,0-16,5 s. La propuesta lo presenta como verificado en 'razon' (todos con has_people=false). Las otras dos tomas 'recortar' (7475812223617666310 con personas en 0,4-2,1 s, y 7420136274012409094 con personas en fotogramas 1-3) sí tienen la ventana limpia documentada y sus tramos caen dentro."
+      },
+      {
+        "tipo": "repeticion-tomas",
+        "severidad": "media",
+        "detalle": "Tres de las seis tomas son escalinatas: clips 3 (8,0-11,5 s), 4 (11,5-15,5 s) y 6 (19,5-23,0 s). Las tomas 3 (alfombra vintage roja y azul sobre escalinatas de palacio) y 6 (Kazak roja, dorada y azul sobre escalinata de piedra) son casi iguales en color y escenario. Los clips 3 y 4 van seguidos. Los captions 'Sobre escalinatas clásicas' y 'Geometría elegante...' repiten el mismo motivo. El arco pierde variedad visual en la mitad de la pieza."
+      },
+      {
+        "tipo": "arco-narrativo",
+        "severidad": "baja",
+        "detalle": "El último plano es otra escalinata (Kazak) con caption genérico 'Arte para cada rincón', seguido de endcard. No hay toma de cierre marcada. La receta original terminaba con revelación en sala, y la propuesta la quitó sin actualizar el campo 'style' del JSON, que sigue diciendo 'parque y revelación en sala' aunque ya no hay parque ni interior."
+      },
+      {
+        "tipo": "endcard-no-verificable",
+        "severidad": "baja",
+        "detalle": "El JSON original de la receta no contiene endcard ni textos (solo output_name, style y clips), así que 'Se mantiene el endcard original' y la eliminación del tag 'Y EN TU SALA / El lugar perfecto' no se pueden verificar con los archivos leídos (pro_textos.json no se leyó). Además, 'Alfombras turcas' es una etiqueta de origen, lo que contradice la afirmación de la propia propuesta de que ningún texto incluye afirmaciones de origen."
+      },
+      {
+        "tipo": "hook-vs-ficha",
+        "severidad": "baja",
+        "detalle": "La ficha de tt_anatoliaconcept/7553004981360626952 dice 'Hook potencial alto (9) según el análisis previo, pero no lo uso como ventana de gancho'. La propuesta usa esa misma ventana (9,5-13,5 s) como gancho del vídeo (antes 0,5-4,2 s) sin explicar la discrepancia. Conviene revisar en vídeo que el hero de 0-3,6 s funcione sobre ese tramo."
+      },
+      {
+        "tipo": "audio-no-verificado",
+        "severidad": "baja",
+        "detalle": "La ficha de ig_mundo_de_alfombras/CvsjrnUpOcr indica 'Audio no verificable en la hoja'. Las entradas de clips no indican silenciar el audio original. La nota 'Cuenta NO_PEOPLE' tampoco aparece en la ficha, que dice solo 'sin personas ni texto en los 9 cuadros'."
+      },
+      {
+        "tipo": "esquema",
+        "severidad": "baja",
+        "detalle": "Las entradas de clips usan la clave 'nota', mientras que la receta original usa 'note'. Si el pipeline lee 'note', la nota se pierde. Las duraciones (total 23,0 s, cada toma 3,5-4,0 s) y los tramos dentro de ventana sí cuadran con las fichas: se comprobaron las seis claves, que existen en fichas.json, y las seis ventanas."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Verificar fotograma a fotograma 13,0-16,5 s de tt_anatoliaconcept/7463957926353374470 (sin personas ni manos) antes de dejar has_people=false. Si no se puede confirmar, sustituir la toma.",
+      "Romper la repetición de escalinatas: sustituir clip 4 (7475812223617666310) o clip 6 (7420136274012409094) por tt_anatoliaconcept/7370098187056549125 (ventana limpia 5,2-8,3 s, alfombra sobre césped, calidad 7). Esa toma dura 3,1 s, así que habría que relajar el mínimo de 3,5 s que se impuso la propuesta.",
+      "Para el cierre, valorar tt_anatoliaconcept/7423433882747276550 (ventana 14-17 s, uso 'cierre', textos terminan en 12,6 s), que la propuesta descartó por 3 s. Verificar antes los fotogramas de 2,8 s (la alfombra tapa una posible persona) y 4,5 s.",
+      "Actualizar el campo 'style' de la receta para que describa la pieza final (sin parque ni sala) o restaurar un plano de interior si se quiere la revelación.",
+      "Confirmar el endcard y el tag eliminado contra pro_textos.json. Si 'Alfombras turcas' cuenta como afirmación de origen, cambiar el texto o aceptarlo de forma explícita.",
+      "Justificar por qué el gancho pasa a 9,5-13,5 s, dado que la ficha dice que no usa esa ventana como gancho, y verificar en vídeo.",
+      "Silenciar el audio original de las tomas o verificarlo, ya que la ficha de CvsjrnUpOcr dice que el audio no es verificable.",
+      "Usar la clave 'note' en lugar de 'nota' si el pipeline la lee."
+    ]
+  }
+}

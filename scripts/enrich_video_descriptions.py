@@ -252,31 +252,30 @@ def build_agent_description(item: dict, social: dict, safe_segs: list, unbroken:
     acc_info = ACCOUNT_META.get(item["account"], {"city": "Bolivia", "origin": item["account"], "people_rule": "Verificar política"})
     cat_es = CATEGORY_LABELS_ES.get(item.get("primary_category", ""), item.get("primary_category", ""))
     fps = float(item.get("fps") or 30.0)
-    slowmo_txt = "SÍ (60fps nativo apto para cámara lenta)" if fps >= 48 else f"NO ralentizar ({fps:.0f}fps nativo — usar siempre a 1.00x)"
-    res_txt = f"{item.get('width', 0)}×{item.get('height', 0)} ({item.get('orientation', 'vertical')}, {item.get('duration', 0)}s)"
+    res_txt = f"{item.get('width', 0)}×{item.get('height', 0)} · {item.get('orientation', 'vertical')} · {item.get('duration', 0)}s · {fps:.0f}fps"
 
     parts = []
-    parts.append(f"[ESCENA VISUAL] {item.get('summary_es', '').strip()}")
+    parts.append(f"Escena: {item.get('summary_es', '').strip()}")
 
     if safe_segs:
         seg_strs = []
         for s in safe_segs[:4]:
             tag = "personas OK" if s.get("has_people") else "sin personas"
             seg_strs.append(f"{s['start']}s–{s['end']}s ({tag}): {s.get('desc', '').strip()}")
-        parts.append("[TRAMOS UTILIZABLES] " + " | ".join(seg_strs))
+        parts.append("Tramos disponibles: " + " | ".join(seg_strs))
     else:
-        parts.append("[TRAMOS UTILIZABLES] Ningún tramo aprobado por política de personas.")
+        parts.append("Tramos disponibles: ninguno aprobado (política de personas).")
 
     if unbroken:
-        ub_strs = [f"{u['start']}s–{u['end']}s ({u['span_dur']}s continuo sin cortes internos)" for u in unbroken[:3]]
-        parts.append("[TOMAS CONTINUAS VERIFICADAS SCDET] " + " | ".join(ub_strs))
+        ub_strs = [f"{u['start']}s–{u['end']}s ({u['span_dur']}s plano continuo)" for u in unbroken[:3]]
+        parts.append("Planos continuos sin corte interno: " + " | ".join(ub_strs))
 
-    styles_str = ", ".join(item.get("rug_styles") or []) or "no especificado"
-    colors_str = ", ".join(item.get("dominant_colors") or []) or "no especificado"
-    motion_str = item.get("camera_motion") or "estándar"
+    styles_str = ", ".join(item.get("rug_styles") or []) or "—"
+    colors_str = ", ".join(item.get("dominant_colors") or []) or "—"
+    motion_str = item.get("camera_motion") or "—"
     parts.append(
-        f"[PRODUCTO Y CÁMARA] Categoría: {cat_es}. Estilos: {styles_str}. Colores: {colors_str}. "
-        f"Movimiento de cámara: {motion_str}. Texto quemado en video: {'SÍ (evitar superponer texto encima)' if item.get('burned_in_text') else 'NO (lienzo limpio)'}."
+        f"Detalles: {cat_es} · Estilos: {styles_str} · Colores: {colors_str} · Cámara: {motion_str} · "
+        f"Texto incrustado: {'sí' if item.get('burned_in_text') else 'no'} · Técnico: {res_txt}."
     )
 
     cap = social.get("caption_clean") or ""
@@ -286,31 +285,19 @@ def build_agent_description(item: dict, social: dict, safe_segs: list, unbroken:
     if social.get("like_count"):
         eng_bits.append(f"{social['like_count']:,} likes")
     if social.get("upload_date"):
-        eng_bits.append(f"fecha {social['upload_date']}")
+        eng_bits.append(social["upload_date"])
     eng_str = f" ({', '.join(eng_bits)})" if eng_bits else ""
     if cap:
-        parts.append(f"[CONTEXTO ORIGINAL DEL POST] Origen: {acc_info['origin']} — {acc_info['city']}{eng_str}. Texto original publicado: \"{cap}\"")
+        parts.append(f"Contexto original ({acc_info['origin']} · {acc_info['city']}{eng_str}): \"{cap}\"")
     else:
-        parts.append(f"[CONTEXTO ORIGINAL DEL POST] Origen: {acc_info['origin']} — {acc_info['city']}{eng_str}. Sin caption original.")
+        parts.append(f"Origen: {acc_info['origin']} · {acc_info['city']}{eng_str}.")
 
-    parts.append(
-        f"[GUÍA PARA AGENTE OPUS 5.5] Roles de remix: {', '.join(roles)}. "
-        f"Compatibilidad voz en off: {vo_fit} | Apto para placa de oferta: {'SÍ' if offer_safe else 'NO'}. "
-        f"Política de personas: {acc_info['people_rule']}. "
-        f"Técnico: {res_txt} · Slow-mo: {slowmo_txt}. "
-        f"Música sugerida: {', '.join(playlists)} · Color grade sugerido: {grade}."
-    )
-    if topics:
-        parts.append(f"[ETIQUETAS DE CONTEXTO] {', '.join(topics)}.")
+    parts.append(f"Política de personas: {acc_info['people_rule']}.")
 
     full_desc = "\n".join(parts)
 
-    # Compact 1-line executive context for quick scan
     first_sentence = re.split(r"(?<=[.!?])\s+", (item.get("summary_es") or "").strip())[0]
-    one_line = (
-        f"{cat_es} ({acc_info['city']}): {first_sentence} "
-        f"[Roles: {'/'.join(roles[:3])} | VO: {vo_fit} | {'Limpio sin texto' if not item.get('burned_in_text') else 'Tiene texto'}]"
-    )
+    one_line = f"{cat_es} ({acc_info['city']}): {first_sentence}"
     return full_desc, one_line
 
 
@@ -479,18 +466,17 @@ def main():
             if sc.get("like_count"):
                 stats_line += f" · {sc['like_count']:,} likes"
             md.append(f"## `{v['key']}` — {CATEGORY_LABELS_ES.get(v['primary_category'], v['primary_category'])}")
-            md.append(f"- **Métricas y Política:** `{v['policy_status']}` | {stats_line} | VO: `{v['voiceover_fit']}` | Oferta encima: `{'SÍ' if v['offer_overlay_safe'] else 'NO'}`")
-            md.append(f"- **Roles Remix:** `{', '.join(v['remix_roles'])}` | **Campañas:** `{', '.join(v['campaign_uses'])}`")
+            md.append(f"- **Política y Técnico:** `{v['policy_status']}` | {stats_line} | Texto incrustado: `{'sí' if v['burned_in_text'] else 'no'}`")
             md.append(f"- **Descripción Visual:** {v['summary_es']}")
             if sc.get("caption_clean"):
-                md.append(f"- **Contexto Original del Post ({sc.get('upload_date') or 's/f'}):** {sc['caption_clean']}")
+                md.append(f"- **Contexto Original ({sc.get('upload_date') or 's/f'}):** {sc['caption_clean']}")
             if v["usable_segments_safe"]:
                 seg_txt = " ; ".join(f"`{s['start']}–{s['end']}s` ({'personas OK' if s.get('has_people') else 'limpio'}): {s.get('desc','')}" for s in v["usable_segments_safe"])
-                md.append(f"- **Tramos Utilizables:** {seg_txt}")
+                md.append(f"- **Tramos Disponibles:** {seg_txt}")
             if v["unbroken_shots"]:
                 ub_txt = " ; ".join(f"`{u['start']}–{u['end']}s` ({u['span_dur']}s continuo)" for u in v["unbroken_shots"])
-                md.append(f"- **Tomas Continuas Verificadas (`scdet`):** {ub_txt}")
-            md.append(f"- **Estética & Match:** Colores: `{', '.join(v['dominant_colors'])}` | Estilos: `{', '.join(v['rug_styles'])}` | Música: `{', '.join(v['recommended_playlists'])}` | Grade: `{v['recommended_grade']}`")
+                md.append(f"- **Planos Continuos (`scdet`):** {ub_txt}")
+            md.append(f"- **Producto y Cámara:** Colores: `{', '.join(v['dominant_colors'])}` | Estilos: `{', '.join(v['rug_styles'])}` | Cámara: {v['camera_motion']}")
             if sc.get("webpage_url"):
                 md.append(f"- **Post Original:** {sc['webpage_url']}")
             md.append("")
@@ -543,12 +529,12 @@ def main():
         idx.append(f"| `{v['key']}` | {v['social_context']['view_count']:,} | `{v['primary_category']}` | `{v['policy_status']}` | {v['one_line_context'][:145]} |")
     idx.extend([
         "",
-        "## Top 20 Clips Limpios Ideales para Voz en Off + Ofertas (`Q>=8`, Sin Texto Quemado)",
-        "| Video Key | Q/H | Roles | Música Sugerida | Resumen Rápido |",
-        "| :--- | :---: | :--- | :--- | :--- |",
+        "## Top 20 Clips Limpios sin Texto Incrustado (`Q>=8`)",
+        "| Video Key | Q/H | Dur / FPS | Resumen |",
+        "| :--- | :---: | :---: | :--- |",
     ])
     for v in top_clean[:20]:
-        idx.append(f"| `{v['key']}` | {v['visual_quality']}/{v['hook_potential']} | `{', '.join(v['remix_roles'][:3])}` | `{v['recommended_playlists'][0]}` | {v['summary_es'][:130]} |")
+        idx.append(f"| `{v['key']}` | {v['visual_quality']}/{v['hook_potential']} | {v['duration']}s @ {v['fps']}fps | {v['summary_es'][:140]} |")
 
     SKILL_REF_INDEX.write_text("\n".join(idx), encoding="utf-8")
 

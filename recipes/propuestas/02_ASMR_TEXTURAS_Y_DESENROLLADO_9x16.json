@@ -1,0 +1,134 @@
+{
+  "recipe_id": "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16",
+  "propuesta": {
+    "recipe_id": "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16",
+    "clips": [
+      {
+        "key": "tt_anatoliaconcept/7086951043115912453",
+        "start": 0.5,
+        "end": 3.9,
+        "has_people": false,
+        "nota": "Hook: alfombra roja de gules geométricos que se desenrolla. Sin personas, texto ni logos en esquinas. Algunos fotogramas algo blandos."
+      },
+      {
+        "key": "fb_AnatoliaconceptSC/1574520983582936",
+        "start": 5,
+        "end": 9,
+        "has_people": false,
+        "nota": "Macro azul petróleo con flecos. Ventana nítida y sin personas ni texto (fichas: sin personas ni texto de 0,3 a 12 s). No usar la tarjeta final."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CnmtEkLqxyn",
+        "start": 2.3,
+        "end": 6.3,
+        "has_people": false,
+        "nota": "Medallón central persa, despliegue lento. Sin personas, marcas ni texto. Audio original no verificable: usar la música de la receta."
+      },
+      {
+        "key": "tt_anatoliaconcept/7553004981360626952",
+        "start": 9.5,
+        "end": 13.5,
+        "has_people": false,
+        "nota": "Flecos y cenefa azul en picado sobre piedras y oleaje. Verificado sin personas ni texto en 9,7, 12,5 y 15,3 s."
+      },
+      {
+        "key": "tt_anatoliaconcept/7534483677875572024",
+        "start": 14.5,
+        "end": 18.5,
+        "has_people": false,
+        "nota": "Mandala iridiscente sobre madera. Verificado sin personas, manos ni texto en 14,3, 18,5 y 22,7 s."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CwGbvQpp1G9",
+        "start": 14,
+        "end": 18,
+        "has_people": false,
+        "nota": "Detalle denso con cenefa dorada. Sin personas ni texto. El suelo de madera aparece en 11,2 s, fuera de este tramo. Sin audio: usar la música de la receta."
+      }
+    ],
+    "texts_json": "[{\\\"type\\\":\\\"hero\\\",\\\"at\\\":0.0,\\\"until\\\":2.9,\\\"lines\\\":[\\\"Textura que\\\",[\\\"se siente\\\",\\\"gold\\\"]],\\\"size\\\":150},{\\\"type\\\":\\\"caption\\\",\\\"at\\\":3.6,\\\"until\\\":6.8,\\\"text\\\":\\\"Cada *hilo* cuenta\\\"},{\\\"type\\\":\\\"list\\\",\\\"at\\\":7.6,\\\"until\\\":11.2,\\\"kicker\\\":\\\"CADA DETALLE\\\",\\\"items\\\":[\\\"FLECOS\\\",\\\"RELIEVE\\\",\\\"FIBRA\\\"]},{\\\"type\\\":\\\"caption\\\",\\\"at\\\":11.6,\\\"until\\\":15.2,\\\"text\\\":\\\"Relieve, color y *tacto*\\\"},{\\\"type\\\":\\\"caption\\\",\\\"at\\\":15.6,\\\"until\\\":19.2,\\\"text\\\":\\\"Hecha para *tocarla*\\\"},{\\\"type\\\":\\\"caption\\\",\\\"at\\\":19.6,\\\"until\\\":23.0,\\\"text\\\":\\\"Tu rincón *favorito*\\\"}]",
+    "endcard_title": "Siente la diferencia",
+    "endcard_line": "Visítanos y tócala en *tienda*",
+    "cambios": [
+      "Se pasan de 7 tomas a 6, todas con riesgo_politica \"ninguno\", calidad_ficha 8-9 y sin personas, texto ni logos en la ventana usada. Duración total 23,4 s (dentro de 18-24 s); cada toma dura entre 3,4 y 4,0 s.",
+      "Se quitan DeaZDe9iooG, DdJysOwEvSn, DSx2BOVAZso y DaN0qSgALro, todas con riesgo \"recortar\" en sus fichas. Además, DdJysOwEvSn (tramo original 0,2-3,0; ficha 7,5-11,5), DaN0qSgALro (original 11,8-13,8; ficha 19,2-24,5) y DeaZDe9iooG (original 4,5-7,5; ficha 7,5-11,5) usaban tramos distintos a la ventana verificada.",
+      "DTLcmhojnqX aparecía dos veces (0,5-3,5 y 12-15), lo que incumple la regla de una sola vez por key. Se sustituye por tt_anatoliaconcept/7086951043115912453 como hook: la ficha de DTLcmhojnqX dice que un rollo pasa desenfocado entre 3 y 8 s, y el hook nuevo es limpio desde el inicio.",
+      "Se añaden 3 tomas de textura macro (fb_AnatoliaconceptSC/1574520983582936, tt_anatoliaconcept/7534483677875572024 y ig_mundo_de_alfombras/CwGbvQpp1G9) y 2 de b-roll limpio (tt_anatoliaconcept/7553004981360626952 y ig_mundo_de_alfombras/CnmtEkLqxyn). Todas tienen has_people=false y ningún tramo necesita recorte, así que no hay notas de recorte.",
+      "Textos: el hero se mantiene (\"Textura que / se siente\"). Se sincronizan captions con cada toma (\"Cada *hilo* cuenta\", \"Relieve, color y *tacto*\", \"Hecha para *tocarla*\", \"Tu rincón *favorito*\"), manteniendo la lista CADA DETALLE. Ninguna línea supera 6 palabras; no hay precios, descuentos, teléfonos, direcciones, nombres de tienda, ni \"Navidad\", ni afirmaciones de origen.",
+      "Endcard sin cambios (\"Siente la diferencia\" / \"Visítanos y tócala en *tienda*\"). La música la pone el valor por defecto de la receta, porque los audios de CnmtEkLqxyn y CwGbvQpp1G9 no se pueden verificar."
+    ],
+    "razon": "Filtré fichas.json con un script (ejecutado con python -I): de 792 fichas, 232 pertenecen a la receta 02 y no están bloqueadas ni marcadas como no_usar; 109 de ellas tienen calidad_ficha >= 7. Elegí las de calidad 8-9 con riesgo \\\"ninguno\\\" y sin personas en el tramo, lo que evita recortes y reduce el riesgo de política frente a las tomas originales. Propongo esta versión sin escribir ningún archivo: antes de aplicarla a recipes/02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16.json y pro_textos.json conviene revisar visualmente los 6 tramos en el render."
+  },
+  "critica": {
+    "recipe_id": "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "datos_faltantes_render",
+        "severidad": "alta",
+        "detalle": "Tres de las seis keys no existen en inventory.json ni en analysis/catalog.json (807 entradas): tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7553004981360626952 y tt_anatoliaconcept/7534483677875572024. Solo tienen analysis/per_video/*.json y raw/*.mp4. render_pro.py (recipe_to_spec / load_index) aborta con 'No esta en el catalogo/inventario' para cualquier key que no esté en el índice; load_index solo actualiza con per_video las keys que ya existen. build_catalog.py recorre solo inventory.json, así que reconstruir el catálogo no las incorpora. Además esos per_video no traen timestamps, people_allowed ni policy_status, por lo que policy_check no puede verificar personas en el tramo: el 'verificado en X s' de esas tres depende solo de la ficha. Evidencia: comprobación en Python de inventory.json (`t in ik` = False) y de catalog.json (False), y raw/*.mp4 existente."
+      },
+      {
+        "tipo": "duracion",
+        "severidad": "media",
+        "detalle": "La propuesta afirma 23,4 s 'dentro de 18-24 s', pero solo suma las tomas. engine.py calcula total = end_at + endd (línea 485) y coloca el endcard después de las tomas (data-start=end_at, línea 542). La propuesta no define dur en el endcard, así que render_pro.py asigna 4.0 (línea 87). Duración prevista del archivo: ~27,4 s, fuera de la guía de 18-24 s."
+      },
+      {
+        "tipo": "arco_paleta",
+        "severidad": "media",
+        "detalle": "Seis contextos de color distintos: rojo gules sobre piso beige (hook), azul petróleo con flecos, medallón crema y azul, azul cobalto sobre piedras de playa al aire libre, mandala multicolor sobre madera, y marrón/negro con oro. La regla de scripts/finalize_cinema_bible.py (línea 85) pide 3 actos del mismo universo visual/paleta y dice 'Nunca mezcles 6 habitaciones inconexas en 15 segundos'. La toma de playa (tt 7553...) es exterior y nublada, fuera del universo de la pieza. Hay secuencia de muestras, pero el arco no tiene un hilo de paleta que lo sostenga."
+      },
+      {
+        "tipo": "procedencia_derechos",
+        "severidad": "media",
+        "detalle": "Dos tomas (ig_mundo_de_alfombras/CnmtEkLqxyn y CwGbvQpp1G9) son de la cuenta @mundo_de_alfombras, que analysis/catalog.json clasifica como 'Referencia externa @mundo_de_alfombras (Instagram) — Externa / Perú (SOLO PRODUCTO)'. La ficha de DeaZDe9iooG identifica un rótulo 'MUNDO DE ALFOMBRAS' como 'posible tienda ajena'. La propuesta marca riesgo 'ninguno' y no pide confirmar derechos ni permiso de uso. Confirmar la licencia o sustituir por tomas de cuentas propias (fb_AnatoliaconceptSC, tt_anatoliaconcept)."
+      },
+      {
+        "tipo": "esquema_texto",
+        "severidad": "baja",
+        "detalle": "El formato no coincide con recipes/pro_textos.json: texts_json es una cadena (pro_textos espera la clave 'texts' como lista), y endcard_title/endcard_line deben ir como 'endcard': {title, line}. La cadena texts_json lleva escapes dobles: tras una sola decodificación no es JSON válido, así que hay que parsearla con cuidado antes de volcarla. La nota de cada clip se llama 'nota' y el resto del proyecto usa 'note'; render_pro no la lee, así que no rompe, pero conviene unificar."
+      },
+      {
+        "tipo": "tiendas_acotadas",
+        "severidad": "baja",
+        "detalle": "El gancho tt_anatoliaconcept/7086951043115912453 figura solo para la tienda cbba en fichas.json, y fb_AnatoliaconceptSC solo para lp y cl. Si la receta se renderiza con --store all, esas tomas se usan en tiendas no listadas. Confirmar el significado del campo 'tiendas' antes de renderizar las cuatro tiendas."
+      },
+      {
+        "tipo": "repeticion_visual",
+        "severidad": "baja",
+        "detalle": "Dos tomas de flecos azules (clip 2: fb_AnatoliaconceptSC/1574520983582936; clip 4: tt 7553004981360626952) y dos medallones persas de la misma cuenta (clips 3 y 6: CnmtEkLqxyn y CwGbvQpp1G9) muestran casi el mismo motivo. El efecto es de repetición, no de desarrollo."
+      },
+      {
+        "tipo": "copy",
+        "severidad": "baja",
+        "detalle": "'Cada hilo cuenta' (3,6 s) y el kicker 'CADA DETALLE' (7,6 s) repiten 'cada' en 4 s. 'RELIEVE' de la lista (7,6-11,2 s) se repite en 'Relieve, color y tacto' (11,6-15,2 s). Redundancia menor. Longitud de líneas, ortografía, ausencia de precios, teléfonos, descuentos, 'Navidad' y nombres de tienda: verificado sin falla."
+      },
+      {
+        "tipo": "metadatos_cambios",
+        "severidad": "baja",
+        "detalle": "'cambios' describe tt 7553 y CnmtEkLqxyn como b-roll, pero sus fichas dicen uso 'textura_macro'. 'cambios' tampoco documenta que DgqlsCEN9w5 (riesgo recortar, calidad 9) sale de la receta; solo lista DeaZ, DdJy, DSx2 y DaN0. El catálogo marca burned_in_text=True para fb_AnatoliaconceptSC/1574520983582936 en todo el clip, mientras la ficha solo garantiza ausencia de texto de 0,3 a 12 s: confirmar en el render que los captions no se superponen a texto quemado."
+      },
+      {
+        "tipo": "calidad_gancho",
+        "severidad": "baja",
+        "detalle": "El hook (tt 7086951043115912453, 0,5-3,9 s) tiene fotogramas 'algo blandos' según su ficha. Es el tramo de mayor retención; revisar nitidez en el render."
+      },
+      {
+        "tipo": "concepto_asmr",
+        "severidad": "baja",
+        "detalle": "La música por defecto (orhan_age_of_emotions, DEFAULT_MUSIC en render_pro.py) reemplaza el sonido de textura que define el concepto ASMR. Es una regla del usuario, así que solo lo señalo. Además 'la música de la receta' es impreciso: la receta no tiene campo music, el valor viene de render_pro.py. Los audios de Cnmt y CwGb tampoco concuerdan entre catálogo (has_audio=True en ambos) y fichas (CwGb 'sin audio')."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Añadir a inventory.json las tres keys tt_anatoliaconcept (7086951043115912453, 7553004981360626952, 7534483677875572024) por el paso que corresponda del pipeline, reconstruir con build_catalog.py y comprobar que aparecen con policy_status y timestamps antes de renderizar.",
+      "Recortar las tomas a un total de 20 s o menos, o fijar endcard.dur de forma explícita, y recalcular el total de la pieza para que quede dentro de 18-24 s. Medir la duración real del MP4 con ffprobe tras el render.",
+      "Reducir la paleta a una familia (por ejemplo, azul y crema) y quitar o reemplazar tt 7553 (playa exterior) y tt 7534 (mandala multicolor) por tomas de la misma familia.",
+      "Confirmar los derechos de uso de ig_mundo_de_alfombras (CnmtEkLqxyn, CwGbvQpp1G9) o sustituirlas por fb_AnatoliaconceptSC y tt_anatoliaconcept, que son cuentas propias.",
+      "Convertir texts_json en la lista 'texts' de pro_textos.json, y endcard_title/endcard_line en 'endcard': {title, line}. Usar la clave 'note' en los clips.",
+      "Eliminar la redundancia de copy: cambiar 'Cada hilo cuenta' o el kicker CADA DETALLE, y no repetir RELIEVE en la lista y en el caption.",
+      "Verificar en el render: nitidez del hook 0,5-3,9 s, ausencia de texto quemado en fb 5-9 s bajo los captions, y que los cortes no se desplacen más de 0,3 s por el snap a beats.",
+      "Corregir el texto de cambios: tt 7553 y CnmtEkLqxyn son textura_macro, no b-roll, y documentar la salida de DgqlsCEN9w5.",
+      "Verificado sin falla: las seis keys existen en fichas.json; todas pertenecen a la receta 02; las ventanas de cada toma caen dentro de la ventana de su ficha (0.5-3.9 dentro de 0.5-3.9; 5-9 dentro de 5-9.5; 2.3-6.3 dentro de 2.3-7; 9.5-13.5 dentro de 9.5-14.5; 14.5-18.5 dentro de 14.5-20.5; 14-18 dentro de 14-20); has_people=false coincide con las fichas; no hay claves repetidas; los conteos del campo razon son correctos (233 fichas de la receta 02, 232 sin bloqueado ni no_usar, 109 con calidad >= 7)."
+    ]
+  }
+}

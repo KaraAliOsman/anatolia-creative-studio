@@ -1,0 +1,132 @@
+{
+  "recipe_id": "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16",
+  "propuesta": {
+    "recipe_id": "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16",
+    "clips": [
+      {
+        "key": "ig_mundo_de_alfombras/Cu5eOBBp3kE",
+        "start": 0,
+        "end": 3.5,
+        "has_people": false,
+        "nota": "Montaje de planos limpios de una misma alfombra en salas y comedores. Sin personas, texto ni descuentos en la grilla. Gancho de apertura bajo el hero."
+      },
+      {
+        "key": "ig_anatoliaconcept_cbba/DZskp6TPwK9",
+        "start": 5.3,
+        "end": 8.8,
+        "has_people": false,
+        "nota": "Dormitorio, comedor y sala sin personas (cuenta PEOPLE_OK, sin personas en el tramo). Texto 'El poder de las ALFOMBRAS' fuera de la ventana. Barras negras de letterbox en los ultimos cuadros de la ventana original (hasta 10,8 s): el tramo 5,3-8,8 debe quedar fuera; si aparecen, recortar al encuadre."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CsXpDRcuyIq",
+        "start": 2,
+        "end": 5.5,
+        "has_people": false,
+        "nota": "Salas con alfombras grises y crema, sin personas ni texto (cuenta NO_PEOPLE). Cortes cada 4-6 s; el corte de 0,17 s en 11,2 s no se usa. Silla roja fuera de la ventana."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/C1K4AYopLV0",
+        "start": 0.5,
+        "end": 4,
+        "has_people": false,
+        "nota": "Comedor con mesa redonda y alfombra gris y blanca geometrica. Sin personas ni texto (cuenta NO_PEOPLE)."
+      },
+      {
+        "key": "tt_anatolia_concept_cbba/7628641669621091591",
+        "start": 9.5,
+        "end": 13,
+        "has_people": false,
+        "nota": "Fotos fijas de sala, dormitorio y comedor, sin personas ni texto. Desenfoque de transicion en 15 y 19 s y marca propia pequena en 3,3 s quedan fuera de la ventana."
+      },
+      {
+        "key": "tt_anatoliaconcept/7086526040587242758",
+        "start": 9,
+        "end": 12.5,
+        "has_people": false,
+        "nota": "Sala con sofa y alfombra gris y blanca, sin personas ni texto (cuenta NO_PEOPLE). No mezclar con la alfombra azul y rosa de los fotogramas 4-5 de la ficha, que no pertenece a esta pieza."
+      }
+    ],
+    "texts_json": "[{\"type\": \"hero\", \"at\": 0.0, \"until\": 3.2, \"kicker\": \"UNA ALFOMBRA\", \"lines\": [\"Lo cambia\", [\"todo\", \"gold\"]], \"size\": 160}, {\"type\": \"tag\", \"at\": 3.8, \"until\": 6.6, \"label\": \"AMBIENTE 01\", \"title\": \"Dormitorio\"}, {\"type\": \"tag\", \"at\": 7.3, \"until\": 10.1, \"label\": \"AMBIENTE 02\", \"title\": \"Sala\"}, {\"type\": \"tag\", \"at\": 10.8, \"until\": 13.6, \"label\": \"AMBIENTE 03\", \"title\": \"Comedor\"}, {\"type\": \"caption\", \"at\": 14.3, \"until\": 17.0, \"text\": \"Un mismo *estilo* en cada ambiente\"}, {\"type\": \"caption\", \"at\": 17.6, \"until\": 20.6, \"text\": \"Tu casa, *transformada*\"}]",
+    "endcard_title": "Elige la tuya",
+    "endcard_line": "Para cada *ambiente* de tu casa",
+    "cambios": [
+      "Se sustituyen las 6 tomas originales por 6 tomas de fichas con riesgo_politica distinto de bloqueado y uso distinto de no_usar, con calidad_ficha 7 u 8 y el id de esta receta en su campo recetas.",
+      "Se quita DchOCM2J4vE (ig_anatolia_santacruz): tiene una mano de persona lanzando la alfombra y en esta receta has_people debe ser false. Se quitan tambien las tomas originales fb_anatoliabolivia/976180827381393 y ig_casalfombras/DSk-E7lgegZ y ig_mundo_de_alfombras/DFTtH4ZS5m6, sustituidas por tomas con ventana verificada sin personas.",
+      "Se descarta C5EGysnumjd por la decoracion navidena en un cuadro de la ventana, que no encaja en una pieza no navidena.",
+      "Duracion: 6 tomas de 3,5 s con corte seco (trans cut), total 21,0 s, dentro del rango 18-24 s. Cada key aparece una sola vez.",
+      "Orden de ambientes en el montaje: hook de planos (0-3,5 s), luego Dormitorio (3,8 s), Sala (7,3 s), Comedor (10,8 s), y luego dos tomas con varios ambientes para cerrar.",
+      "Textos: se conserva el hero 'Lo cambia todo' y los tres tags de ambiente, con cierre en dos captions. Maximo 6 palabras por linea, sin precios, porcentajes, descuentos, telefonos, direcciones ni nombres de tienda, sin 'Navidad' y sin afirmaciones de origen.",
+      "Formato de hero: se usa el mismo formato que ya tiene pro_textos.json (lines como texto o [texto, 'gold'], size a nivel de bloque) y no el [texto, color, tamano] del enunciado. No he revisado render_pro.py para confirmar cual acepta.",
+      "Endcard sin cambios.",
+      "Verificacion pendiente: las fichas no indican que ambiente aparece en cada segundo exacto, asi que las etiquetas Dormitorio, Sala y Comedor deben comprobarse contra los fotogramas en el render. Ninguna toma elegida tiene riesgo recortar, aunque DZskp6TPwK9 y 7628641669621091591 tienen notas de letterbox o transiciones fuera de ventana."
+    ],
+    "razon": "La receta original tenia una toma con persona, que no se permite en la receta 05, y tags de ambiente que no coincidian con tomas concretas. La propuesta usa 6 tomas sin personas en el tramo elegido, de fichas con calidad 7 u 8 y de cuentas NO_PEOPLE o PEOPLE_OK sin personas en la ventana, con cortes de 3,5 s y 21 s de duracion total. Lo comprobado: 6 keys distintas, duracion 21,0 s, maximo 6 palabras por linea y ningun precio, porcentaje, Navidad ni nombre de tienda en los textos; no he renderizado el video, asi que la coherencia de los tags con cada ambiente queda por verificar."
+  },
+  "critica": {
+    "recipe_id": "05_TRANSICION_DINAMICA_3_AMBIENTES_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "render-bloqueante",
+        "severidad": "alta",
+        "detalle": "Dos claves TikTok no estan indexadas para render: tt_anatolia_concept_cbba/7628641669621091591 y tt_anatoliaconcept/7086526040587242758. Buscar sus ids en inventory.json y analysis/catalog.json no da coincidencias. render_pro.py (load_index) solo carga analysis/per_video si la clave ya esta en el indice, y recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario'. Con la propuesta tal cual, la receta no renderiza. Sus datos de uso existen en analysis/per_video/tt_anatolia_concept_cbba__7628641669621091591.json (usable 9.5-17.5 s) y analysis/per_video/tt_anatoliaconcept__7086526040587242758.json (usable 9.0-13.9 s), pero no estan en el indice que lee el render."
+      },
+      {
+        "tipo": "textos-no-renderizan",
+        "severidad": "alta",
+        "detalle": "render_pro.py lee textos y endcard solo de recipes/pro_textos.json, por output_name (lineas 33 y 113-114). La propuesta pone texts_json (una cadena JSON, no un array) y endcard_title/endcard_line dentro de la receta, y esos campos se ignoran. pro_textos.json conserva la entrada 05 antigua: tags en 4.3-7.5, 7.6-10.5 y 13.8-17.7 s y sin captions. Los tags nuevos (3,8 / 7,3 / 10,8 s) y las captions (14,3 y 17,6 s) no llegarian al video."
+      },
+      {
+        "tipo": "politica-personas",
+        "severidad": "alta",
+        "detalle": "ig_mundo_de_alfombras/Cu5eOBBp3kE es cuenta sin personas (people_allowed False). Su analisis en per_video (usable_segments) marca limpio solo 0.00-2.63 s, y la propuesta usa 0-3.5 s, o sea 0,87 s fuera del tramo verificado. La ficha reconoce que el analisis previo solo marcaba limpio 0-2.6 s y que la grilla de 9 cuadros dice lo contrario. La propuesta no resuelve esa contradiccion. policy_check de render_pro solo mira people_frames (vacio), asi que no lo detectaria."
+      },
+      {
+        "tipo": "etiquetas-no-verificadas",
+        "severidad": "alta",
+        "detalle": "La etiqueta 'AMBIENTE 01 Dormitorio' (3,8-6,6 s) se aplica sobre ig_anatoliaconcept_cbba/DZskp6TPwK9 en 5,3-8,8 s de origen. La ficha dice que la ventana 5,3-10,8 recorre dormitorio, comedor y sala en ese orden, y ni la ficha ni per_video dan el segundo de cada ambiente. El tramo de 3,5 s probablemente cubre dormitorio y comedor, asi que la etiqueta puede ser falsa. La propia propuesta lo deja como verificacion pendiente, pero su 'razon' dice que la version anterior fallaba exactamente en esto. Sala (CsXpDRcuyIq, sin cortes en 2-5,5 s) y Comedor (C1K4AYopLV0, comedor continuo) si cuadran con las fichas."
+      },
+      {
+        "tipo": "claim-no-verificable",
+        "severidad": "media",
+        "detalle": "El hero 'UNA ALFOMBRA / Lo cambia todo' y la caption 'Un mismo estilo en cada ambiente' presentan una sola alfombra. Solo la ficha de Cu5eOBBp3kE dice 'la misma pieza'. Las fichas de DZskp6TPwK9 ('alfombras modernas y clasicas, cada una en un ambiente real') y CsXpDRcuyIq ('las alfombras no son necesariamente la misma pieza') lo contradicen. 'Tu casa, transformada' promete un resultado en la casa del espectador con clips de showroom y casas de terceros."
+      },
+      {
+        "tipo": "letterbox",
+        "severidad": "baja",
+        "detalle": "DZskp6TPwK9: la ficha dice que hay barras negras en los ultimos cuadros de la ventana 5,3-10,8 s. La propuesta no ubica el segundo exacto, deja crop sin definir y su nota es contradictoria ('el tramo 5,3-8,8 debe quedar fuera; si aparecen, recortar'). Probablemente cae fuera de 5,3-8,8, pero no esta verificado."
+      },
+      {
+        "tipo": "arco-narrativo",
+        "severidad": "baja",
+        "detalle": "tt_anatolia_concept_cbba/7628641669621091591 es un carrusel de fotos fijas (per_video y ficha). Dentro de una pieza de 'ritmo rapido' deja 3,5 s sin movimiento en el bloque de la ventana 14-17,5 s, con la caption de cierre encima. Conviene confirmar que el ritmo del montaje no pierde fuerza."
+      },
+      {
+        "tipo": "esquema",
+        "severidad": "baja",
+        "detalle": "La receta propuesta usa recipe_id, 'nota' y 'cambios', y no output_name, 'note' ni 'style' como el original. render_pro toma el id del nombre del archivo cuando falta output_name, y la busqueda de textos depende de ese id. Riesgo bajo, pero hay que alinear el esquema con el resto de recetas."
+      },
+      {
+        "tipo": "trazabilidad",
+        "severidad": "baja",
+        "detalle": "En analysis/fichas/fichas.json las seis tomas usan recetas: '05_TRANSICION_DINAMICA_3_AMBIENTES' (sin sufijo _9x16). La propuesta pide escribir 'el id de esta receta' con sufijo, lo que rompe el enlace si se aplica tal cual."
+      },
+      {
+        "tipo": "repeticion-visual",
+        "severidad": "baja",
+        "detalle": "Tres de las seis tomas son de ig_mundo_de_alfombras (Cu5eOBBp3kE, CsXpDRcuyIq, C1K4AYopLV0) y otras dos usan alfombras grises y blancas en salas. No hay claves repetidas ni clips casi identicos segun las fichas, pero hay riesgo de monotonia visual."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Mantener lo verificado: las seis claves existen en fichas.json; cada tramo cae dentro de la ventana de su ficha; riesgo_politica 'ninguno' y calidad_ficha 7-8 en todas; duracion 6 x 3,5 = 21,0 s (dentro de 18-24); claves unicas; sin precios, descuentos, telefonos ni 'Navidad'; lineas de 6 palabras o menos; ortografia correcta; endcard coincide con pro_textos.json.",
+      "Sustituir o indexar los dos clips TikTok (tt_anatolia_concept_cbba/7628641669621091591 y tt_anatoliaconcept/7086526040587242758) en inventory.json o analysis/catalog.json, y comprobar que render_pro no lanza SystemExit antes de renderizar.",
+      "Mover texts y endcard a recipes/pro_textos.json bajo la clave 05_TRANSICION_DINAMICA_3_AMBIENTES_9x16, con los tiempos de la propuesta (hero 0-3,2; tags 3,8-6,6, 7,3-10,1 y 10,8-13,6; captions 14,3-17,0 y 17,6-20,6), y quitar texts_json de la receta.",
+      "Cu5eOBBp3kE: cortar a end 2.6 (tramo limpio segun per_video) o revisar fotogramas 2,6-3,5 s para resolver la contradiccion con la grilla. Si se corta, la duracion total pasa a 20,1 s, dentro de 18-24 s; recalcular y registrar el cambio.",
+      "Antes de fijar 'Dormitorio', revisar con contact sheet los segundos 5,3-8,8 de DZskp6TPwK9 y confirmar que el ambiente dominante es dormitorio. Si no, cambiar la etiqueta o el tramo.",
+      "Reformular el hero y la caption 'Un mismo estilo' para no prometer una sola alfombra (por ejemplo kicker 'TU ESPACIO'), salvo que se confirme que son la misma pieza. Cambiar 'Tu casa, transformada' por un cierre que no afirme resultados en casa del espectador.",
+      "Definir el recorte o confirmar que no hay letterbox en DZskp6TPwK9 dentro de 5,3-8,8 s.",
+      "Alinear el esquema de la receta con el original (output_name, note) y usar el mismo id de receta que en fichas.json (sin sufijo _9x16), o actualizar fichas.json con el id nuevo.",
+      "No se renderizo el video ni se ejecuto render_pro; las conclusiones sobre render se basan en la lectura del codigo y de los indices (inventory.json, analysis/catalog.json, analysis/per_video y recipes/pro_textos.json)."
+    ]
+  }
+}

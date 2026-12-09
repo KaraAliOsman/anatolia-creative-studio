@@ -1,0 +1,130 @@
+{
+  "recipe_id": "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16",
+  "propuesta": {
+    "recipe_id": "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16",
+    "clips": [
+      {
+        "key": "ig_mundo_de_alfombras/CwyejfUJBNB",
+        "start": 17,
+        "end": 21,
+        "has_people": false,
+        "nota": "Hook: Kazak rojo geométrico. Riesgo recortar: vendedor visible de 1,4 a 13,7 s; la ventana empieza en 17 s, fuera de ese tramo."
+      },
+      {
+        "key": "tt_anatoliaconcept/7658446535864159509",
+        "start": 0.5,
+        "end": 4.5,
+        "has_people": false,
+        "nota": "Flecos blancos y borde azul y dorado, sin texto. Riesgo recortar: texto de marca desde 7,7 s y cierre de 44,8 s con dirección y teléfono (no reutilizar). La ventana queda limpia."
+      },
+      {
+        "key": "ig_casalfombras/DUJAfk-Dv_6",
+        "start": 5.2,
+        "end": 8.4,
+        "has_people": false,
+        "nota": "Kilim de rayas y floral, sin personas. Empieza en 5,2 s para evitar el objeto borroso de 3,3 s."
+      },
+      {
+        "key": "tt_anatoliaconcept/7626900505473731861",
+        "start": 11,
+        "end": 14.5,
+        "has_people": false,
+        "nota": "Macro del medallón floral en azul marino, dorado y turquesa. Sin personas ni texto."
+      },
+      {
+        "key": "ig_mundo_de_alfombras/CnM4ykho_UB",
+        "start": 15.5,
+        "end": 19.5,
+        "has_people": false,
+        "nota": "Medallón rojo y crema centrado, nítido. Sin personas ni texto. El original es mudo: poner audio propio."
+      },
+      {
+        "key": "tt_anatoliaconcept/7534483677875572024",
+        "start": 14.5,
+        "end": 18.5,
+        "has_people": false,
+        "nota": "Mandala iridiscente en azul, lila, dorado y menta, sin personas ni texto."
+      }
+    ],
+    "texts_json": "[{\"type\":\"hero\",\"at\":0.0,\"until\":2.9,\"kicker\":\"SIN MIEDO AL COLOR\",\"lines\":[\"Adiós al\",[\"beige\",\"gold\"]]},{\"type\":\"caption\",\"at\":3.0,\"until\":7.6,\"text\":\"Flecos blancos y *borde azul*\"},{\"type\":\"list\",\"at\":8.2,\"until\":12.0,\"kicker\":\"COLOR CON CARÁCTER\",\"items\":[\"KAZAK\",\"KILIM\",\"MEDALLÓN\"]},{\"type\":\"caption\",\"at\":12.3,\"until\":15.6,\"text\":\"Azul marino, *dorado* y turquesa\"},{\"type\":\"caption\",\"at\":15.9,\"until\":18.6,\"text\":\"Rojo y azul, *en cada pieza*\"},{\"type\":\"caption\",\"at\":19.0,\"until\":22.2,\"text\":\"Color que *transforma* tu sala\"}]",
+    "endcard_title": "Color que se queda",
+    "endcard_line": "Modernas y clásicas, en *todos los tamaños*",
+    "cambios": [
+      "Clips: se mantienen CwyejfUJBNB (hook, ventana ajustada a 17-21 s) y DUJAfk-Dv_6 (ventana 5,2-8,4 s). Se sustituyen C2K6kGoJ5Bk (vendedores de 0 a 17 s en la misma pieza), Cu-oKPFJLq4 (personas de 0 a 50 s), Cvx8zUUJaEo (personas en los cuadros 1-7) y fb_AnatoliaconceptSC/1574520983582936 (cuenta no NO_PEOPLE y tono vintage, menos color) por tomas de fichas con calidad 7-9, riesgo no bloqueado y sin personas en la ventana.",
+      "Nuevos: tt_anatoliaconcept/7658446535864159509 (calidad 9), tt_anatoliaconcept/7626900505473731861 (calidad 9), ig_mundo_de_alfombras/CnM4ykho_UB (calidad 8) y tt_anatoliaconcept/7534483677875572024 (calidad 8). Todas las cuentas son NO_PEOPLE y has_people = false en las seis tomas.",
+      "Duración: 4,0 + 4,0 + 3,2 + 3,5 + 4,0 + 4,0 = 22,7 s, dentro de 18-24 s; cada toma entre 2,5 y 5 s.",
+      "Textos: se quitó 'Tejidas con alma turca' (afirmación de origen no verificable) y 'Historia' del kicker de la lista. Se cambió la lista a KAZAK, KILIM, MEDALLÓN, que sí se ven en las tomas. Los captions describen colores visibles (azul marino, dorado, turquesa, rojo). Sin precios, descuentos, teléfonos, direcciones ni 'Navidad'. Ningún texto supera 6 palabras por línea.",
+      "Endcard: se conserva el original porque ya cumple las reglas."
+    ],
+    "razon": "Filtré fichas.json con la receta 03 en el campo recetas, riesgo_politica distinto de bloqueado y uso distinto de no_usar, lo que dio 113 candidatas; elegí las de calidad 7-9 de cuentas NO_PEOPLE con ventana sin personas, y las que tenían riesgo recortar llevan la zona a recortar en la nota. La versión mejorada reemplaza las tomas con personas o con ventanas menos limpias y mantiene el tono de color anti beige. Los textos quitan la afirmación de origen no verificable y describen solo lo que se ve en pantalla. Pendiente: el clip CnM4ykho_UB es mudo en el original, así que hay que añadir audio propio antes de renderizar."
+  },
+  "critica": {
+    "recipe_id": "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16",
+    "veredicto": "corregir",
+    "problemas": [
+      {
+        "tipo": "integracion-render",
+        "severidad": "alta",
+        "detalle": "Los textos y el endcard de la propuesta no los lee el renderer. render_pro.py toma textos y endcard de recipes/pro_textos.json (linea 114: textos.get(output_name, stem)) y del campo endcard de ese registro (linea 86, con respaldo {'title':'Alfombras turcas'}). Los campos texts_json (cadena JSON), endcard_title y endcard_line no aparecen en scripts/render_pro.py ni en engine/engine.py, que espera 'texts' como lista y 'endcard' como {title,line,dur}. Sin una entrada en pro_textos.json, el video sale sin hero, captions ni lista, y con el endcard por defecto."
+      },
+      {
+        "tipo": "esquema-receta",
+        "severidad": "alta",
+        "detalle": "La propuesta sustituye output_name por recipe_id y quita style. render_pro.py:89 usa recipe.get('output_name','receta') como id de salida, asi que esta receta saldria como 'receta__{tienda}' y colisionaria con cualquier otra receta sin output_name, sobrescribiendo specs y renders. El original si tiene output_name (linea 2 de recipes/03_...json)."
+      },
+      {
+        "tipo": "duracion",
+        "severidad": "media",
+        "detalle": "La suma de clips es 22,7 s, pero el render suma el endcard: render_pro.py:87 fija dur 4,0 por defecto y engine.py:468-469 lo agrega al total (rough_total = shots + endd). El total renderizado seria aprox. 26,7 s, fuera del rango 18-24 s. La verificacion (4) de la propuesta solo mide los clips."
+      },
+      {
+        "tipo": "endcard-sin-fuente",
+        "severidad": "media",
+        "detalle": "La propuesta dice 'Endcard: se conserva el original', pero recipes/03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16.json no tiene endcard ni textos (solo output_name, style y clips, lineas 1-48). El endcard 'Color que se queda / Modernas y clasicas, en todos los tamanos' no tiene origen trazable. 'En todos los tamanos' es una afirmacion de catalogo: las fichas solo mencionan tamanos en videos de presentadora de otras piezas (fichas.json lineas 288, 2993, 3335), no en las seis tomas. Frases como 'se queda' son promesas, no hechos verificables."
+      },
+      {
+        "tipo": "audio-regla",
+        "severidad": "media",
+        "detalle": "CnM4ykho_UB es mudo (ficha linea 7402) y la propuesta pide 'poner audio propio' sin fuente ni decision. La memoria del proyecto fija la musica Age of Emotions salvo que el usuario indique otra cosa, y render_pro.py:91 aplica la musica a nivel pieza. La pieza no es renderizable como esta y la eleccion de audio contradice el default sin consulta."
+      },
+      {
+        "tipo": "politica-personas-trazabilidad",
+        "severidad": "baja",
+        "detalle": "'Todas las cuentas son NO_PEOPLE' se apoya en el mapa del proyecto, no en las fichas. Solo las fichas de 7626900505473731861 (linea 13454) y 7658446535864159509 (linea 14150) dicen 'Cuenta NO_PEOPLE'. Las de 7534483677875572024, CnM4ykho_UB y DUJAfk-Dv_6 no declaran cuenta. Hay fichas tt_anatoliaconcept marcadas 'Cuenta PEOPLE_OK' (p. ej. linea 12125), lo que contradice el mapa. Las ventanas usadas no tienen personas segun las notas, asi que es un problema de trazabilidad."
+      },
+      {
+        "tipo": "politica-personas-motivo",
+        "severidad": "baja",
+        "detalle": "Clip 7658446535864159509: la ficha describe 'escenas figurativas de jinete, leon y tigre' (linea 14133). El motivo tejido de jinete no esta descartado en la ventana 0,5-4,5 s; la propuesta dice 'sin personas' sin verificarlo."
+      },
+      {
+        "tipo": "politica-personas-regla",
+        "severidad": "baja",
+        "detalle": "CwyejfUJBNB: el vendedor aparece de 1,4 a 13,7 s en la misma fuente (ficha linea 8528). La ventana 17-21 s esta limpia y la ficha pide recorte, asi que el recorte es correcto. Pero la regla del usuario 'no people from ig_mundo_de_alfombras' puede leerse a nivel de cuenta y no de tramo. Conviene confirmar el criterio."
+      },
+      {
+        "tipo": "repeticion-visual",
+        "severidad": "baja",
+        "detalle": "7626900505473731861 (11-14,5 s) y CnM4ykho_UB (15,5-19,5 s) son alfombras de campo azul marino con medallon floral, una tras otra, y la mandala 7534 es un tercer motivo circular. Riesgo de tomas casi iguales y de arco monotono en el centro de la pieza."
+      },
+      {
+        "tipo": "sincronia-textos",
+        "severidad": "baja",
+        "detalle": "La lista 'KAZAK, KILIM, MEDALLON' (8,2-12,0 s) aparece cuando la toma Kazak ya termino (clip 1 acaba en 4,0 s). 'Flecos blancos y borde azul' (3,0-7,6 s) se superpone al final del Kazak, que no tiene flecos descritos. 'Azul marino, dorado y turquesa' (12,3-15,6 s) se extiende 0,9 s sobre la toma roja."
+      }
+    ],
+    "cambios_sugeridos": [
+      "Mover los textos y el endcard a recipes/pro_textos.json bajo la clave 03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16, con el esquema que lee el motor: 'texts' como lista (type, at, until, kicker, lines, items, text) y 'endcard' como {title, line, dur}. Quitar texts_json, endcard_title y endcard_line de la receta.",
+      "Restaurar output_name = '03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16' y mantener style. recipe_id puede quedar solo como metadato.",
+      "Ajustar la duracion renderizada: con endcard de 4 s el total pasa de 22,7 s a unos 26,7 s. Opciones: fijar endcard dur en 2-2,5 s, o recortar clips a unos 18-20 s, para que el total quede en 18-24 s.",
+      "Confirmar con el usuario el endcard y la frase 'en todos los tamanos' antes de usarlos, o quitar la frase. No describir el endcard como 'original' mientras no exista en el archivo de receta.",
+      "Resolver el audio de CnM4ykho_UB con la musica por defecto a nivel pieza (Age of Emotions) o pedir al usuario la fuente. No anadir 'audio propio' sin decision.",
+      "Anotar en la propuesta la cuenta de cada key y su fuente (NO_PEOPLE en ficha o en el mapa del proyecto). Revisar las fichas tt_anatoliaconcept con 'Cuenta PEOPLE_OK' para aclarar la contradiccion con el mapa.",
+      "Verificar visualmente el tramo 0,5-4,5 s de 7658446535864159509 para descartar la figura de jinete, y confirmar con el usuario que el recorte por tramo cumple la regla de ig_mundo_de_alfombras.",
+      "Reordenar o sustituir una de las dos alfombras azul marino con medallon (7626900505473731861 o CnM4ykho_UB) para que no vayan seguidas.",
+      "Ajustar tiempos de textos: mostrar la lista KAZAK/KILIM/MEDALLON solo mientras se ve la pieza correspondiente (o cambiar el orden de clips), mover 'Flecos blancos' a 4,0-7,6 s y cortar 'Azul marino, dorado y turquesa' a 14,7 s.",
+      "Mantener sin cambios: las seis keys existen en fichas.json; cada tramo cae dentro de su ventana (17-21 en 17-23; 0,5-4,5 en 0,5-5,5; 5,2-8,4 en 5,2-8,4; 11-14,5 en 11-15; 15,5-19,5 en 15,5-20; 14,5-18,5 en 14,5-20,5); la suma de clips es 22,7 s; no hay claves repetidas; no hay precios, telefonos, direcciones ni 'Navidad'; el arco (hook rojo con 'Adios al beige', desarrollo por colores, cierre con mandala) es coherente."
+    ],
+    "level": "medium"
+  }
+}
