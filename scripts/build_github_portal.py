@@ -95,7 +95,7 @@ You have **full creative freedom** as Executive Creative Director and Film Edito
 
 1. **People & Origin Policy (Strict):**
    - **Bolivia (people allowed):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Bolivia IG mirrors).
-   - **External / Lima-Perú (ZERO people, ZERO Peru addresses/logos):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`. Use only segments verified clean (`has_people: false`); never use `BLOCKED_HAS_PEOPLE`.
+   - **External / Lima-Perú (ZERO people, ZERO Peru addresses/logos):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`. Use only segments verified clean (`has_people: false`); never use `BLOCKED_HAS_PEOPLE`.
 2. **Real Craft & Motion Physics:**
    - Keep `24–30 fps` clips at native `1.00x` speed (slowing them via `setpts` causes choppy stutter; slow-motion only works cleanly on `>=50/60 fps` clips).
    - Never ship robotic TTS (`edge-tts`) in final ads; use real human or high-quality **ElevenLabs** voiceovers (local samples in `c:\\Users\\alios\\Downloads\\ElevenLabs_*.mp3`) with clean music ducking.

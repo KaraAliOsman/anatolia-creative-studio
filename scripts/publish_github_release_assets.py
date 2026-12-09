@@ -76,7 +76,6 @@ BUNDLES = [
     {"filename": "12_raw_ig_casalfombras_NO_PEOPLE.zip", "title": "Videos Instagram — @casalfombras (91 .mp4 · SIN PERSONAS)", "group": "Videos Externos / Perú (Solo Producto)", "policy": "NO_PEOPLE", "description": "Solo usar tramos limpios sin personas (videos .mp4 + .info.json).", "paths": [("raw/ig_casalfombras", None)]},
     {"filename": "13_raw_ig_alfombras_turcas_NO_PEOPLE.zip", "title": "Videos Instagram — @alfombras.turcas (44 .mp4 · SIN PERSONAS)", "group": "Videos Externos / Perú (Solo Producto)", "policy": "NO_PEOPLE", "description": "Solo usar tramos limpios sin personas (videos .mp4 + .info.json).", "paths": [("raw/ig_alfombras_turcas", None)]},
     {"filename": "14_raw_ig_mundo_de_alfombras_NO_PEOPLE.zip", "title": "Videos Instagram — @mundo_de_alfombras (134 .mp4 · SIN PERSONAS)", "group": "Videos Externos / Perú (Solo Producto)", "policy": "NO_PEOPLE", "description": "Solo usar tramos limpios sin personas (videos .mp4 + .info.json).", "paths": [("raw/ig_mundo_de_alfombras", None)]},
-    {"filename": "15_raw_tt_anatoliaconcept_peru_NO_PEOPLE.zip", "title": "Videos TikTok — @anatoliaconcept Lima (134 .mp4 · SIN PERSONAS)", "group": "Videos Externos / Perú (Solo Producto)", "policy": "NO_PEOPLE", "description": "Cuenta hermana Lima, Perú — solo usar tramos limpios sin personas ni direcciones de Perú.", "paths": [("raw/tt_anatoliaconcept", None)]},
 ]
 
 

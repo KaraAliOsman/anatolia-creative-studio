@@ -46,7 +46,6 @@ ACCOUNT_META = {
     "ig_casalfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @casalfombras (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
     "ig_alfombras_turcas": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @alfombras.turcas (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
     "ig_mundo_de_alfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @mundo_de_alfombras (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
-    "tt_anatoliaconcept": {"city": "Externa / Lima, Perú (SOLO PRODUCTO)", "origin": "Cuenta hermana Lima @anatoliaconcept (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones/marcas de Perú — usar únicamente tramos 100% limpios"},
 }
 
 CATEGORY_LABELS_ES = {

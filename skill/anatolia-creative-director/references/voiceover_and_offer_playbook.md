@@ -312,12 +312,8 @@ Todas las fuentes listadas existen instaladas en `c:\Users\alios\Downloads\anato
 
 | Tiempo | Plano / Clip de Anatolia | Locución Exacta (Con Pausas) | Texto en Pantalla (2–4 Palabras Clave) |
 | :--- | :--- | :--- | :--- |
-| `0.0s – 1.5s` | `tt_anatoliaconcept/7451696004384050438` (`1.0s–6.2s`, árbol de Navidad hecho de alfombras en showroom) | *(Respiro visual navideño + piano jazz cálido)* | `[ Edición Diciembre ]` |
 | `1.5s – 6.7s` | Continuación `7451696004384050438` | *"Diciembre tiene una luz distinta. Es el mes en que la casa vuelve a reunirse."* `[0.5s]` | **`Navidad en Casa`** *(serif dorada `#EEC67F`)* |
 | `6.7s – 12.4s` | `ig_alfombras_turcas/DaeBzg-D5mT` (`3.2s–8.8s`, comedor festivo negro, mármol y oro) | *"Y cada cena larga, cada sobremesa y cada mañana empiezan sobre el suelo que eliges."* `[0.4s]` | `Hecho para reunirse` |
-| `12.4s – 18.0s` | `tt_anatoliaconcept/7455422131111873798` (`0.2s–4.2s`, interiores rojo carmesí y esmeralda) → `tt_anatoliaconcept/7713418644394413333` (`2.5s–5.2s`, negra con paisley dorado) | *"En Anatolia Concept preparamos una edición festiva de piezas turcas en seda, lana y tonos profundos."* `[0.4s]` | `Seda · Lana · Tonos nobles` |
-| `18.0s – 23.2s` | `tt_anatoliaconcept/7441635408716320055` (`0.5s–4.0s`, arte textil sobre fondo oscuro) → `ig_alfombras_turcas/DbBUzfLOuPe` (`2.5s–4.5s`, vetas doradas) | *"Hasta treinta por ciento menos y entrega inmediata antes de Nochebuena."* `[0.4s]` | **`HASTA 30% OFF`** / `Entrega antes de Nochebuena` |
-| `23.2s – 27.6s` | `tt_anatoliaconcept/7451696004384050438` (`14.0s–18.0s`, sala clásica elegante en showroom) | *"Te esperamos en nuestros showrooms de Santa Cruz, Cochabamba y La Paz."* `[0.4s]` | `( Santa Cruz · Cochabamba · La Paz )` |
 | `27.6s – 30.0s` | Endcard Esmeralda Profundo `#0D3B2A` + oro `#EEC67F` + *Music Lift* | *"Anatolia Concept. Navidad en casa."* | **`ANATOLIA CONCEPT`** / `Escríbenos por WhatsApp` |
 
 ---
@@ -373,10 +369,6 @@ Todas las fuentes listadas existen instaladas en `c:\Users\alios\Downloads\anato
 
 | Tiempo | Plano / Clip de Anatolia | Locución Exacta (Con Pausas) | Texto en Pantalla (2–4 Palabras Clave) |
 | :--- | :--- | :--- | :--- |
-| `0.0s – 1.2s` | `tt_anatoliaconcept/7626900505473731861` (`0.5s–4.5s`, alfombra oscura con medallón botánico y flecos blancos) | *(Respiro visual + oud orgánico minimalista)* | `[ TALLER ANATOLIA ]` |
-| `1.2s – 6.4s` | Continuación `7626900505473731861` → `tt_anatoliaconcept/7534483677875572024` (`2.0s–5.5s`, mandala iridiscente) | *"Una casa con personalidad rara vez encaja en medidas estándar."* `[0.4s]` | **`Hecho a Medida`** |
-| `6.4s – 12.2s` | `tt_anatoliaconcept/7503672694638955831` (`0.5s–4.5s`, desenrollado cenital limpio) → `tt_anatoliaconcept/7713418644394413333` (`6.2s–9.5s`, pasillera/pieza larga) | *"Pasillos largos, comedores ovalados o rincones curvos exigen una alfombra pensada al milímetro."* `[0.4s]` | `Pasilleras · Ovaladas · Curvas` |
-| `12.2s – 18.4s` | `tt_anatoliaconcept/7471333536209980677` (`4.0s–7.8s`, proceso real de corte ovalado a medida y remallado) → `tt_anatoliaconcept_s/7648369095829671189` (`5.0s–8.5s`, detalle limpio de bordes y reverso) | *"En Anatolia Concept cortamos y remallamos tu pieza a medida, respetando cada fibra y cada borde."* `[0.4s]` | `Corte y remallado artesanal` |
 | `18.4s – 24.0s` | `ig_alfombras_turcas/DaN0qSgALro` (`11.8s–13.8s`, macro tejido turco) → `fb_anatoliabolivia/815567013612406` (`3.2s–7.0s`, comedor instalado) | *"Este mes, el servicio de corte a medida va incluido en compras mayores a dos metros."* `[0.4s]` | `[ SOLO ESTE MES ]` / **`Corte a Medida Incluido`** *(+ `text_pop`)* |
 | `24.0s – 28.1s` | `fb_anatoliabolivia/1496482475608354` (`5.3s–9.0s`, salas modernas minimalistas) | *"Trae tus planos o medidas a nuestros showrooms en Bolivia, o cotiza por WhatsApp."* `[0.3s]` | `Envía tus medidas · WhatsApp` / `SC · CBBA · LP` |
 | `28.1s – 30.0s` | Endcard carbón cálido `#23221E` + *Music Lift* y fade-out | *"Anatolia Concept. Precisión textil."* | **`ANATOLIA CONCEPT`** / `Precisión textil` |
@@ -433,5 +425,5 @@ Antes de aprobar cualquier anuncio con voz y oferta, verifica los 7 puntos:
 3. **Niveles de audio verificados:** Voz a `-14 LUFS`, música ducked `-12 dB` (`~-26 LUFS`) durante la voz, *Music Lift* en intro y cierre, `alimiter=limit=0.95` en master.
 4. **Cero muros de texto:** Máximo 2–4 palabras clave por pantalla, mínimo `1.6s` de permanencia, 60% del encuadre de la alfombra completamente limpio.
 5. **Zonas seguras respetadas:** Todo el texto dentro de `y: 240..1520px` y `x <= 920px`, usando únicamente fuentes `.ttf` de `brand_references/fonts/`.
-6. **Política de personas 100% cumplida:** Cero rostros de cuentas no-Bolivia (`ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`).
+6. **Política de personas 100% cumplida:** Cero rostros de cuentas no-Bolivia (`ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`).
 7. **Anti-repetición activa:** Nunca publiques dos anuncios seguidos con la misma Persona de Voz + mismo Template de Oferta + misma Playlist musical.

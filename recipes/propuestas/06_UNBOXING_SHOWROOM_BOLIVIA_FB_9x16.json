@@ -55,7 +55,7 @@
       "Sustituidos 1513225430771064 (no aparece como ficha de la receta 06 y tiene recetas vacias), 1539889840409158 (ventana con personas, riesgo recortar por cartel 'OFERTA -50%' a ~99 s), 1433568901965615 (ficha de la receta 04) y 1496482475608354 (ficha de la receta 05) por tomas de la receta 06 con calidad alta y riesgo ninguno o recortar controlado.",
       "Hero: se quita 'Directo de Turquía'. Es una afirmacion de origen por pieza que no se puede verificar; el texto nuevo es 'Tu alfombra ya está aquí'. Si se quiere mantener el origen, habria que confirmarlo antes.",
       "Textos: 'Elígela en tienda' y 'Y disfrútala en casa' se reutilizan de la receta original. Los demas captions son nuevos y describen lo que se ve en cada toma. Sin precios, porcentajes, telefonos, direcciones ni nombres de tienda. 'Navidad' no aparece.",
-      "Descartadas: fb_anatoliaconcept_lp/1711309933389726 (calidad 8, pero el subtitulo 'SE SIENTE COMPLETO' cae en la ventana), fb_anatoliaconcept_lp/2019853472084099 (subtitulos dentro de la ventana), tt_anatoliaconcept_s/7676589543268699413 (key tt_anatoliaconcept, cuenta NO_PEOPLE segun la regla, y con personas) y fb_anatoliabolivia/573669080834506 (calidad 4, 480x480).",
+      "Descartadas: fb_anatoliaconcept_lp/1711309933389726 (calidad 8, pero el subtitulo 'SE SIENTE COMPLETO' cae en la ventana), fb_anatoliaconcept_lp/2019853472084099 (subtitulos dentro de la ventana), tt_anatoliaconcept_s/7676589543268699413 (key [cuenta retirada], cuenta NO_PEOPLE segun la regla, y con personas) y fb_anatoliabolivia/573669080834506 (calidad 4, 480x480).",
       "Alternativa si se quieren mas personas: fb_anatoliaconcept_lp/1539889840409158 en 53-58 s. Tiene personas permitidas, pero la zona del cartel 'OFERTA -50%' debe quedar fuera (riesgo recortar)."
     ],
     "razon": "La receta original dependia de 3 tomas con personas y de un hero con 'Directo de Turquía', que no se puede verificar por pieza. La propuesta usa 6 tomas de fichas con riesgo ninguno o recortar controlado y calidad 6-8, y prefiere las que tienen el id 06 en recetas. Las ventanas y la ausencia de personas o textos vienen de las notas de cada ficha, que revise con el script; las 6 claves existen en fichas.json y ninguna se repite. Todo suma 21,25 s, dentro del rango de 18 a 24 s, y no toque ningun archivo: pro_textos.json queda sin cambios hasta que confirmes la propuesta."
@@ -108,7 +108,7 @@
       {
         "tipo": "razon_de_descarte_incorrecta",
         "severidad": "baja",
-        "detalle": "La propuesta descarta tt_anatoliaconcept_s/7676589543268699413 como 'cuenta NO_PEOPLE'. Segun analysis/.../anatolia-creative-director/SKILL.md linea 43, tt_anatoliaconcept_s es PEOPLE_OK; NO_PEOPLE es tt_anatoliaconcept (sin _s). La ficha dice 'Cuenta PEOPLE_OK' (linea 14462 aprox.). El descarte puede estar bien por otro motivo, pero la justificacion es falsa."
+        "detalle": "La propuesta descarta tt_anatoliaconcept_s/7676589543268699413 como 'cuenta NO_PEOPLE'. Segun analysis/.../anatolia-creative-director/SKILL.md linea 43, tt_anatoliaconcept_s es PEOPLE_OK; NO_PEOPLE es [cuenta retirada] (sin _s). La ficha dice 'Cuenta PEOPLE_OK' (linea 14462 aprox.). El descarte puede estar bien por otro motivo, pero la justificacion es falsa."
       },
       {
         "tipo": "justificacion_no_soportada",

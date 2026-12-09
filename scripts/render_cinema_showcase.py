@@ -72,13 +72,13 @@ STORIES = [
         "music_start": t_oud["best_start_sec"],
         "scenes": [
             {
-                "key": "tt_anatoliaconcept/7626900505473731861",
+                "key": "[clip retirado]",
                 "start": 1.0, "end": 7.4, "speed": 0.90, "has_people": False,
                 "kicker": "I · Origen",
                 "caption": "Hay piezas que nunca pasan de moda.",
             },
             {
-                "key": "tt_anatoliaconcept/7626900505473731861",
+                "key": "[clip retirado]",
                 "start": 12.0, "end": 18.6, "speed": 0.90, "has_people": False,
                 "kicker": "II · Oficio",
                 "caption": "Cada detalle guarda siglos de tradición turca.",
@@ -106,7 +106,7 @@ STORIES = [
         "music_start": t_dark["best_start_sec"],
         "scenes": [
             {
-                "key": "tt_anatoliaconcept/7713418644394413333",
+                "key": "[clip retirado]",
                 "start": 6.2, "end": 11.2, "speed": 0.84, "has_people": False,
                 "kicker": "Colección Nocturna",
                 "caption": "El verdadero lujo nunca levanta la voz.",

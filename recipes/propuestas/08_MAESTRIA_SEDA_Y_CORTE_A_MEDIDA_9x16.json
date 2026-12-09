@@ -4,20 +4,6 @@
     "recipe_id": "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16",
     "clips": [
       {
-        "key": "tt_anatoliaconcept/7658446535864159509",
-        "start": 0.5,
-        "end": 5,
-        "has_people": false,
-        "nota": "Cuenta NO_PEOPLE, flecos y borde sin texto en el tramo. Riesgo recortar: el cierre 44.8 s tiene direccion y telefono de otra sede; queda fuera del tramo y no se usa. El texto de marca empieza en 7.7 s, tambien fuera."
-      },
-      {
-        "key": "tt_anatoliaconcept/7471333536209980677",
-        "start": 21,
-        "end": 23.5,
-        "has_people": false,
-        "nota": "Cuenta NO_PEOPLE, proceso de corte a medida sin personas segun el frame 22.4 s. Riesgo recortar: zapato en el borde hacia 25.4 s, por eso el tramo termina en 23.5 s. Sin texto ni marca de agua."
-      },
-      {
         "key": "tt_anatoliaconcept_s/7675831665117236487",
         "start": 4.9,
         "end": 8.5,
@@ -37,22 +23,15 @@
         "end": 27.4,
         "has_people": false,
         "nota": "Cuenta NO_PEOPLE, maquina de acabado sin personas (ficha confirma). Riesgo recortar: personas y etiqueta blanca (3-15 s, 20.8 s) y cartel de un banco (42 s) quedan fuera del tramo. Imagen algo desenfocada."
-      },
-      {
-        "key": "tt_anatoliaconcept/7457314138688064773",
-        "start": 13,
-        "end": 16,
-        "has_people": false,
-        "nota": "Cuenta NO_PEOPLE, lavado y cepillado vintage. Riesgo recortar: mano dentro de la maquina en 18.9 s y mano del cepillo en 16.3 s, ambas fuera del tramo. Texto sobreimpreso en 1.1 s, fuera. Toma de artesania, no de seda."
       }
     ],
     "texts_json": "[{\"type\": \"hero\", \"at\": 0.0, \"until\": 3.5, \"kicker\": \"ALTA ARTESANÍA\", \"lines\": [\"Hilo a hilo,\", [\"con maestría\", \"gold\"]], \"size\": 160}, {\"type\": \"caption\", \"at\": 4.6, \"until\": 6.8, \"text\": \"Trazo a trazo, *sin prisa*\"}, {\"type\": \"tag\", \"at\": 7.2, \"until\": 10.4, \"label\": \"SERVICIO\", \"title\": \"Corte a medida\"}, {\"type\": \"caption\", \"at\": 10.8, \"until\": 12.9, \"text\": \"Borde que *define* la pieza\"}, {\"type\": \"list\", \"at\": 13.3, \"until\": 16.4, \"kicker\": \"CADA PASO\", \"items\": [\"CORTE\", \"BORDE\", \"ACABADO\"]}, {\"type\": \"caption\", \"at\": 16.9, \"until\": 19.4, \"text\": \"Cada detalle *cuenta*\"}]",
     "endcard_title": "Artesanía turca",
     "endcard_line": "En el tamaño que *tu espacio* necesita",
     "cambios": [
-      "Clips: se reemplazan los 6 originales por 6 tomas de fichas que incluyen 08 con riesgo distinto de bloqueado y uso distinto de no_usar. Las claves tt_anatoliaconcept/7626900505473731861, tt_anatoliaconcept/7534483677875572024, tt_anatoliaconcept/7503672694638955831, tt_anatoliaconcept/7713418644394413333 y tt_anatoliaconcept_s/7648369095829671189 no aparecen entre las 10 fichas filtradas para esta receta, asi que se sustituyen.",
-      "Clip tt_anatoliaconcept/7471333536209980677: antes 4.0-7.8 s (tramo no verificado en la ficha, cerca de personas en 1.3 y 10.4 s); ahora 21.0-23.5 s, dentro de la ventana verificada 21-24 s sin personas.",
-      "Se descartan fichas con conflicto: tt_anatoliaconcept/7618631782442847508 (presentador en 2-20 s, demasiado cerca del tramo 12.5-16 s), tt_anatoliaconcept/7415647610146508038 (tapiz en pared, no alfombra pisable), ig_alfombras_turcas/DdRhD68j0D- (subtitulo en 10.3 s dentro de la ventana) y fb_anatoliabolivia/1470250990540547 (posible zapato en 18.7 s dentro de la ventana).",
+      "Clips: se reemplazan los 6 originales por 6 tomas de fichas que incluyen 08 con riesgo distinto de bloqueado y uso distinto de no_usar. Las claves [clip retirado], [clip retirado], [clip retirado], [clip retirado] y tt_anatoliaconcept_s/7648369095829671189 no aparecen entre las 10 fichas filtradas para esta receta, asi que se sustituyen.",
+      "Clip [clip retirado]: antes 4.0-7.8 s (tramo no verificado en la ficha, cerca de personas en 1.3 y 10.4 s); ahora 21.0-23.5 s, dentro de la ventana verificada 21-24 s sin personas.",
+      "Se descartan fichas con conflicto: [clip retirado] (presentador en 2-20 s, demasiado cerca del tramo 12.5-16 s), [clip retirado] (tapiz en pared, no alfombra pisable), ig_alfombras_turcas/DdRhD68j0D- (subtitulo en 10.3 s dentro de la ventana) y fb_anatoliabolivia/1470250990540547 (posible zapato en 18.7 s dentro de la ventana).",
       "Duracion total: 19.7 s (antes ~23 s), dentro del rango 18-24 s. Cada toma dura entre 2.5 y 4.5 s.",
       "Textos: el hero pasa de 'Hecha para durar' a 'Hilo a hilo, con maestria' para abrir con una frase de proceso, sin afirmaciones verificables. Se anade un bloque de proceso 'CADA PASO' (CORTE, BORDE, ACABADO) que casa con las tomas de corte, borde y acabado. Se anade un caption de borde en 10.8-12.9 s. Se mantienen tag 'SERVICIO / Corte a medida' y el cierre 'Cada detalle cuenta'.",
       "Sin precios, porcentajes, descuentos, telefonos, direcciones ni nombres de tienda. 'Navidad' no aparece. No se usan las frases de origen 'hecho en turquia' ni cifras de la ficha de tt_anatoliaconcept_s. Endcard sin cambios: 'Artesanía turca' ya estaba en la receta original y se mantiene.",
@@ -67,7 +46,7 @@
       {
         "tipo": "verificacion_ventana_insuficiente",
         "severidad": "media",
-        "detalle": "Clip tt_anatoliaconcept/7471333536209980677, tramo 21.0-23.5 s. La ficha (fichas.json, ~lineas 11673-11690) dice que la ventana 21-24 s esta sin personas solo segun el frame 22.4 s, es decir, una sola muestra. El analisis previo daba 21.8-23.6 s y la propuesta arranca en 21.0 s, 0.8 s antes de lo verificado antes. La ficha documenta personas en 1.3, 10.4, 13.4, 19.4 (manos en la maquina de remallado) y 25.4 s (zapato). La propuesta afirma 'ventana verificada 21-24 s sin personas', lo que sobrestima la evidencia; la receta exige 100% sin personas."
+        "detalle": "Clip [clip retirado], tramo 21.0-23.5 s. La ficha (fichas.json, ~lineas 11673-11690) dice que la ventana 21-24 s esta sin personas solo segun el frame 22.4 s, es decir, una sola muestra. El analisis previo daba 21.8-23.6 s y la propuesta arranca en 21.0 s, 0.8 s antes de lo verificado antes. La ficha documenta personas en 1.3, 10.4, 13.4, 19.4 (manos en la maquina de remallado) y 25.4 s (zapato). La propuesta afirma 'ventana verificada 21-24 s sin personas', lo que sobrestima la evidencia; la receta exige 100% sin personas."
       },
       {
         "tipo": "endcard_mal_declarado",
@@ -82,22 +61,22 @@
       {
         "tipo": "etiqueta_fuente_no_respaldada",
         "severidad": "baja",
-        "detalle": "Las notas de la propuesta etiquetan 'Cuenta NO_PEOPLE' para tt_anatoliaconcept/7471333536209980677 y dicen 'ficha confirma' para ig_mundo_de_alfombras/CpLKOtdpDYW. Las fichas no contienen ninguna clasificacion de cuenta para 7471333, y su ficha documenta personas en cinco momentos. Para CpLKO la ficha solo confirma que la ventana 23.9-27.4 s no tiene personas, no la etiqueta de cuenta. El has_people=false se sostiene por la ventana, pero la etiqueta de cuenta no tiene respaldo en fichas.json."
+        "detalle": "Las notas de la propuesta etiquetan 'Cuenta NO_PEOPLE' para [clip retirado] y dicen 'ficha confirma' para ig_mundo_de_alfombras/CpLKOtdpDYW. Las fichas no contienen ninguna clasificacion de cuenta para 7471333, y su ficha documenta personas en cinco momentos. Para CpLKO la ficha solo confirma que la ventana 23.9-27.4 s no tiene personas, no la etiqueta de cuenta. El has_people=false se sostiene por la ventana, pero la etiqueta de cuenta no tiene respaldo en fichas.json."
       },
       {
         "tipo": "razon_inexacta",
         "severidad": "baja",
-        "detalle": "El campo 'razon' dice 'se eligieron las 6 con mejor calidad'. No es cierto: se excluyeron tt_anatoliaconcept_s/7415647610146508038 (calidad 7, riesgo ninguno) e ig_alfombras_turcas/DdRhD68j0D- (calidad 7), mientras entraron tomas de calidad 6 (fb_anatoliabolivia/1025289891978005, ig_mundo_de_alfombras/CpLKOtdpDYW, tt_anatoliaconcept/7457314138688064773). Las exclusiones tienen motivo de conflicto, pero el criterio declarado debe corregirse."
+        "detalle": "El campo 'razon' dice 'se eligieron las 6 con mejor calidad'. No es cierto: se excluyeron tt_anatoliaconcept_s/7415647610146508038 (calidad 7, riesgo ninguno) e ig_alfombras_turcas/DdRhD68j0D- (calidad 7), mientras entraron tomas de calidad 6 (fb_anatoliabolivia/1025289891978005, ig_mundo_de_alfombras/CpLKOtdpDYW, [clip retirado]). Las exclusiones tienen motivo de conflicto, pero el criterio declarado debe corregirse."
       },
       {
         "tipo": "metadata_desalineada",
         "severidad": "baja",
-        "detalle": "El campo 'style' sigue diciendo 'Mandala iridiscente, medallon botanico, corte ovalado a medida y desenrollado cenital', pero ninguna de las 6 tomas nuevas muestra mandala, medallon ni desenrollado cenital (solo el corte ovalado de 7471333). El nombre 'MAESTRIA_SEDA' tampoco encaja: solo tt_anatoliaconcept/7658446535864159509 es seda; la ficha de 7457314 dice explicitamente 'Receta 08 solo por artesania, no por seda'; ningun texto menciona seda."
+        "detalle": "El campo 'style' sigue diciendo 'Mandala iridiscente, medallon botanico, corte ovalado a medida y desenrollado cenital', pero ninguna de las 6 tomas nuevas muestra mandala, medallon ni desenrollado cenital (solo el corte ovalado de 7471333). El nombre 'MAESTRIA_SEDA' tampoco encaja: solo [clip retirado] es seda; la ficha de 7457314 dice explicitamente 'Receta 08 solo por artesania, no por seda'; ningun texto menciona seda."
       },
       {
         "tipo": "margen_de_recorte",
         "severidad": "baja",
-        "detalle": "tt_anatoliaconcept/7457314138688064773 termina en 16.0 s, pero la ficha (linea 11513) senala una mano del cepillo en 16.3 s y pide revisar que quede fuera de cuadro. La propuesta la declara fuera solo por marca de tiempo; la mano puede entrar entre 15.5 y 16.0 s. fb_anatoliabolivia/1025289891978005 empieza en 11.2 s con manos del personal hasta 11.0 s: margen de 0.2 s. Con 5 de 6 tomas en riesgo 'recortar', cualquier desplazamiento del corte reintroduce personas, texto o marca."
+        "detalle": "[clip retirado] termina en 16.0 s, pero la ficha (linea 11513) senala una mano del cepillo en 16.3 s y pide revisar que quede fuera de cuadro. La propuesta la declara fuera solo por marca de tiempo; la mano puede entrar entre 15.5 y 16.0 s. fb_anatoliabolivia/1025289891978005 empieza en 11.2 s con manos del personal hasta 11.0 s: margen de 0.2 s. Con 5 de 6 tomas en riesgo 'recortar', cualquier desplazamiento del corte reintroduce personas, texto o marca."
       },
       {
         "tipo": "variedad_visual",
@@ -106,12 +85,12 @@
       }
     ],
     "cambios_sugeridos": [
-      "Re-verificar tt_anatoliaconcept/7471333536209980677 en 21.0-23.5 s con muestreo denso (cada 0.5 s o menos), o acotar el tramo a 21.8-23.5 s, que es lo que ya habia verificado el analisis previo. Corregir el texto 'ventana verificada' y quitar o justificar la etiqueta 'Cuenta NO_PEOPLE'.",
+      "Re-verificar [clip retirado] en 21.0-23.5 s con muestreo denso (cada 0.5 s o menos), o acotar el tramo a 21.8-23.5 s, que es lo que ya habia verificado el analisis previo. Corregir el texto 'ventana verificada' y quitar o justificar la etiqueta 'Cuenta NO_PEOPLE'.",
       "Quitar el endcard 'Artesania turca' o confirmar el origen con el usuario. Si se mantiene, declararlo como cambio nuevo y no como 'sin cambios'.",
       "Confirmar con el usuario que la marca ofrece corte a medida antes de publicar el tag 'SERVICIO / Corte a medida' y la frase de endcard. Suavizar 'sin prisa' si no se puede sostener.",
       "Corregir el campo 'razon': el criterio real es 'mejor calidad sin conflictos de persona, texto o marca', y citar las exclusiones concretas.",
       "Actualizar 'style' a los planos que realmente usa la receta, o renombrar la receta si el tema central ya no es la seda.",
-      "Cerrar tt_anatoliaconcept/7457314138688064773 antes de 16.0 s (por ejemplo 15.5 s) o revisar fotogramas 15.5-16.0 s; ampliar el margen de inicio de 1025289 a 11.5 s si el material lo permite.",
+      "Cerrar [clip retirado] antes de 16.0 s (por ejemplo 15.5 s) o revisar fotogramas 15.5-16.0 s; ampliar el margen de inicio de 1025289 a 11.5 s si el material lo permite.",
       "Revisar en render la variedad de las tomas 2, 4 y 5 (corte y borde) y considerar sustituir una por una toma de otro tipo si hay alternativa limpia."
     ]
   }

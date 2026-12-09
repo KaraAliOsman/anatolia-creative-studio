@@ -180,7 +180,7 @@ description: Complete Production-Grade Creative Direction, Cinematography, Color
 1. **ANTI-REPETITION MANDATE:** Never produce two consecutive videos/ads in the same visual style, color combination, pacing tier, or offer typography system. Rotate deliberately across all systems below.
 2. **STRICT PEOPLE POLICY (ZERO EXCEPTIONS):**
    - **PEOPLE ALLOWED (`people_allowed: true`):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (and Anatolia Bolivia IG mirrors).
-   - **NO PEOPLE ALLOWED (`people_allowed: false`):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept` (Lima-Peru). Only use segments explicitly verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE` videos.
+   - **NO PEOPLE ALLOWED (`people_allowed: false`):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`. Only use segments explicitly verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE` videos.
 3. **ZERO CHEAP FLYERS:** Ban neon yellow/red starbursts, thick drop shadows, cluttered promo stickers, and CapCut 3D spin transitions. For 30–60% discounts use **Jaipur Rugs Luxury SALE** (`jaipur_sale`) or **Ruggable Performance Stack** (`ruggable_stack`).
 4. **ALWAYS SPECIFY FULL CRAFT DIMENSIONS:** Every video/ad concept MUST explicitly define:
    - `camera_opening_0_2s` (from `references/camera_openings_and_transitions.md`)

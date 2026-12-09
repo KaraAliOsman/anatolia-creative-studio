@@ -129,7 +129,7 @@ def build_prompt(batch_idx: int, items: list[dict]) -> str:
         "",
         "Each contact sheet is a high-density 4x4 grid of 16 timestamped frames (#1 to #16) extracted from a video.",
         "CRITICAL POLICY RULE:",
-        "- Accounts tagged [NO_PEOPLE] (ig_casalfombras, ig_alfombras_turcas, ig_mundo_de_alfombras, tt_anatoliaconcept): People MUST NOT be used! Be EXTRA strict flagging ANY visible person/face/body/customer/seller in `people_frames` and `has_people_anywhere`. Still identify `clean_rug_frames` and `usable_segments` with `has_people: false` for rug-only B-roll spans!",
+        "- Accounts tagged [NO_PEOPLE] (ig_casalfombras, ig_alfombras_turcas, ig_mundo_de_alfombras): People MUST NOT be used! Be EXTRA strict flagging ANY visible person/face/body/customer/seller in `people_frames` and `has_people_anywhere`. Still identify `clean_rug_frames` and `usable_segments` with `has_people: false` for rug-only B-roll spans!",
         "- Accounts tagged [PEOPLE_OK] (fb_anatoliabolivia, fb_AnatoliaconceptSC, fb_anatoliaconcept_lp, ig_anatoliaconcept_*, tt_anatoliaconcept_s, tt_anatolia_concept_cbba): People ARE allowed, still accurately mark `people_frames` and `has_people` per segment so editors know which clips have presenters vs pure B-roll.",
         "",
         "INSTRUCTIONS:",

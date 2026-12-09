@@ -4,13 +4,6 @@
     "recipe_id": "01_DARK_LUXURY_MARMOL_Y_ORO_9x16",
     "clips": [
       {
-        "key": "tt_anatoliaconcept/7626900505473731861",
-        "start": 11,
-        "end": 14.5,
-        "has_people": false,
-        "nota": "Hook: macro del medallón azul marino y dorado. Cuenta NO_PEOPLE, sin personas ni texto en todo el video. Ficha calidad 9, riesgo ninguno."
-      },
-      {
         "key": "ig_alfombras_turcas/DaeBzg-D5mT",
         "start": 3,
         "end": 6.5,
@@ -56,7 +49,7 @@
       "Quité ig_alfombras_turcas/Dej8JogisDY (15-18,2 s): fuera de su ventana verificada (0,5-4,5 s).",
       "Quité la segunda aparición de ig_alfombras_turcas/DaeBzg-D5mT (14-17,5 s): fuera de la ventana verificada (3-6,5 s). La conservé una sola vez en 3,0-6,5 s.",
       "Quité fb_AnatoliaconceptSC/1574520983582936 (hook original): no figura con la receta 01 en el campo recetas de fichas.json. Quité ig_casalfombras/DTlDLmGAdMj (cal 8, limpia) para dar más peso a macro de mármol y oro.",
-      "Hook nuevo: tt_anatoliaconcept/7626900505473731861 (cal 9, riesgo ninguno, sin personas).",
+      "Hook nuevo: [clip retirado] (cal 9, riesgo ninguno, sin personas).",
       "Hero: el kicker 'ANATOLIA CONCEPT' era nombre de tienda, así que lo cambié por 'EDICIÓN NOCTURNA'. El hero usa lines en formato [texto, color, tamaño] según la especificación, con size 150.",
       "Dark Luxury pasó a 'Lujo oscuro' en español. Todos los textos tienen 6 palabras o menos por línea, sin precios, porcentajes, descuentos, teléfonos, direcciones ni la palabra Navidad.",
       "Endcard sin cambios. Duda: 'Alfombras turcas' coincide con el nombre de la cuenta ig_alfombras_turcas. Si lo consideras nombre de tienda, cámbialo.",
@@ -71,7 +64,7 @@
       {
         "tipo": "clave_no_indexada",
         "severidad": "alta",
-        "detalle": "El hook tt_anatoliaconcept/7626900505473731861 no existe en inventory.json (807 entradas) ni en analysis/catalog.json. Comprobado con load_index de scripts/render_pro.py: 'NO META'. load_index solo fusiona analysis/per_video cuando la key ya está en el índice (render_pro.py:50), y ese per_video no trae video_path ni timestamps. recipe_to_spec lanzaría 'No esta en el catalogo/inventario' (render_pro.py:77) y el render no arranca. El archivo sí existe en raw/tt_anatoliaconcept/7626900505473731861.mp4. Verificado sin falla: las 6 keys son únicas; los 6 tramos caen dentro de la ventana de su ficha; policy_check pasa en las 5 keys indexadas (DaeBzg: people_frames [1] a 1,1 s, fuera de 3-6,5 s); DbBUzfLOuPe falla con 'tiene personas en 3.52s' (la retirada está justificada); la duración de shots es 21,5 s."
+        "detalle": "El hook [clip retirado] no existe en inventory.json (807 entradas) ni en analysis/catalog.json. Comprobado con load_index de scripts/render_pro.py: 'NO META'. load_index solo fusiona analysis/per_video cuando la key ya está en el índice (render_pro.py:50), y ese per_video no trae video_path ni timestamps. recipe_to_spec lanzaría 'No esta en el catalogo/inventario' (render_pro.py:77) y el render no arranca. El archivo sí existe en raw/[clip retirado].mp4. Verificado sin falla: las 6 keys son únicas; los 6 tramos caen dentro de la ventana de su ficha; policy_check pasa en las 5 keys indexadas (DaeBzg: people_frames [1] a 1,1 s, fuera de 3-6,5 s); DbBUzfLOuPe falla con 'tiene personas en 3.52s' (la retirada está justificada); la duración de shots es 21,5 s."
       },
       {
         "tipo": "textos_no_conectados",
@@ -110,7 +103,7 @@
       }
     ],
     "cambios_sugeridos": [
-      "Añadir tt_anatoliaconcept/7626900505473731861 a inventory.json y analysis/catalog.json (video_path raw/tt_anatoliaconcept/7626900505473731861.mp4, timestamps y people_frames del per_video), o sustituir el hook por una key ya indexada, y luego correr python scripts/render_pro.py recipes/01_DARK_LUXURY_MARMOL_Y_ORO_9x16.json --store cbba --snap para que policy_check valide las ventanas.",
+      "Añadir [clip retirado] a inventory.json y analysis/catalog.json (video_path raw/[clip retirado].mp4, timestamps y people_frames del per_video), o sustituir el hook por una key ya indexada, y luego correr python scripts/render_pro.py recipes/01_DARK_LUXURY_MARMOL_Y_ORO_9x16.json --store cbba --snap para que policy_check valide las ventanas.",
       "Actualizar recipes/pro_textos.json bajo la clave 01_DARK_LUXURY_MARMOL_Y_ORO_9x16 con la lista texts como objetos (no como cadena JSON) y con el endcard propuesto. Quitar texts_json, endcard_title y endcard_line de la receta para no dejar campos muertos.",
       "Incluir output_name '01_DARK_LUXURY_MARMOL_Y_ORO_9x16' en la receta y conservar style.",
       "Fijar la duración final: bajar endcard.dur a 2,5-3 s en pro_textos.json o recortar tomas para que video + cierre queden en 24 s o menos. Si el límite de 18-24 s no incluye el cierre, dejarlo documentado.",

@@ -70,7 +70,7 @@ description: Production-Grade Creative Director, Cross-Video Remix Editor, High-
    - Pull clean unbroken spans from `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\analysis\\unbroken_long_shots.json` (201 verified unbroken shots).
 4. **STRICT PEOPLE POLICY (ZERO EXCEPTIONS):**
    - **PEOPLE ALLOWED (`people_allowed: true`):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Anatolia Bolivia IG mirrors).
-   - **NO PEOPLE ALLOWED (`people_allowed: false`):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept` (Lima-Peru). Only use segments explicitly verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE`.
+   - **NO PEOPLE ALLOWED (`people_allowed: false`):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`. Only use segments explicitly verified `has_people: false`. Never touch `BLOCKED_HAS_PEOPLE`.
 5. **HIGH-TASTE OFFERS & VOICEOVER DUCKING:**
    - Ban cheap radio shouting (*"¡¡NO TE LO PIERDAS!!"*), neon starbursts, and walls of subtitle text.
    - On screen: show ONLY **2–4 power words** synced to the voiceover + a high-taste Offer Card (`jaipur_sale`, `ruggable_offer`, `nordic_gold`, `zara_editorial`) using our **32 local `.ttf` fonts** in `brand_references/fonts/`.
@@ -220,8 +220,6 @@ ADS = [
         "music_start": t_anatolia["best_start_sec"],
         "clips": [
             {"key": "ig_mundo_de_alfombras/CwyejfUJBNB", "start": 16.5, "end": 18.8, "has_people": False, "transition_out": "cut"},
-            {"key": "tt_anatoliaconcept/7534483677875572024", "start": 2.0, "end": 4.8, "has_people": False, "transition_out": "cut"},
-            {"key": "tt_anatoliaconcept/7626900505473731861", "start": 12.0, "end": 15.0, "has_people": False, "transition_out": "dissolve"},
             {"key": "ig_mundo_de_alfombras/C2K6kGoJ5Bk", "start": 20.5, "end": 23.2, "has_people": False, "transition_out": "cut"},
             {"key": "ig_mundo_de_alfombras/Cu-oKPFJLq4", "start": 51.0, "end": 54.4, "has_people": False, "transition_out": "dissolve"},
             {"key": "fb_AnatoliaconceptSC/1574520983582936", "start": 0.5, "end": 4.2, "has_people": False, "transition_out": "cut"},

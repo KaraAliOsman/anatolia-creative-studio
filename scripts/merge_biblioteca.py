@@ -22,7 +22,7 @@ INVENTORY_PATH = BASE_DIR / "inventory.json"
 ACCOUNT_MAP = {
     "fb_anatoliabolivia": "fb_anatoliabolivia", "fb_lp_reels": "fb_anatoliaconcept_lp", "fb_sc_reels": "fb_AnatoliaconceptSC",
     "ig_alfombras_turcas": "ig_alfombras_turcas", "ig_casalfombras": "ig_casalfombras", "ig_mundo_de_alfombras": "ig_mundo_de_alfombras",
-    "tt_anatoliaconcept": "tt_anatoliaconcept", "tt_anatoliaconcept_s": "tt_anatoliaconcept_s", "tt_anatolia_concept_cbba": "tt_anatolia_concept_cbba",
+    "tt_anatoliaconcept_s": "tt_anatoliaconcept_s", "tt_anatolia_concept_cbba": "tt_anatolia_concept_cbba",
 }
 CATEGORY_MAP = {
     "ambientes_montaje": "living_room_reveal", "reveal_desenrollado": "unrolling_action", "producto_detalle": "texture_macro",

@@ -2,9 +2,7 @@
   "01_DARK_LUXURY_MARMOL_Y_ORO_9x16": {
     "duracion_tomas": 21.5,
     "bloques_texto": 6,
-    "sin_indice": [
-      "tt_anatoliaconcept/7626900505473731861"
-    ],
+    "sin_indice": [],
     "problemas": [
       "1 claves sin indice: render fallaria"
     ],
@@ -13,11 +11,7 @@
   "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16": {
     "duracion_tomas": 23.4,
     "bloques_texto": 0,
-    "sin_indice": [
-      "tt_anatoliaconcept/7086951043115912453",
-      "tt_anatoliaconcept/7553004981360626952",
-      "tt_anatoliaconcept/7534483677875572024"
-    ],
+    "sin_indice": [],
     "problemas": [
       "texts_json no es JSON: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)",
       "3 claves sin indice: render fallaria"
@@ -27,11 +21,7 @@
   "03_COLOR_Y_ARTESANIA_ANTI_BEIGE_9x16": {
     "duracion_tomas": 22.7,
     "bloques_texto": 6,
-    "sin_indice": [
-      "tt_anatoliaconcept/7658446535864159509",
-      "tt_anatoliaconcept/7626900505473731861",
-      "tt_anatoliaconcept/7534483677875572024"
-    ],
+    "sin_indice": [],
     "problemas": [
       "3 claves sin indice: render fallaria"
     ],
@@ -48,8 +38,7 @@
     "duracion_tomas": 21.0,
     "bloques_texto": 6,
     "sin_indice": [
-      "tt_anatolia_concept_cbba/7628641669621091591",
-      "tt_anatoliaconcept/7086526040587242758"
+      "tt_anatolia_concept_cbba/7628641669621091591"
     ],
     "problemas": [
       "2 claves sin indice: render fallaria"
@@ -66,12 +55,7 @@
   "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16": {
     "duracion_tomas": 23.0,
     "bloques_texto": 6,
-    "sin_indice": [
-      "tt_anatoliaconcept/7553004981360626952",
-      "tt_anatoliaconcept/7288869889379486982",
-      "tt_anatoliaconcept/7475812223617666310",
-      "tt_anatoliaconcept/7420136274012409094"
-    ],
+    "sin_indice": [],
     "problemas": [
       "4 claves sin indice: render fallaria"
     ],
@@ -81,7 +65,6 @@
     "duracion_tomas": 19.7,
     "bloques_texto": 6,
     "sin_indice": [
-      "tt_anatoliaconcept/7658446535864159509",
       "tt_anatoliaconcept_s/7675831665117236487"
     ],
     "problemas": [
@@ -93,8 +76,6 @@
     "duracion_tomas": 19.9,
     "bloques_texto": 5,
     "sin_indice": [
-      "tt_anatoliaconcept/7086951043115912453",
-      "tt_anatoliaconcept/7090605546893626629",
       "tt_anatoliaconcept_s/7626498537588821268"
     ],
     "problemas": [
@@ -105,11 +86,7 @@
   "10_NAVIDAD_LUXURY_DICIEMBRE_9x16": {
     "duracion_tomas": 23.4,
     "bloques_texto": 6,
-    "sin_indice": [
-      "tt_anatoliaconcept/7086951043115912453",
-      "tt_anatoliaconcept/7534483677875572024",
-      "tt_anatoliaconcept/7713418644394413333"
-    ],
+    "sin_indice": [],
     "problemas": [
       "3 claves sin indice: render fallaria"
     ],

@@ -31,7 +31,6 @@ PEOPLE_ALLOWED_MAP = {
     "ig_mundo_de_alfombras": False,
     "tt_anatoliaconcept_s": True,
     "tt_anatolia_concept_cbba": True,
-    "tt_anatoliaconcept": False,
 }
 
 try:
@@ -192,7 +191,6 @@ def main():
         "fb_anatoliabolivia": 0, "fb_AnatoliaconceptSC": 1, "fb_anatoliaconcept_lp": 2,
         "tt_anatoliaconcept_s": 3, "tt_anatolia_concept_cbba": 4,
         "ig_casalfombras": 5, "ig_alfombras_turcas": 6, "ig_mundo_de_alfombras": 7,
-        "tt_anatoliaconcept": 8,
         "ig_anatoliaconcept_cbba": 9, "ig_anatolia_santacruz": 10, "ig_anatoliaconcept_lapaz": 11,
     }
     items.sort(key=lambda x: (priority.get(x["account"], 99), x["id"]))

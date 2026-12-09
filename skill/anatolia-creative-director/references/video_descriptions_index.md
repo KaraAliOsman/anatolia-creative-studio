@@ -52,8 +52,6 @@ py -3.14 scripts/query_assets.py describe fb_AnatoliaconceptSC/1574520983582936
 ## Top 20 Clips Limpios sin Texto Incrustado (`Q>=8`)
 | Video Key | Q/H | Dur / FPS | Resumen |
 | :--- | :---: | :---: | :--- |
-| `tt_anatoliaconcept/7463957926353374470` | 9/9 | 17.87s @ 30.0fps | Tomas cinematográficas de una alfombra vintage roja y azul sobre escalinatas palaciegas; alterna escenas con modelo vestida de morado y plan |
-| `tt_anatoliaconcept/7455422131111873798` | 9/9 | 7.47s @ 30.0fps | Montaje dinámico (aspecto IA) de interiores maximalistas en rojo carmesí y verde esmeralda con alfombras persas y corredor de escalera. Tota |
 | `ig_casalfombras/DY0A2YFtF7B` | 9/9 | 13.8s @ 30.0fps | Excelente clip en 1080x1920 sin texto incrustado. El tramo #2-#12 muestra detalles limpios y desenrollados fluidos sobre piso parquet sin na |
 | `ig_casalfombras/DgqlsCEN9w5` | 9/9 | 28.83s @ 30.0fps | Solo aparece una mano/antebrazo desenrollando la muestra en #1; de #2 a #9 brinda un excelente tramo continuo sin personas comparando cinco  |
 | `ig_anatolia_santacruz/DchOCM2J4vE` | 9/9 | 9.63s @ 30.0fps | Transición creativa desde el showroom donde se lanza una alfombra enrollada hacia un dormitorio moderno y elegante con la pieza beige de lín |
@@ -63,7 +61,6 @@ py -3.14 scripts/query_assets.py describe fb_AnatoliaconceptSC/1574520983582936
 | `ig_alfombras_turcas/Dej8JogisDY` | 9/8 | 22.09s @ 30.0fps | Tomas limpias de alta calidad estética sin texto que muestran alfombras integradas en salas modernas, dormitorio y bajo muebles; incluye un  |
 | `fb_anatoliabolivia/1496482475608354` | 8/8 | 9.33s @ 27.0fps | Excelente B-roll limpio sin texto superpuesto ni personas; abre con vitrina de tienda (50% descuento) y recorre dos comedores y tres salas m |
 | `fb_anatoliabolivia/1198726488499965` | 8/8 | 15.07s @ 30.0fps | Clip de 15 s en vertical a 1080x1920, de alta resolución. Muestra alfombras enrolladas y desenrolladas sobre piso de madera y gris, con prim |
-| `tt_anatoliaconcept/7471333536209980677` | 8/8 | 26.69s @ 26.0fps | Muestra el proceso de corte a medida y remallado de una alfombra moderna gris en forma ovalada; incluye planos limpios de la plantilla, la a |
 | `fb_anatoliabolivia/5607235719393192` | 8/8 | 9.43s @ 30.1fps | Vídeo vertical 1080x1920 de 9,4 s, grabado a mano en una sala con sofá reclinable beige, alfombra crema con textura abstracta y un baúl tapi |
 | `fb_AnatoliaconceptSC/1433568901965615` | 8/8 | 15.4s @ 30.0fps | Breve muestra inicial de textura sostenida a mano en tienda seguida de un recorrido limpio por una sala moderna con sofás curvos crema y alf |
 | `fb_anatoliabolivia/758268968970473` | 8/8 | 9.5s @ 30.0fps | Vídeo vertical nativo (720x1280, 9,6 s) que empieza en primer plano sobre una alfombra gris y negra moteada y, con un movimiento de cámara,  |

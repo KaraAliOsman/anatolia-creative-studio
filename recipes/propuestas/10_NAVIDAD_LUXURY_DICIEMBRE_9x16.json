@@ -4,13 +4,6 @@
     "recipe_id": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
     "clips": [
       {
-        "key": "tt_anatoliaconcept/7086951043115912453",
-        "start": 0.5,
-        "end": 3.9,
-        "has_people": false,
-        "nota": "Hook rojo intenso: alfombra afgana desenrollada en primer plano. Ficha sin personas ni texto, riesgo ninguno, calidad 8."
-      },
-      {
         "key": "ig_anatolia_santacruz/DYYBht0pD4j",
         "start": 1.4,
         "end": 5.4,
@@ -18,25 +11,11 @@
         "nota": "Sala navideña con alfombra beige y motivos dorados, árbol con esferas doradas. Sin personas ni texto; el tramo está verificado limpio aunque la cuenta no es NO_PEOPLE. Riesgo ninguno."
       },
       {
-        "key": "tt_anatoliaconcept/7534483677875572024",
-        "start": 15,
-        "end": 19,
-        "has_people": false,
-        "nota": "Mandala iridiscente con borde negro, verde menta y dorado. Verificado sin personas, manos ni texto en 14,3, 18,5 y 22,7 s. Riesgo ninguno."
-      },
-      {
         "key": "ig_mundo_de_alfombras/CwGbvQpp1G9",
         "start": 14.5,
         "end": 18.5,
         "has_people": false,
         "nota": "Campo marrón y negro con cenefa dorada y medallón central. Sin personas ni texto; el borde de suelo de 11,2 s queda fuera. Es muda: añadir música. Riesgo ninguno."
-      },
-      {
-        "key": "tt_anatoliaconcept/7713418644394413333",
-        "start": 5,
-        "end": 9,
-        "has_people": false,
-        "nota": "Negro con plateado y beige. RECORTAR: la tarjeta final de 16,4 s muestra dirección y teléfono; está fuera del tramo, no alargar la toma más allá de 9,5 s. Una persona de cuerpo entero aparece en ~0,9 s, también fuera del tramo."
       },
       {
         "key": "ig_mundo_de_alfombras/CnM4ykho_UB",
@@ -50,7 +29,7 @@
     "endcard_title": "Esta Navidad",
     "endcard_line": "50% OFF · en modelos seleccionados",
     "cambios": [
-      "Tomas: sustituí las 6 originales por 6 tomas de fichas con riesgo distinto de bloqueado, uso distinto de no_usar, calidad 8 y tramo sin personas. La receta original repetía la clave tt_anatoliaconcept/7451696004384050438 (clips 1 y 6), lo que incumple la regla de una sola vez por clave.",
+      "Tomas: sustituí las 6 originales por 6 tomas de fichas con riesgo distinto de bloqueado, uso distinto de no_usar, calidad 8 y tramo sin personas. La receta original repetía la clave [clip retirado] (clips 1 y 6), lo que incumple la regla de una sola vez por clave.",
       "Paleta: rojo (7086951043115912453), verde menta y dorado (7534483677875572024), negro y oro (CwGbvQpp1G9, 7713418644394413333) y medallón rojo sobre azul con dorado (CnM4ykho_UB). Solo 4 fichas citan esta receta; DYYBht0pD4j es la única con tono navideño, riesgo ninguno y calidad 8. Descarté ig_alfombras_turcas/Dgai-DpDf_L porque tiene un texto quemado de promoción.",
       "Duración: 23,4 s en total, 6 tomas de 3,4 a 4,0 s (rango pedido 18-24 s y 2,5-5 s por toma). Textos reajustados a los cortes: hero 0-3 s, leyenda 3,6-7 s, big 8,5-12 s, leyenda 14,8-18,2 s y leyenda final 19,6-22,8 s.",
       "Textos: no hay afirmaciones de origen ni historia. 'Navidad' aparece solo porque es la receta 10, y el 50% OFF se mantiene por la excepción de esta receta. Acorté el hero de 4,3 s a 3 s para que termine al cambiar de toma.",
@@ -65,7 +44,7 @@
       {
         "tipo": "clave-no-indexada",
         "severidad": "alta",
-        "detalle": "3 de 6 claves no están en analysis/catalog.json ni en inventory.json: tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7534483677875572024 y tt_anatoliaconcept/7713418644394413333. Con load_index() de scripts/render_pro.py (807 entradas) el lookup devuelve vacío. recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario', así que la receta no renderiza. Solo 20 claves tt_anatoliaconcept están indexadas. Las fichas y los archivos raw (raw/tt_anatoliaconcept/<id>.mp4) sí existen. La receta original también tenía una clave sin indexar (7451696004384050438)."
+        "detalle": "3 de 6 claves no están en analysis/catalog.json ni en inventory.json: [clip retirado], [clip retirado] y [clip retirado]. Con load_index() de scripts/render_pro.py (807 entradas) el lookup devuelve vacío. recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario', así que la receta no renderiza. Solo 20 claves [cuenta retirada] están indexadas. Las fichas y los archivos raw ([cuenta retirada]) sí existen. La receta original también tenía una clave sin indexar (7451696004384050438)."
       },
       {
         "tipo": "integracion-textos-endcard",
@@ -119,7 +98,7 @@
       }
     ],
     "cambios_sugeridos": [
-      "Indexar o sustituir las tres claves tt_anatoliaconcept no presentes en el catálogo (7086951043115912453, 7534483677875572024, 7713418644394413333). Ejecutar scripts/build_catalog.py y comprobar que load_index() las devuelva antes de render_pro.py.",
+      "Indexar o sustituir las tres claves [cuenta retirada] no presentes en el catálogo (7086951043115912453, 7534483677875572024, 7713418644394413333). Ejecutar scripts/build_catalog.py y comprobar que load_index() las devuelva antes de render_pro.py.",
       "Mover texts y endcard a recipes/pro_textos.json bajo la clave 10_NAVIDAD_LUXURY_DICIEMBRE_9x16, con el formato del archivo: lista texts y endcard {title, line, dur}. La receta debe conservar output_name, style, clips (key, start, end, has_people).",
       "Decidir el cierre: con 23,4 s de tomas, el total queda en 18-24 s solo si el endcard dura como máximo 0,6 s. Si no, aceptar 27,4 s y reflejarlo en la propuesta.",
       "Confirmar con el usuario el alcance de la oferta. Si no se confirma, usar '50% OFF' sin 'en modelos seleccionados' en el endcard y en el bloque big.",

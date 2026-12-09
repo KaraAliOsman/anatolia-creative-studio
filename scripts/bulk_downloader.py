@@ -99,12 +99,6 @@ ACCOUNT_POLICIES = {
         "people_allowed": True,
         "brand_group": "anatolia_tiktok",
     },
-    "tt_anatoliaconcept": {
-        "platform": "tiktok",
-        "source_url": "https://www.tiktok.com/@anatoliaconcept",
-        "people_allowed": False,
-        "brand_group": "no_people_peru_tt",
-    },
 }
 
 lock = threading.Lock()

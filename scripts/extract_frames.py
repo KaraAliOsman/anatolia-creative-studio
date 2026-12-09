@@ -31,7 +31,6 @@ PEOPLE_ALLOWED_MAP = {
     "ig_mundo_de_alfombras": False,
     "tt_anatoliaconcept_s": True,
     "tt_anatolia_concept_cbba": True,
-    "tt_anatoliaconcept": False,
 }
 
 

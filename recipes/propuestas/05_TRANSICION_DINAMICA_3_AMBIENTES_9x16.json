@@ -37,13 +37,6 @@
         "end": 13,
         "has_people": false,
         "nota": "Fotos fijas de sala, dormitorio y comedor, sin personas ni texto. Desenfoque de transicion en 15 y 19 s y marca propia pequena en 3,3 s quedan fuera de la ventana."
-      },
-      {
-        "key": "tt_anatoliaconcept/7086526040587242758",
-        "start": 9,
-        "end": 12.5,
-        "has_people": false,
-        "nota": "Sala con sofa y alfombra gris y blanca, sin personas ni texto (cuenta NO_PEOPLE). No mezclar con la alfombra azul y rosa de los fotogramas 4-5 de la ficha, que no pertenece a esta pieza."
       }
     ],
     "texts_json": "[{\"type\": \"hero\", \"at\": 0.0, \"until\": 3.2, \"kicker\": \"UNA ALFOMBRA\", \"lines\": [\"Lo cambia\", [\"todo\", \"gold\"]], \"size\": 160}, {\"type\": \"tag\", \"at\": 3.8, \"until\": 6.6, \"label\": \"AMBIENTE 01\", \"title\": \"Dormitorio\"}, {\"type\": \"tag\", \"at\": 7.3, \"until\": 10.1, \"label\": \"AMBIENTE 02\", \"title\": \"Sala\"}, {\"type\": \"tag\", \"at\": 10.8, \"until\": 13.6, \"label\": \"AMBIENTE 03\", \"title\": \"Comedor\"}, {\"type\": \"caption\", \"at\": 14.3, \"until\": 17.0, \"text\": \"Un mismo *estilo* en cada ambiente\"}, {\"type\": \"caption\", \"at\": 17.6, \"until\": 20.6, \"text\": \"Tu casa, *transformada*\"}]",
@@ -69,7 +62,7 @@
       {
         "tipo": "render-bloqueante",
         "severidad": "alta",
-        "detalle": "Dos claves TikTok no estan indexadas para render: tt_anatolia_concept_cbba/7628641669621091591 y tt_anatoliaconcept/7086526040587242758. Buscar sus ids en inventory.json y analysis/catalog.json no da coincidencias. render_pro.py (load_index) solo carga analysis/per_video si la clave ya esta en el indice, y recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario'. Con la propuesta tal cual, la receta no renderiza. Sus datos de uso existen en analysis/per_video/tt_anatolia_concept_cbba__7628641669621091591.json (usable 9.5-17.5 s) y analysis/per_video/tt_anatoliaconcept__7086526040587242758.json (usable 9.0-13.9 s), pero no estan en el indice que lee el render."
+        "detalle": "Dos claves TikTok no estan indexadas para render: tt_anatolia_concept_cbba/7628641669621091591 y [clip retirado]. Buscar sus ids en inventory.json y analysis/catalog.json no da coincidencias. render_pro.py (load_index) solo carga analysis/per_video si la clave ya esta en el indice, y recipe_to_spec lanza SystemExit 'No esta en el catalogo/inventario'. Con la propuesta tal cual, la receta no renderiza. Sus datos de uso existen en analysis/per_video/tt_anatolia_concept_cbba__7628641669621091591.json (usable 9.5-17.5 s) y analysis/per_video/tt_anatoliaconcept__7086526040587242758.json (usable 9.0-13.9 s), pero no estan en el indice que lee el render."
       },
       {
         "tipo": "textos-no-renderizan",
@@ -119,7 +112,7 @@
     ],
     "cambios_sugeridos": [
       "Mantener lo verificado: las seis claves existen en fichas.json; cada tramo cae dentro de la ventana de su ficha; riesgo_politica 'ninguno' y calidad_ficha 7-8 en todas; duracion 6 x 3,5 = 21,0 s (dentro de 18-24); claves unicas; sin precios, descuentos, telefonos ni 'Navidad'; lineas de 6 palabras o menos; ortografia correcta; endcard coincide con pro_textos.json.",
-      "Sustituir o indexar los dos clips TikTok (tt_anatolia_concept_cbba/7628641669621091591 y tt_anatoliaconcept/7086526040587242758) en inventory.json o analysis/catalog.json, y comprobar que render_pro no lanza SystemExit antes de renderizar.",
+      "Sustituir o indexar los dos clips TikTok (tt_anatolia_concept_cbba/7628641669621091591 y [clip retirado]) en inventory.json o analysis/catalog.json, y comprobar que render_pro no lanza SystemExit antes de renderizar.",
       "Mover texts y endcard a recipes/pro_textos.json bajo la clave 05_TRANSICION_DINAMICA_3_AMBIENTES_9x16, con los tiempos de la propuesta (hero 0-3,2; tags 3,8-6,6, 7,3-10,1 y 10,8-13,6; captions 14,3-17,0 y 17,6-20,6), y quitar texts_json de la receta.",
       "Cu5eOBBp3kE: cortar a end 2.6 (tramo limpio segun per_video) o revisar fotogramas 2,6-3,5 s para resolver la contradiccion con la grilla. Si se corta, la duracion total pasa a 20,1 s, dentro de 18-24 s; recalcular y registrar el cambio.",
       "Antes de fijar 'Dormitorio', revisar con contact sheet los segundos 5,3-8,8 de DZskp6TPwK9 y confirmar que el ambiente dominante es dormitorio. Si no, cambiar la etiqueta o el tramo.",

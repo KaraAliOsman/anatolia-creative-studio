@@ -4,13 +4,6 @@
     "recipe_id": "02_ASMR_TEXTURAS_Y_DESENROLLADO_9x16",
     "clips": [
       {
-        "key": "tt_anatoliaconcept/7086951043115912453",
-        "start": 0.5,
-        "end": 3.9,
-        "has_people": false,
-        "nota": "Hook: alfombra roja de gules geométricos que se desenrolla. Sin personas, texto ni logos en esquinas. Algunos fotogramas algo blandos."
-      },
-      {
         "key": "fb_AnatoliaconceptSC/1574520983582936",
         "start": 5,
         "end": 9,
@@ -23,20 +16,6 @@
         "end": 6.3,
         "has_people": false,
         "nota": "Medallón central persa, despliegue lento. Sin personas, marcas ni texto. Audio original no verificable: usar la música de la receta."
-      },
-      {
-        "key": "tt_anatoliaconcept/7553004981360626952",
-        "start": 9.5,
-        "end": 13.5,
-        "has_people": false,
-        "nota": "Flecos y cenefa azul en picado sobre piedras y oleaje. Verificado sin personas ni texto en 9,7, 12,5 y 15,3 s."
-      },
-      {
-        "key": "tt_anatoliaconcept/7534483677875572024",
-        "start": 14.5,
-        "end": 18.5,
-        "has_people": false,
-        "nota": "Mandala iridiscente sobre madera. Verificado sin personas, manos ni texto en 14,3, 18,5 y 22,7 s."
       },
       {
         "key": "ig_mundo_de_alfombras/CwGbvQpp1G9",
@@ -52,8 +31,8 @@
     "cambios": [
       "Se pasan de 7 tomas a 6, todas con riesgo_politica \"ninguno\", calidad_ficha 8-9 y sin personas, texto ni logos en la ventana usada. Duración total 23,4 s (dentro de 18-24 s); cada toma dura entre 3,4 y 4,0 s.",
       "Se quitan DeaZDe9iooG, DdJysOwEvSn, DSx2BOVAZso y DaN0qSgALro, todas con riesgo \"recortar\" en sus fichas. Además, DdJysOwEvSn (tramo original 0,2-3,0; ficha 7,5-11,5), DaN0qSgALro (original 11,8-13,8; ficha 19,2-24,5) y DeaZDe9iooG (original 4,5-7,5; ficha 7,5-11,5) usaban tramos distintos a la ventana verificada.",
-      "DTLcmhojnqX aparecía dos veces (0,5-3,5 y 12-15), lo que incumple la regla de una sola vez por key. Se sustituye por tt_anatoliaconcept/7086951043115912453 como hook: la ficha de DTLcmhojnqX dice que un rollo pasa desenfocado entre 3 y 8 s, y el hook nuevo es limpio desde el inicio.",
-      "Se añaden 3 tomas de textura macro (fb_AnatoliaconceptSC/1574520983582936, tt_anatoliaconcept/7534483677875572024 y ig_mundo_de_alfombras/CwGbvQpp1G9) y 2 de b-roll limpio (tt_anatoliaconcept/7553004981360626952 y ig_mundo_de_alfombras/CnmtEkLqxyn). Todas tienen has_people=false y ningún tramo necesita recorte, así que no hay notas de recorte.",
+      "DTLcmhojnqX aparecía dos veces (0,5-3,5 y 12-15), lo que incumple la regla de una sola vez por key. Se sustituye por [clip retirado] como hook: la ficha de DTLcmhojnqX dice que un rollo pasa desenfocado entre 3 y 8 s, y el hook nuevo es limpio desde el inicio.",
+      "Se añaden 3 tomas de textura macro (fb_AnatoliaconceptSC/1574520983582936, [clip retirado] y ig_mundo_de_alfombras/CwGbvQpp1G9) y 2 de b-roll limpio ([clip retirado] y ig_mundo_de_alfombras/CnmtEkLqxyn). Todas tienen has_people=false y ningún tramo necesita recorte, así que no hay notas de recorte.",
       "Textos: el hero se mantiene (\"Textura que / se siente\"). Se sincronizan captions con cada toma (\"Cada *hilo* cuenta\", \"Relieve, color y *tacto*\", \"Hecha para *tocarla*\", \"Tu rincón *favorito*\"), manteniendo la lista CADA DETALLE. Ninguna línea supera 6 palabras; no hay precios, descuentos, teléfonos, direcciones, nombres de tienda, ni \"Navidad\", ni afirmaciones de origen.",
       "Endcard sin cambios (\"Siente la diferencia\" / \"Visítanos y tócala en *tienda*\"). La música la pone el valor por defecto de la receta, porque los audios de CnmtEkLqxyn y CwGbvQpp1G9 no se pueden verificar."
     ],
@@ -66,7 +45,7 @@
       {
         "tipo": "datos_faltantes_render",
         "severidad": "alta",
-        "detalle": "Tres de las seis keys no existen en inventory.json ni en analysis/catalog.json (807 entradas): tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7553004981360626952 y tt_anatoliaconcept/7534483677875572024. Solo tienen analysis/per_video/*.json y raw/*.mp4. render_pro.py (recipe_to_spec / load_index) aborta con 'No esta en el catalogo/inventario' para cualquier key que no esté en el índice; load_index solo actualiza con per_video las keys que ya existen. build_catalog.py recorre solo inventory.json, así que reconstruir el catálogo no las incorpora. Además esos per_video no traen timestamps, people_allowed ni policy_status, por lo que policy_check no puede verificar personas en el tramo: el 'verificado en X s' de esas tres depende solo de la ficha. Evidencia: comprobación en Python de inventory.json (`t in ik` = False) y de catalog.json (False), y raw/*.mp4 existente."
+        "detalle": "Tres de las seis keys no existen en inventory.json ni en analysis/catalog.json (807 entradas): [clip retirado], [clip retirado] y [clip retirado]. Solo tienen analysis/per_video/*.json y raw/*.mp4. render_pro.py (recipe_to_spec / load_index) aborta con 'No esta en el catalogo/inventario' para cualquier key que no esté en el índice; load_index solo actualiza con per_video las keys que ya existen. build_catalog.py recorre solo inventory.json, así que reconstruir el catálogo no las incorpora. Además esos per_video no traen timestamps, people_allowed ni policy_status, por lo que policy_check no puede verificar personas en el tramo: el 'verificado en X s' de esas tres depende solo de la ficha. Evidencia: comprobación en Python de inventory.json (`t in ik` = False) y de catalog.json (False), y raw/*.mp4 existente."
       },
       {
         "tipo": "duracion",
@@ -81,7 +60,7 @@
       {
         "tipo": "procedencia_derechos",
         "severidad": "media",
-        "detalle": "Dos tomas (ig_mundo_de_alfombras/CnmtEkLqxyn y CwGbvQpp1G9) son de la cuenta @mundo_de_alfombras, que analysis/catalog.json clasifica como 'Referencia externa @mundo_de_alfombras (Instagram) — Externa / Perú (SOLO PRODUCTO)'. La ficha de DeaZDe9iooG identifica un rótulo 'MUNDO DE ALFOMBRAS' como 'posible tienda ajena'. La propuesta marca riesgo 'ninguno' y no pide confirmar derechos ni permiso de uso. Confirmar la licencia o sustituir por tomas de cuentas propias (fb_AnatoliaconceptSC, tt_anatoliaconcept)."
+        "detalle": "Dos tomas (ig_mundo_de_alfombras/CnmtEkLqxyn y CwGbvQpp1G9) son de la cuenta @mundo_de_alfombras, que analysis/catalog.json clasifica como 'Referencia externa @mundo_de_alfombras (Instagram) — Externa / Perú (SOLO PRODUCTO)'. La ficha de DeaZDe9iooG identifica un rótulo 'MUNDO DE ALFOMBRAS' como 'posible tienda ajena'. La propuesta marca riesgo 'ninguno' y no pide confirmar derechos ni permiso de uso. Confirmar la licencia o sustituir por tomas de cuentas propias (fb_AnatoliaconceptSC, [cuenta retirada])."
       },
       {
         "tipo": "esquema_texto",
@@ -91,7 +70,7 @@
       {
         "tipo": "tiendas_acotadas",
         "severidad": "baja",
-        "detalle": "El gancho tt_anatoliaconcept/7086951043115912453 figura solo para la tienda cbba en fichas.json, y fb_AnatoliaconceptSC solo para lp y cl. Si la receta se renderiza con --store all, esas tomas se usan en tiendas no listadas. Confirmar el significado del campo 'tiendas' antes de renderizar las cuatro tiendas."
+        "detalle": "El gancho [clip retirado] figura solo para la tienda cbba en fichas.json, y fb_AnatoliaconceptSC solo para lp y cl. Si la receta se renderiza con --store all, esas tomas se usan en tiendas no listadas. Confirmar el significado del campo 'tiendas' antes de renderizar las cuatro tiendas."
       },
       {
         "tipo": "repeticion_visual",
@@ -120,10 +99,10 @@
       }
     ],
     "cambios_sugeridos": [
-      "Añadir a inventory.json las tres keys tt_anatoliaconcept (7086951043115912453, 7553004981360626952, 7534483677875572024) por el paso que corresponda del pipeline, reconstruir con build_catalog.py y comprobar que aparecen con policy_status y timestamps antes de renderizar.",
+      "Añadir a inventory.json las tres keys [cuenta retirada] (7086951043115912453, 7553004981360626952, 7534483677875572024) por el paso que corresponda del pipeline, reconstruir con build_catalog.py y comprobar que aparecen con policy_status y timestamps antes de renderizar.",
       "Recortar las tomas a un total de 20 s o menos, o fijar endcard.dur de forma explícita, y recalcular el total de la pieza para que quede dentro de 18-24 s. Medir la duración real del MP4 con ffprobe tras el render.",
       "Reducir la paleta a una familia (por ejemplo, azul y crema) y quitar o reemplazar tt 7553 (playa exterior) y tt 7534 (mandala multicolor) por tomas de la misma familia.",
-      "Confirmar los derechos de uso de ig_mundo_de_alfombras (CnmtEkLqxyn, CwGbvQpp1G9) o sustituirlas por fb_AnatoliaconceptSC y tt_anatoliaconcept, que son cuentas propias.",
+      "Confirmar los derechos de uso de ig_mundo_de_alfombras (CnmtEkLqxyn, CwGbvQpp1G9) o sustituirlas por fb_AnatoliaconceptSC y [cuenta retirada], que son cuentas propias.",
       "Convertir texts_json en la lista 'texts' de pro_textos.json, y endcard_title/endcard_line en 'endcard': {title, line}. Usar la clave 'note' en los clips.",
       "Eliminar la redundancia de copy: cambiar 'Cada hilo cuenta' o el kicker CADA DETALLE, y no repetir RELIEVE en la lista y en el caption.",
       "Verificar en el render: nitidez del hook 0,5-3,9 s, ausencia de texto quemado en fb 5-9 s bajo los captions, y que los cortes no se desplacen más de 0,3 s por el snap a beats.",

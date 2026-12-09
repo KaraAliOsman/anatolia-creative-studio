@@ -123,7 +123,7 @@ Al combinar clips de múltiples cuentas, el validador de política **nunca se re
 | Grupo | `people_allowed` | Cuentas Exactas en `analysis/catalog.json` | Regla en Remix Cross-Video |
 | :--- | :---: | :--- | :--- |
 | **BOLIVIA (`PEOPLE_OK`)** | `true` | `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `ig_anatolia_santacruz`, `ig_anatoliaconcept_cbba`, `ig_anatoliaconcept_lapaz`, `tt_anatolia_concept_cbba`, `tt_anatoliaconcept_s` | **100% permitido con o sin personas** (presentadores, manos desenrollando, clientes, equipo en tienda). |
-| **EXTERNAS / PERÚ (`NO_PEOPLE`)** | `false` | `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept` *(Lima-Perú)* | **CERO PERSONAS** (ni rostro, ni silueta, ni mano, ni pie). Solo subclips verificados `has_people: false` con **margen de seguridad de `±0.4s`** respecto a cualquier fotograma marcado con personas. **NUNCA** tocar `BLOCKED_HAS_PEOPLE`. |
+| **EXTERNAS / PERÚ (`NO_PEOPLE`)** | `false` | `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras` *(Lima-Perú)* | **CERO PERSONAS** (ni rostro, ni silueta, ni mano, ni pie). Solo subclips verificados `has_people: false` con **margen de seguridad de `±0.4s`** respecto a cualquier fotograma marcado con personas. **NUNCA** tocar `BLOCKED_HAS_PEOPLE`. |
 
 **Regla de Mezcla Segura:** Puedes abrir con una mano o persona desenrollando de `tt_anatolia_concept_cbba` (`PEOPLE_OK`) y cortar a un macro puro de textura de `ig_casalfombras` (`NO_PEOPLE`, `has_people: false`) y cerrar con una sala boliviana de `fb_anatoliabolivia` (`PEOPLE_OK`). **Al revés — jamás.**
 
@@ -214,5 +214,5 @@ Antes de lanzar FFmpeg, verifica estos 6 puntos sin excepción:
 - [ ] **0 cortes internos ocultos:** Todos los rangos provienen de `unbroken_long_shots.json` o pasaron `scdet`.
 - [ ] **Escala alternada:** No hay dos `Wide` de locaciones distintas pegados sin intención comparativa explícita.
 - [ ] **Exposición/WB armonizados:** Ningún clip salta bruscamente de luz azul fría a luz amarilla cálida; todos comparten Master Grade + grano.
-- [ ] **Candado de Personas:** 0% rostros/manos/pies provenientes de `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras` o `tt_anatoliaconcept`.
+- [ ] **Candado de Personas:** 0% rostros/manos/pies provenientes de `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`.
 - [ ] **Ritmo vivo:** Ningún comercial repite la misma duración exacta en todos los planos (hay variación real entre golpes cortos `1.5–2.2s` y respiraciones `3.0–5.0s`).

@@ -91,9 +91,6 @@ RECIPES = [
         "output_name": "07_EDITORIAL_OUTDOOR_PLAYA_Y_PALACIO_9x16",
         "style": "Surreal Outdoor & Editorial Fashion (100% SIN personas) — Playa de piedras, escalinatas palaciegas, parque y revelación en sala",
         "clips": [
-            {"key": "tt_anatoliaconcept/7553004981360626952", "start": 0.5, "end": 4.2, "has_people": False, "note": "Hook surreal: alfombra clásica extendida sobre playa de piedras"},
-            {"key": "tt_anatoliaconcept/7463957926353374470", "start": 6.2, "end": 9.4, "has_people": False, "note": "Escalinata palaciega con alfombra vintage roja y azul (tramo limpio)"},
-            {"key": "tt_anatoliaconcept/7475812223617666310", "start": 2.8, "end": 6.2, "has_people": False, "note": "Alfombra geométrica crema y oro sobre escalinatas de piedra exterior"},
             {"key": "ig_mundo_de_alfombras/CvgJtxOpKUP", "start": 14.8, "end": 17.0, "has_people": False, "note": "Alfombra vintage rosada en parque sobre pasto verde"},
             {"key": "ig_mundo_de_alfombras/CvgJtxOpKUP", "start": 27.5, "end": 30.0, "has_people": False, "note": "Taza de té/café sobre alfombra al aire libre"},
             {"key": "tt_anatoliaconcept_s/7637924755328273684", "start": 1.0, "end": 5.5, "has_people": False, "note": "Cierre en sala moderna luminosa Q=9"},
@@ -103,11 +100,6 @@ RECIPES = [
         "output_name": "08_MAESTRIA_SEDA_Y_CORTE_A_MEDIDA_9x16",
         "style": "Alta Artesanía & Bespoke Craft (100% SIN personas) — Mandala iridiscente, medallón botánico, corte ovalado a medida y desenrollado cenital",
         "clips": [
-            {"key": "tt_anatoliaconcept/7626900505473731861", "start": 0.5, "end": 4.2, "has_people": False, "note": "Hook Q=9: alfombra oscura con medallón botánico y flecos blancos"},
-            {"key": "tt_anatoliaconcept/7534483677875572024", "start": 2.0, "end": 5.5, "has_people": False, "note": "Alfombra mandala iridiscente azul, lila y dorado"},
-            {"key": "tt_anatoliaconcept/7471333536209980677", "start": 4.0, "end": 7.8, "has_people": False, "note": "Proceso real de corte ovalado a medida y remallado"},
-            {"key": "tt_anatoliaconcept/7503672694638955831", "start": 0.5, "end": 4.5, "has_people": False, "note": "Desenrollado cenital limpio de alfombras vintage"},
-            {"key": "tt_anatoliaconcept/7713418644394413333", "start": 6.2, "end": 10.2, "has_people": False, "note": "Alfombra negra paisley dorado y plateado Q=9"},
             {"key": "tt_anatoliaconcept_s/7648369095829671189", "start": 5.0, "end": 9.0, "has_people": False, "note": "Detalle limpio de flecos, borde y reverso"},
         ],
     },
@@ -126,12 +118,7 @@ RECIPES = [
         "output_name": "10_NAVIDAD_LUXURY_DICIEMBRE_9x16",
         "style": "Campaña Diciembre / Navidad Editorial de Lujo (100% SIN personas, CERO flyer barato) — Árbol de alfombras, rojo/esmeralda, negro y oro",
         "clips": [
-            {"key": "tt_anatoliaconcept/7451696004384050438", "start": 1.0, "end": 5.5, "has_people": False, "note": "Hook diciembre: showroom y árbol de Navidad hecho de alfombras"},
-            {"key": "tt_anatoliaconcept/7455422131111873798", "start": 0.2, "end": 4.2, "has_people": False, "note": "Interiores maximalistas rojo carmesí y verde esmeralda Q=9"},
-            {"key": "tt_anatoliaconcept/7713418644394413333", "start": 2.5, "end": 5.2, "has_people": False, "note": "Alfombra negra con paisley dorado y plateado Q=9"},
             {"key": "ig_alfombras_turcas/DaeBzg-D5mT", "start": 3.2, "end": 6.8, "has_people": False, "note": "Comedor festivo negro, mármol y oro Q=9"},
-            {"key": "tt_anatoliaconcept/7441635408716320055", "start": 0.5, "end": 4.0, "has_people": False, "note": "Arte textil en maniquíes sobre fondo oscuro Q=8"},
-            {"key": "tt_anatoliaconcept/7451696004384050438", "start": 14.0, "end": 18.0, "has_people": False, "note": "Cierre sala clásica elegante en showroom"},
         ],
     },
 ]

@@ -4,20 +4,6 @@
     "recipe_id": "09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16",
     "clips": [
       {
-        "key": "tt_anatoliaconcept/7086951043115912453",
-        "start": 0.5,
-        "end": 3.9,
-        "has_people": false,
-        "nota": "Alfombra roja enrollada que se desenrolla, sin personas ni texto (per_video: tramo 0.5-3.9 limpio). Cuenta sin personas. No está en inventory.json ni catalog.json."
-      },
-      {
-        "key": "tt_anatoliaconcept/7090605546893626629",
-        "start": 0.6,
-        "end": 4.6,
-        "has_people": false,
-        "nota": "Macro de textura gris con relieve, sin personas (per_video: limpio 0.5-4.8). La sala aparece desde 5.5 s, fuera del tramo. Cuenta sin personas. No está indexada."
-      },
-      {
         "key": "tt_anatoliaconcept_s/7626498537588821268",
         "start": 11.5,
         "end": 16,
@@ -49,7 +35,7 @@
       "Quité el texto 'Cuando solo quieres una cosa…' (se refería al celular rechazado, que ya no está) y el tag 'MISMA SALA / Otro diseño' (las tomas nuevas no son la misma sala). Textos nuevos: máximo 4-6 palabras por línea, sin precios, descuentos, teléfonos, direcciones ni nombres de tienda, sin 'Navidad' y sin afirmaciones de origen.",
       "Endcard: 'Modernas y clásicas, en todos los tamaños' (7 palabras) pasa a 'Modernas y clásicas para tu espacio' (6 palabras). El título se mantiene.",
       "Duración: clips 19,9 s (3,4 + 4,0 + 4,5 + 4,0 + 4,0) dentro de 18-24 s; con el endcard de 4 s el total es 23,9 s.",
-      "BLOQUEO: 3 de las 5 claves (tt_anatoliaconcept/7086951043115912453, tt_anatoliaconcept/7090605546893626629 y tt_anatoliaconcept_s/7626498537588821268) tienen datos en analysis/per_video pero no aparecen en inventory.json ni analysis/catalog.json. render_pro.py sale con 'No esta en el catalogo/inventario' hasta regenerar el índice. Las otras 2 sí están indexadas."
+      "BLOQUEO: 3 de las 5 claves ([clip retirado], [clip retirado] y tt_anatoliaconcept_s/7626498537588821268) tienen datos en analysis/per_video pero no aparecen en inventory.json ni analysis/catalog.json. render_pro.py sale con 'No esta en el catalogo/inventario' hasta regenerar el índice. Las otras 2 sí están indexadas."
     ],
     "razon": "Las cinco tomas nuevas salen de fichas con recetas que incluyen 09, riesgo 'ninguno', uso hook o b_roll y calidad 7-8, y sus tramos se comprobaron en analysis/per_video (usable_segments y people_frames). Cuatro no tienen personas y la quinta tiene una persona que la receta 09 permite; el total de clips es 19,9 s y con el endcard 23,9 s. Antes de renderizar hay que regenerar el inventario, porque tres claves no están en inventory.json ni en catalog.json y render_pro.py se detendría; no modifiqué ningún archivo."
   },
@@ -65,12 +51,12 @@
       {
         "tipo": "inventario",
         "severidad": "alta",
-        "detalle": "Verificado con un script contra inventory.json y analysis/catalog.json: tres claves no están indexadas: tt_anatoliaconcept/7086951043115912453 (clip 1), tt_anatoliaconcept/7090605546893626629 (clip 2) y tt_anatoliaconcept_s/7626498537588821268 (clip 3). Sí existen en analysis/per_video. render_pro.py línea 77 lanza 'No esta en el catalogo/inventario' y no renderiza. La propuesta lo declara, pero el resultado no es renderizable hasta regenerar el índice (build_catalog.py) o cambiar esas tomas."
+        "detalle": "Verificado con un script contra inventory.json y analysis/catalog.json: tres claves no están indexadas: [clip retirado] (clip 1), [clip retirado] (clip 2) y tt_anatoliaconcept_s/7626498537588821268 (clip 3). Sí existen en analysis/per_video. render_pro.py línea 77 lanza 'No esta en el catalogo/inventario' y no renderiza. La propuesta lo declara, pero el resultado no es renderizable hasta regenerar el índice (build_catalog.py) o cambiar esas tomas."
       },
       {
         "tipo": "alcance_cuenta",
         "severidad": "media",
-        "detalle": "La receta declara 'SOLO Bolivia PEOPLE_OK'. Los clips 1 y 2 (tt_anatoliaconcept, 7.4 s de los 19.9 s, incluido el gancho) vienen de analysis/video_descriptions_by_account/tt_anatoliaconcept.md, que dice 'Origen: Cuenta hermana Lima @anatoliaconcept (TikTok) (Externa / Lima, Perú (SOLO PRODUCTO))'. La ficha de la clip 1 además pone tiendas ['cbba'], lo que contradice el origen. La propuesta no menciona el origen. Los tramos no tienen personas, así que la política de personas se cumple; el problema es el alcance Bolivia. Hay que confirmar con el usuario si una cuenta externa de Lima entra en esta receta o sustituir esas dos tomas por cuentas bolivianas."
+        "detalle": "La receta declara 'SOLO Bolivia PEOPLE_OK'. Los clips 1 y 2 ([cuenta retirada], 7.4 s de los 19.9 s, incluido el gancho) vienen de analysis/video_descriptions_by_account/[cuenta retirada].md, que dice 'Origen: Cuenta hermana Lima @anatoliaconcept (TikTok) (Externa / Lima, Perú (SOLO PRODUCTO))'. La ficha de la clip 1 además pone tiendas ['cbba'], lo que contradice el origen. La propuesta no menciona el origen. Los tramos no tienen personas, así que la política de personas se cumple; el problema es el alcance Bolivia. Hay que confirmar con el usuario si una cuenta externa de Lima entra en esta receta o sustituir esas dos tomas por cuentas bolivianas."
       },
       {
         "tipo": "claim_origen",
@@ -106,7 +92,7 @@
     "cambios_sugeridos": [
       "Pasar los textos y el endcard a recipes/pro_textos.json bajo la clave '09_HOOK_VIRAL_BOLIVIA_TIKTOK_9x16' (formato texts/endcard) y quitar texts_json del JSON de receta. Confirmar que el render lee la entrada nueva y no la antigua.",
       "Regenerar el inventario y el catálogo (build_catalog.py / organize_library.py) y volver a comprobar que las cinco claves estén indexadas antes de render_pro.py. Alternativa: sustituir las tres claves no indexadas por fichas ya indexadas.",
-      "Preguntar al usuario si la cuenta externa tt_anatoliaconcept (Lima, Perú) puede entrar en una receta 'SOLO Bolivia'. Si no, sustituir clips 1 y 2 por tomas de cuentas bolivianas con persona-policy compatible.",
+      "Preguntar al usuario si la cuenta externa [cuenta retirada] (Lima, Perú) puede entrar en una receta 'SOLO Bolivia'. Si no, sustituir clips 1 y 2 por tomas de cuentas bolivianas con persona-policy compatible.",
       "Quitar 'ALFOMBRAS TURCAS' del kicker, o usar un kicker sin afirmación de origen, y mantener la regla de la propuesta de no afirmar origen.",
       "Cambiar el clip 5 por la ventana sin personas 17,5-20,4 s de la misma clave (per_video la marca limpia) y ajustar la duración total.",
       "Renombrar recipe_id a output_name, usar 'note' en vez de 'nota', y actualizar 'style' al concepto final. Confirmar el nombre del archivo para que la búsqueda de textos por nombre funcione.",
