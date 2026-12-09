@@ -36,34 +36,33 @@ _spec.loader.exec_module(engine)
 RAW = PROJ / "raw"
 OUT = PROJ / "renders" / "campana_60"
 VO_DIR = PROJ / "campaign" / "vo"
-MUSIC = PROJ / "music_library_pro" / "08_december_hotel_jazz" / "13_mOsTuyqtAy8_MoonRise_-_Luxury_Hotel_Lobby_Music_Instrument.mp3"
-M_START = 1.0
+MUSIC = PROJ / "music_library" / "06_holiday_jazz_french_editorial" / "04_mNLJMTRvyj8_Jazz_In_Paris__Media_Right_Productions_No_Copyri.mp3"  # Audio Library de YouTube, libre; A60 usó MoonRise
+M_START = 55.0
 
 # (clave, desde, hasta, velocidad, duración en pantalla)  — None = negro
-SHOTS = [
-    ("fb_anatoliaconcept_lp/1053169369672448", 0.5, 4.15, 1.0, 3.6),   # La Paz: la puerta se abre
-    ("fb_anatoliaconcept_lp/1053169369672448", 5.4, 8.65, 1.0, 3.2),   # entra: persa en el recibidor
-    ("fb_anatoliabolivia/815567013612406", 3.0, 4.55, 0.5, 3.0),       # comedor, 60 fps reales -> lenta
-    ("fb_AnatoliaconceptSC/1480658350465544", 3.0, 6.85, 1.0, 3.8),    # bebé gateando sobre la alfombra
-    ("fb_AnatoliaconceptSC/1480658350465544", 34.8, 37.65, 1.0, 2.8),  # se ríe y se lanza
-    ("ig_anatolia_santacruz/DchOCM2J4vE", 2.8, 5.65, 1.0, 2.8),        # textura -> dormitorio
-    (None, 0, 0, 1.0, 3.4),                                             # HASTA 60%
-    ("ig_anatolia_santacruz/DYYBht0pD4j", 0.3, 3.15, 1.0, 2.8),        # sala con árbol, fechas
-    (None, 0, 0, 1.0, 3.6),                                             # logo
+SHOTS = [  # una familia de Cochabamba en Navidad (video propio de la tienda, nunca usado) + 3 salas nuevas
+    ("tt_anatolia_concept_cbba/7450596979157028101", 78.5, 82.5, 1.0, 4.0),  # abuelos y nietas a la mesa; la abuela sirve
+    ("tt_anatolia_concept_cbba/7450596979157028101", 1.0, 4.2, 1.0, 3.2),    # la niña, sentada en la alfombra, arma la Navidad
+    ("tt_anatolia_concept_cbba/7450596979157028101", 6.3, 8.5, 1.0, 2.2),    # levanta la estrella
+    ("tt_anatolia_concept_cbba/7450596979157028101", 14.5, 16.6, 1.0, 2.1),  # esfera del árbol (único primer plano)
+    ("fb_anatoliabolivia/927652095509916", 6.4, 9.3, 1.0, 2.8),            # "algo lindo": sala beige, alfombra de trazos
+    ("fb_anatoliabolivia/2163715387362266", 0.4, 4.0, 1.0, 3.6),           # HASTA 60% sobre sala con alfombra rayada
+    ("fb_anatoliaconcept_lp/1755730644906958", 1.0, 7.7, 1.0, 6.6),        # cenital con árbol: fechas y cierre encima
 ]
 
 VO = [  # archivo, segundo, texto (guion definitivo)
     ("C_01", 0.4, "En diciembre, la casa se llena."),
-    ("C_02", 10.0, "Y alguien, como cada año, termina en el piso."),
-    ("C_03", 16.6, "Que sea sobre algo lindo."),
-    ("C_04", 19.4, "Alfombras turcas y persas, hasta sesenta por ciento."),
-    ("C_05", 22.8, "Del quince al treinta y uno de diciembre."),
-    ("C_06", 25.8, "Anatolia Concept."),
+    ("C_02", 4.3, "Y alguien, como cada año, termina en el piso."),
+    ("C_03", 11.6, "Que sea sobre algo lindo."),
+    ("C_04", 14.4, "Alfombras turcas y persas, hasta sesenta por ciento."),
+    ("C_05", 18.4, "Del quince al treinta y uno de diciembre."),
+    ("C_06", 21.5, "Anatolia Concept."),
 ]
 # subtítulos en pantalla (2 frases; la oferta y las fechas van aparte): (desde, hasta, texto)
 CAPS = [
-    (0.0, 3.4, "En diciembre,<br />la casa se llena."),
-    (10.0, 13.6, "Y alguien, como cada año,<br />termina en el piso."),
+    (0.3, 3.7, "En diciembre,<br />la casa se llena."),
+    (4.2, 8.0, "Y alguien, como cada año,<br />termina en el piso."),
+    (11.5, 14.1, "Que sea sobre<br />algo lindo."),
 ]
 
 FONTS = """
@@ -114,7 +113,7 @@ def mix(sid, total):
                 break
     out = ENG / "assets" / "audio" / f"{sid}.m4a"
     ins = ["-ss", f"{M_START}", "-t", f"{total + 0.2:.3f}", "-i", str(MUSIC)]
-    fc = f"[0:a]aresample=48000,volume=0dB,afade=t=in:d=0.6,afade=t=out:st={total - 2.5:.3f}:d=2.5[m]"
+    fc = f"[0:a]aresample=48000,loudnorm=I=-17:TP=-2:LRA=9,afade=t=in:d=0.6,afade=t=out:st={total - 2.5:.3f}:d=2.5[m]"
     last = "[m]"
     if vo:
         for f, _ in vo:
@@ -154,17 +153,19 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; 
 .cam { position: absolute; inset: 0; overflow: hidden; }
 .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
 .o { position: absolute; z-index: 60; opacity: 0; color: #fff; font-family: Inst; }
-.cap { left: 90px; right: 90px; top: 1290px; text-align: center; font-weight: 500; font-size: 54px; line-height: 1.22;
+#veil { position: absolute; inset: 0; z-index: 55; background: #000; opacity: 0; }
+.cap { left: 80px; right: 80px; top: 1250px; text-align: center; font-weight: 600; font-size: 62px; line-height: 1.22;
        letter-spacing: -0.005em; text-shadow: 0 1px 3px rgba(0,0,0,.38), 0 2px 26px rgba(0,0,0,.55); }
 #offer { left: 0; right: 0; top: 820px; transform: rotate(-3.5deg); transform-origin: 50% 50%; }
-#offer .a { text-align: center; font-weight: 600; font-size: 124px; letter-spacing: -0.015em; line-height: 1; }
-#offer .b { margin: 26px 0 0 520px; font-weight: 600; font-size: 32px; letter-spacing: .04em; line-height: 1.25; }
-#dates { left: 0; right: 0; top: 1300px; text-align: center; font-weight: 500; font-size: 58px; letter-spacing: -0.005em;
+#offer .a { text-align: center; font-weight: 600; font-size: 156px; letter-spacing: -0.015em; line-height: 1; }
+#offer .b { margin: 26px 0 0 500px; font-weight: 600; font-size: 38px; letter-spacing: .04em; line-height: 1.25; }
+#dates { left: 0; right: 0; top: 560px; text-align: center; font-weight: 600; font-size: 70px; letter-spacing: -0.005em;
          text-shadow: 0 1px 3px rgba(0,0,0,.38), 0 2px 26px rgba(0,0,0,.55); }
-#logo { left: 50%; top: 700px; width: 560px; margin-left: -280px; }
-#logo img { display: block; width: 560px; height: auto; }
-#addr { left: 0; right: 0; top: 1170px; text-align: center; font-weight: 500; font-size: 34px; color: rgba(255,255,255,.78); line-height: 1.45; }
-#foot { left: 0; right: 0; top: 1560px; text-align: center; font-weight: 500; font-size: 28px; color: rgba(255,255,255,.5); }
+#panel { position: absolute; left: 0; right: 0; top: 1060px; bottom: 0; z-index: 58; }
+#logo { left: 80px; top: 1130px; width: 380px; }
+#logo img { display: block; width: 380px; height: auto; }
+#addr { left: 80px; right: 80px; top: 1420px; text-align: left; font-weight: 600; font-size: 40px; color: #fff; line-height: 1.35; }
+#foot { left: 80px; right: 80px; top: 1560px; text-align: left; font-weight: 500; font-size: 28px; color: rgba(255,255,255,.72); }
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="@@TOTAL@@" data-width="1080" data-height="1920" data-fps="30">
@@ -190,27 +191,35 @@ def build(store):
     for z, (k, a, b, sp, d) in enumerate(SHOTS, start=1):
         at.append(round(t, 3))
         if k:
-            name, L = prep(k, a, b, sp)
+            name, L = prep(k, a, b + 0.1, sp)  # 0,1 s de cola: sin hueco negro entre tomas
             dd = round(min(L - 0.04, d), 3)
             html.append(f'<div class="cam" style="z-index:{z}"><video id="s{z:02d}" src="assets/clips/{name}" data-start="{t:.3f}" '
                         f'data-duration="{dd}" data-media-start="0" data-track-index="1" muted playsinline></video></div>')
         t += d
     total = round(t, 3)
-    over = [f'<div class="o cap" id="c{i}">{txt}</div>' for i, (_, _, txt) in enumerate(CAPS)]
+    over = ['<div id="veil"></div>'] + [f'<div class="o cap" id="c{i}">{txt}</div>' for i, (_, _, txt) in enumerate(CAPS)]
+    veil = [(a, b, 0.34) for a, b, _ in CAPS]
     for i, (a, b, _) in enumerate(CAPS):
         js.append(f'  tl.to("#c{i}", {{ opacity: 1, duration: 0.18, ease: "none" }}, {a:.3f}); tl.to("#c{i}", {{ opacity: 0, duration: 0.18, ease: "none" }}, {b - 0.18:.3f});')
-    o0, d0, e0 = at[6], at[7], at[8]
+    o0, d0 = at[-2], at[-1]
+    e0 = round(d0 + 3.2, 3)          # cierre dividido: la toma del árbol sigue arriba, panel de color abajo
+    veil += [(o0 + 0.2, d0, 0.42), (d0 + 0.2, e0, 0.36)]
     over.append('<div class="o" id="offer"><div class="a">HASTA 60%</div><div class="b">ALFOMBRAS TURCAS<br />Y PERSAS</div></div>')
     js += [f'  tl.set("#offer", {{ opacity: 1 }}, {o0 + 0.25:.3f}); tl.set("#offer .b", {{ opacity: 0 }}, {o0 + 0.25:.3f});',
            f'  tl.set("#offer .b", {{ opacity: 1 }}, {o0 + 0.95:.3f}); tl.set("#offer", {{ opacity: 0 }}, {d0:.3f});']
     over.append('<div class="o" id="dates">del 15 al 31 de diciembre</div>')
-    js += [f'  tl.to("#dates", {{ opacity: 1, duration: 0.2, ease: "none" }}, {d0 + 0.3:.3f}); tl.to("#dates", {{ opacity: 0, duration: 0.2, ease: "none" }}, {e0 - 0.22:.3f});']
-    over.append('<div class="o" id="logo"><img src="assets/logo-anatolia.png" alt="Anatolia Concept" /></div>')
-    over.append(f'<div class="o" id="addr">{st["city"]}<br />{st["addr"][0]}</div>')
-    over.append('<div class="o" id="foot">Válido en modelos seleccionados.</div>')
-    js += [f'  tl.to("#logo", {{ opacity: 1, duration: 0.6, ease: "sine.out" }}, {e0 + 0.2:.3f});',
-           f'  tl.to("#addr", {{ opacity: 1, duration: 0.5, ease: "sine.out" }}, {e0 + 0.8:.3f});',
-           f'  tl.to("#foot", {{ opacity: 1, duration: 0.5, ease: "sine.out" }}, {e0 + 1.0:.3f});']
+    js += [f'  tl.to("#dates", {{ opacity: 1, duration: 0.2, ease: "none" }}, {d0 + 0.6:.3f}); tl.to("#dates", {{ opacity: 0, duration: 0.2, ease: "none" }}, {e0 - 0.05:.3f});']
+    over.append(f'<div class="o" id="panel" style="opacity:1;background:{st["color"]}"></div>')
+    over.append('<div class="o" id="logo" style="z-index:61"><img src="assets/logo-anatolia.png" alt="Anatolia Concept" /></div>')
+    over.append(f'<div class="o" id="addr" style="z-index:61">{st["city"]}<br />{st["addr"][0]}</div>')
+    over.append('<div class="o" id="foot" style="z-index:61">Válido en modelos seleccionados.</div>')
+    js += ['  tl.set("#panel", { yPercent: 100 }, 0);', f'  tl.to("#panel", {{ yPercent: 0, duration: 0.6, ease: "power4.out" }}, {e0:.3f});',
+           f'  tl.to("#logo", {{ opacity: 1, duration: 0.6, ease: "sine.out" }}, {e0 + 0.35:.3f});',
+           f'  tl.to("#addr", {{ opacity: 1, duration: 0.5, ease: "sine.out" }}, {e0 + 0.7:.3f});',
+           f'  tl.to("#foot", {{ opacity: 1, duration: 0.5, ease: "sine.out" }}, {e0 + 0.9:.3f});']
+    for va, vb, vo in veil:
+        js.append(f'  tl.to("#veil", {{ opacity: {vo}, duration: 0.3, ease: "power2.out" }}, {max(0, va - 0.05):.3f}); '
+                  f'tl.to("#veil", {{ opacity: 0, duration: 0.3, ease: "power2.inOut" }}, {vb - 0.2:.3f});')
     audio, nvo = mix(sid, total)
     out_dir = ENG / "build" / sid
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -229,7 +238,7 @@ def build(store):
 
 def finish(store, out_dir, total, snap):
     if snap:
-        ts = ",".join(f"{x:.2f}" for x in [0.3, 2.0, 5.0, 8.0, 11.5, 15.0, 18.0, 20.5, 24.0, 27.5])
+        ts = ",".join(f"{x:.2f}" for x in [0.5, 2.5, 5.0, 8.0, 10.5, 12.8, 16.0, 19.0, 22.0, 24.2])
         r = run(["node", engine.HF, "snapshot", "--at", ts, "--no-end", "-o", "snap"], cwd=str(out_dir))
         print((r.stdout + r.stderr)[-200:])
         return

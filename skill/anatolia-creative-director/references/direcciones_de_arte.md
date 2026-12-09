@@ -72,7 +72,26 @@ Medidas en un lienzo de 1080×1920. El texto vive entre y = 250 y y = 1650. Tama
 - **Bloques:** `hero` (pregunta), `step` ×3, `cta`, `endcard`.
 - **Ritmo:** 2,5–3,5 s por paso. 22–28 s.
 
+## 9. `anatolia-turco-minimal`: alta casa turca internacional (Stepevi / Dhoku / Haremlique Istanbul / Nordic Knots)
+- **Para:** campañas de lujo, descuentos fuertes sin parecer liquidación (`50%` / `60%`), lanzamientos editoriales y piezas de alto impacto estético.
+- **Esqueleto:** planos limpios que respiran sin SVGs, sin cajas, sin píldoras y sin tarjetas negras con brillo dorado. Tipografía artística directa sobre el plano vivo (una cifra o titular condensado con leve inclinación `-4°` a `-6°`, o lockup tipo *Stepevi* con wordmark fino arriba + porcentaje limpio sin caja + corte a banda de textura real o plano final vivo con texto blanco puro).
+- **Tipografía:** `CormorantGaramond` / `Oswald` / `Jost Light` / `Clash Display` — máximo 2 fuentes por pieza, **cero elementos dibujados o SVGs**.
+- **Música:** `01_istanbul_anatolian_modern` (*Islandman, Oceanvs Orientalis, Valeron*), `02_turkish_atelier_oud_kanun`, `04_european_felt_piano_strings` o `05_real_vinyl_jazz_trio`.
+- **Ritmo:** cortes limpios al pulso con aire visual (18–28 s). **No:** cajas opacas, degradados radiales, bordes ni íconos vectoriales.
+
 ---
+
+## Cierre y música por dirección (puntos de partida, no fijos)
+| Dirección | Cierre sugerido | Música (estado de ánimo) |
+|---|---|---|
+| oferta-bold | classic | house con golpe a 120–128 BPM |
+| suizo-minimal | split | deep house elegante e instrumental |
+| catalogo-editorial | type | minimal, piano o electrónica suave |
+| capitulos-de-color | classic con otro título, o type | house luminoso |
+| ritmo-tipografico | over | algo con golpe marcado |
+| revelacion | over | sonido real más una pista suave |
+| documental-tienda | split | acústico o jazz suave, con voz |
+| guia-util | type | instrumental tranquilo |
 
 ## Cómo se combinan dentro de una campaña
 - En una campaña de 4 piezas, usa **4 direcciones distintas**.

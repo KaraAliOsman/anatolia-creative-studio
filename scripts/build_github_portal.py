@@ -150,7 +150,7 @@ Browse selectively only when you want raw inspiration, font metrics, brand color
 - **Global Study & Inspiration:** `ad_blueprints_teardown.md` (48 global Reels), `forensic_audio_music_analysis.md`, `offer_typography_recipes.md`, `color_and_grading_palettes.md`, `camera_openings_and_transitions.md`.
 - **Creative Notes (use or break freely):** `anti_slop_and_transitions_mastery.md`, `cross_video_remix_grammar.md`, `taste_and_rhythm_bible.md`, `voiceover_and_offer_playbook.md`.
 """
-    (skill_dir / "SKILL.md").write_text(skill_v5, encoding="utf-8")
+    pass  # SKILL.md v6 se edita a mano en agent_skill/anatolia-creative-director/ (no regenerar: volvía a la plantilla "libertad total")
 
     # Sync globally to BOTH .agents/skills AND .claude/skills
     for target_skill in [GLOBAL_SKILL, Path(r"C:\Users\alios\.claude\skills\anatolia-creative-director")]:
@@ -250,6 +250,7 @@ def build_repo():
         "tracks": [
             {
                 "pl": t["playlist_id"], "pln": t["playlist_name"], "title": t["title"],
+                "tier": t.get("tier", "EDITORIAL_REELS"), "hz": t.get("spectral_warmth_hz", 900),
                 "url": t["url"], "dur": t["duration"], "bpm": t.get("est_bpm", 100),
                 "groove": t.get("groove_score", 5), "start": t.get("best_start_sec", 15),
                 "energy": t.get("mood_energy", ""), "file": Path(t["file_path"]).name,
@@ -394,12 +395,12 @@ def build_repo():
 
   <div class="tabs">
     <button class="tab active" data-t="pVideos">🎬 Videos Analizados (16f)</button>
-    <button class="tab" data-t="pBench">🌍 48 Reels Mundiales (16f)</button>
-    <button class="tab" data-t="pMusic">🎵 138 Músicas PRO (12 Playlists)</button>
-    <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
-    <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
+    <button class="tab" data-t="pBench">🌍 76 Reels (Mundiales + Turcos)</button>
+    <button class="tab" data-t="pMusic">🎵 97 Músicas Curadas (Anatolia + Lujo)</button>
+    <button class="tab" data-t="pDesign">✍️ Tipografía Minimalista &amp; SFX</button>
+    <button class="tab" data-t="pTrans">⚡ Minimalismo &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.1 · HyperFrames</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v6.2 · HyperFrames</button>
     <button class="tab" data-t="pDownloads" style="border-color:var(--gold);color:var(--gold);">⬇️ Descargas (Todo el Pack)</button>
   </div>
 
@@ -467,36 +468,33 @@ def build_repo():
     <div class="grid" id="mGrid"></div>
   </section>
 
-  <!-- TAB 4: OFFERS, FONTS, COLOR & SFX -->
+  <!-- TAB 4: MINIMALIST TYPOGRAPHY, COLOR & SFX -->
   <section id="pDesign" class="panel">
-    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">Los 5 Sistemas Maestros de Ofertas (Preview Vivo con tus 32 .TTF)</h2>
+    <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">Gestos Tipográficos Reales (Sin Cajas, Sin SVGs, Sin Brillos Dorados AI)</h2>
     <div class="offer-grid">
-      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 40%,#3a231b,#0e0d0c 85%);">
-        <div style="font-family:'Jost-Light';font-size:12px;letter-spacing:.28em;color:#fff;">ANATOLIA CONCEPT</div>
-        <div style="font-family:'Jost-Bold';font-size:58px;letter-spacing:.08em;color:#fff;margin:6px 0;">SALE</div>
-        <div style="font-family:'Manrope-Bold';font-size:11px;letter-spacing:.16em;color:#f6f4ef;">500+ ALFOMBRAS TURCAS &nbsp;|&nbsp; HASTA 50% OFF</div>
-      </div><div class="cbody"><b>1. Jaipur Rugs — Luxury Badge-Free SALE</b><span class="tag">Jost-Bold + Manrope-Bold</span></div></div>
-      <div class="card"><div class="offer-prev" style="background:linear-gradient(155deg,#2a241f,#1a1817);">
-        <div style="font-family:'PlayfairDisplay-RegularItalic';font-size:22px;color:#f6f4ef;">Presentando</div>
-        <div style="font-family:'Manrope-ExtraBold';font-size:10.5px;letter-spacing:.22em;color:#ebe8dd;margin:4px 0;">FÁCIL LIMPIEZA · HIPOALERGÉNICA</div>
-        <div style="font-family:'PlayfairDisplay-Bold';font-size:40px;color:#fff;">SEDA TURCA</div>
-        <div style="margin-top:12px;background:#934b32;color:#fff;font-family:'Manrope-Bold';font-size:11px;letter-spacing:.12em;padding:6px 14px;">2+ ALFOMBRAS · 20% OFF</div>
-      </div><div class="cbody"><b>2. Ruggable — High-CTR Performance Stack</b><span class="tag">PlayfairDisplay + Manrope</span></div></div>
-      <div class="card"><div class="offer-prev" style="background:linear-gradient(160deg,#4b3d33,#23221e);">
-        <div style="font-family:'SpaceMono-Regular';font-size:12px;letter-spacing:.14em;color:#eceae2;">[ Historia 01 ]</div>
-        <div style="font-family:'CormorantGaramond-SemiBold';font-size:40px;color:#fff;margin:8px 0 4px;">Navidad en Casa</div>
-        <div style="font-family:'CormorantGaramond-RegularItalic';font-size:18px;color:#eceae2;">( Santa Cruz · Cochabamba · La Paz )</div>
-      </div><div class="cbody"><b>3. Zara Home — Editorial Story Lockup</b><span class="tag">SpaceMono + CormorantGaramond</span></div></div>
-      <div class="card"><div class="offer-prev" style="background:radial-gradient(circle at 50% 45%,#2b241d,#121110 85%);">
-        <div style="font-family:'Jost-Regular';font-size:10px;letter-spacing:.32em;color:#fcfaee;position:absolute;top:16px;">ANATOLIA CONCEPT</div>
-        <div style="font-family:'CormorantGaramond-SemiBoldItalic';font-size:56px;color:#d4af68;">ESENCIA</div>
-        <div style="font-family:'Jost-Light';font-size:10px;letter-spacing:.24em;color:#aca69f;margin-top:6px;">COLECCIÓN MÁRMOL &amp; ORO</div>
-      </div><div class="cbody"><b>4. Nordic Knots + RH — Quiet Luxury Gold</b><span class="tag">CormorantGaramond-SemiBoldItalic</span></div></div>
-      <div class="card"><div class="offer-prev" style="background:#8e0000;">
-        <div style="font-family:'SpaceMono-Bold';font-size:11px;letter-spacing:.16em;color:#fdeee3;">CAPÍTULO 03 · OFICIO</div>
-        <div style="font-family:'Jost-SemiBold';font-size:32px;letter-spacing:.06em;color:#fff;margin:8px 0;">HECHO A MEDIDA</div>
-        <div style="font-family:'Inter-SemiBold';font-size:12.5px;color:#f2ca56;margin-top:12px;">“Cada curva se corta y remalla a mano.”</div>
-      </div><div class="cbody"><b>5. cc-tapis + Nanimarquina — Arte &amp; Cine</b><span class="tag">SpaceMono + Jost + #F2CA56</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#3e1c1a;">
+        <div style="font-family:'Oswald-Bold';font-size:66px;letter-spacing:-.01em;color:#f3e19c;transform:rotate(-5deg);">&ldquo;60%&rdquo;</div>
+      </div><div class="cbody"><b>1. Nordic Knots — Gesto Inclinado sobre Cine</b><span class="tag">Oswald-Bold · Giro sutil -5&deg; · Cero cajas</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#2f2923;">
+        <div style="font-family:'CormorantGaramond-Regular';font-size:52px;letter-spacing:.04em;color:#ffffff;">ANATOLIA</div>
+        <div style="font-family:'SpaceMono-Regular';font-size:11px;letter-spacing:.18em;color:#eae5dc;margin-top:8px;">15 — 31 DICIEMBRE · HASTA 60%</div>
+      </div><div class="cbody"><b>2. Zara Home — Blanco Puro sobre Plano Vivo</b><span class="tag">CormorantGaramond · Sin fondo negro falso</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#f4f1ea;color:#151413;">
+        <div style="font-family:'CormorantGaramond-SemiBold';font-size:44px;letter-spacing:.08em;color:#151413;">ANATOLIA</div>
+        <div style="font-family:'Manrope-Regular';font-size:11px;letter-spacing:.22em;color:#57524a;margin-top:10px;">ESTAMBUL · BOLIVIA</div>
+      </div><div class="cbody"><b>3. Beymen / Dhoku — Tinta sobre Papel Marfil</b><span class="tag">Serif limpia · Cero adornos</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#4b0000;justify-content:center;padding:24px 18px;">
+        <div style="font-family:'Jost-Light';font-size:14px;letter-spacing:.34em;color:#f4eee5;margin-bottom:14px;">ANATOLIA</div>
+        <div style="display:flex;align-items:baseline;gap:12px;">
+          <div style="font-family:'CormorantGaramond-Regular';font-size:32px;line-height:.95;color:#fff;text-align:right;">Diciembre<br/>Especial</div>
+          <div style="font-family:'Oswald-Bold';font-size:66px;line-height:.85;color:#fff;">60%</div>
+        </div>
+        <div style="font-family:'Jost-Light';font-size:11px;letter-spacing:.22em;color:#e6d8cc;margin-top:16px;">15 — 31 DICIEMBRE</div>
+      </div><div class="cbody"><b>4. Stepevi Istanbul — Lockup Editorial de Descuento</b><span class="tag">Cormorant + Oswald · Burdeos plano · Cero cajas</span></div></div>
+      <div class="card"><div class="offer-prev" style="background:#ffffff;color:#111;">
+        <div style="font-family:'Jost-Bold';font-size:52px;letter-spacing:-.02em;color:#111;line-height:.95;">HASTA<br/>60%</div>
+        <div style="font-family:'Manrope-SemiBold';font-size:10.5px;letter-spacing:.18em;color:#555;margin-top:12px;">15 AL 31 DE DICIEMBRE</div>
+      </div><div class="cbody"><b>5. Mudo Concept / Jacquemus — Cinética Pura</b><span class="tag">Jost-Bold negro sobre luz limpia</span></div></div>
     </div>
 
     <h2 style="font-family:'Jost-Medium';letter-spacing:.12em;text-transform:uppercase;font-size:16px;color:var(--gold);">8 Combinaciones de Color &amp; 6 Perfiles FFmpeg Color Grading</h2>
@@ -521,7 +519,7 @@ def build_repo():
   <!-- TAB 7: OPUS 5.5 SKILL -->
   <section id="pSkill" class="panel">
     <div class="bar">
-      <span style="color:#cbd5e1;font-size:13px;">Skill v5.1 de <b>máxima libertad creativa + motor HyperFrames</b> para <b>Opus 5.5</b> (sincronizado en <code>.agents/skills</code> y <code>.claude/skills</code>).</span>
+      <span style="color:#cbd5e1;font-size:13px;">Skill <b>v6.2</b> (compuertas de variedad + HyperFrames + minimalismo anti-slop sin SVGs; sincronizado en <code>.agents/skills</code> y <code>.claude/skills</code>).</span>
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
@@ -791,10 +789,11 @@ function renderMusic() {{
   mGrid.innerHTML = list.map(t => `
     <div class="card"><div class="cbody">
       <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
-        <b style="color:#fff;">${{t.title.slice(0,58)}}</b>
-        <span class="b b-gold">BPM~${{t.bpm}} · G:${{t.groove}}</span>
+        <b style="color:#fff;">${{esc(t.title.slice(0,58))}}</b>
+        <span class="b b-gold">BPM~${{t.bpm}} · ${{t.hz||900}}Hz</span>
       </div>
-      <div style="color:var(--muted);font-size:11.5px;">${{t.pln}} · ${{t.dur}}s · mejor inicio: <b style="color:var(--gold);">${{t.start}}s</b> · ${{t.energy}}</div>
+      <div>${{t.tier==='ADS_SAFE_INSTRUMENTAL'?'<span class="b b-clean">ADS-SAFE INSTRUMENTAL</span>':'<span class="b b-full">EDITORIAL REELS</span>'}} <span class="tag">${{esc(t.pln)}}</span></div>
+      <div style="color:var(--muted);font-size:11.5px;">${{t.dur}}s · mejor inicio: <b style="color:var(--gold);">${{t.start}}s</b> · ${{esc(t.energy)}}</div>
       <div class="tag">${{t.file}}</div>
       <a class="lnk" href="${{t.url}}" target="_blank">Escuchar referencia en YouTube &rarr;</a>
     </div></div>

@@ -117,7 +117,7 @@ Supports native `1.00x` 30fps, per-clip `cut`/`dissolve`, benchmark color grades
 - **Visual Video Explorer:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\gallery.html`
 - **Visual Brand, Reel & Music Reference Board:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\brand_references\\reference_board.html`
 """
-(SKILL_DIR / "SKILL.md").write_text(SKILL_V3, encoding="utf-8")
+pass  # SKILL.md v6 se edita a mano en agent_skill/anatolia-creative-director/ (no regenerar: volvía a la plantilla "libertad total")
 
 # 3) Sync Skill globally to C:\Users\alios\.agents\skills\anatolia-creative-director
 if GLOBAL_SKILL_DIR.exists():

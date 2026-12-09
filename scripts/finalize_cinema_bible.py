@@ -97,7 +97,7 @@ Aprendizaje crítico validado directamente con el usuario: **un video rápido co
 - `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\cinema_stories\\` — Ejemplos de guiones JSON de 3 actos listos para clonar.
 """
 if "LEY ANTI-CAOS Y CINE PAUSADO" not in skill_txt:
-    skill_path.write_text(skill_txt.rstrip() + "\n" + cinema_law, encoding="utf-8")
+    pass  # SKILL.md v6 se edita a mano en agent_skill/ (no regenerar)
 
 # 4) Inject Playable 59-Track Music Jukebox + Forensic Audio Summary into reference_board.html!
 board_path = REF_DIR / "reference_board.html"

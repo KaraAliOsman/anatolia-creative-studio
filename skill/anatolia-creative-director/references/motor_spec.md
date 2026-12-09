@@ -48,4 +48,11 @@ Each block takes `type`, `at` and `until` (or `"end"`), plus optional `dim`. Wra
 | `logo` | logo | `y`, `width` |
 | `sparkle` | gold twinkles (Christmas only) | `count` |
 
-`endcard`: store colour, large logo, `title`, gold `line`, city, address, WhatsApp, and shipping (Bolivia). `footnote: true` adds «Válido en modelos seleccionados.» (only in promotions).
+`endcard`: `style`:
+- `classic`: store colour and a big logo.
+- `split`: the last shot keeps playing on top, with a colour panel below.
+- `type`: paper background, the city huge in the store colour.
+- `over`: logo and title over the darkened last shot.
+
+Other fields: `title`, gold `line` and `wa: true` (shows WhatsApp). `footnote: true` adds «Válido en modelos seleccionados.» (promotions only). Do not repeat the style of the store's last piece.
+`music_required: true` (top level) only when the brief names the song.

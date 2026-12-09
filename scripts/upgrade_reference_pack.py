@@ -232,7 +232,7 @@ Read the relevant reference file before scripting, designing, or editing:
 - **Color Grading Presets JSON:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\brand_references\\presets\\color_grades.json`
 - **10 Validated Video Recipes:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\recipes\\`
 """
-(SKILL_DIR / "SKILL.md").write_text(SKILL_MD, encoding="utf-8")
+pass  # SKILL.md v6 se edita a mano en agent_skill/anatolia-creative-director/ (no regenerar: volvía a la plantilla "libertad total")
 
 # 6) Upgrade brand_references/reference_board.html with ALL new visual tabs:
 #    - 5 Offer Typography Previews (live local .ttf)

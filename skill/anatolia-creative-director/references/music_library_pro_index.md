@@ -1,226 +1,171 @@
-# Biblioteca Musical PRO de Alto Taste (138 Canciones en 12 Playlists)
+# Biblioteca Musical PRO de Alto Taste (97 Canciones en 10 Playlists)
 
 Ubicación local: `c:\Users\alios\Downloads\anatolia_video_factory\music_library_pro\`
 Consulta rápida para Opus 5.5: `py -3.14 scripts/query_assets.py music --min-groove 7.5`
 
-## Fashion & Architecture — Luxury Deep House (`01_fashion_house_runway` — 12 pistas)
-- **Marcas referentes:** Nordic Knots · Architectural Digest · Vogue | **Voz en off:** Excelente (pulso limpio 118-124 BPM, ideal con ducking)
-- **Uso ideal:** Tours dinámicos de salas, lanzamientos de colección, anuncios con estilo moderno y limpio.
+## Istanbul & Anatolia Modern — Organic Electronic & Bağlama (`01_istanbul_anatolian_modern` — 14 pistas)
+- **Marcas referentes:** Stepevi · Dhoku · Haremlique Istanbul · Anatolia Concept | **Voz en off:** Excelente en tramos instrumentales con ducking -12dB
+- **Uso ideal:** ADN turco contemporáneo de lujo: desenrollados, arquitectura moderna, identidad Anatolia internacional.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `02_tDb3FncQvJM_Deep_House_Music_by_Infraction__Fashion_Music.mp3` | 151.0s | 120 | 10.0/10 | `39.3s` | media/con pulso |
-| 2 | `05_Tqfyuyl7FJw_Infraction_-_Deep_House__Fashion_Music_No_Copy.mp3` | 109.0s | 120 | 10.0/10 | `20.2s` | enérgica/comercial |
-| 3 | `08_VQ7e_5K7MVo_Deep_House_Fashion_Music_by_Infraction_No_Copy.mp3` | 125.0s | 120 | 10.0/10 | `54.4s` | enérgica/comercial |
-| 4 | `11__YkOXAYm4x0_FREE_Brazilian_Funk_x_House_Type_Beat_-_Fashio.mp3` | 129.0s | 63 | 10.0/10 | `23.3s` | media/con pulso |
-| 5 | `12_6JY31Z-B8RA_Luxury_Fashion_Lounge__Royalty-Free_Music_No_C.mp3` | 102.0s | 120 | 10.0/10 | `23.0s` | media/con pulso |
-| 6 | `06_DpjvrdEuYkw_Fashion_Deep_House_by_Infraction_and_Alexi_Act.mp3` | 151.0s | 63 | 9.8/10 | `32.7s` | enérgica/comercial |
-| 7 | `03_URUtPaWh0lI_Deep_House_Fashion_by_Infraction_No_Copyright.mp3` | 101.0s | 63 | 9.4/10 | `19.7s` | enérgica/comercial |
-| 8 | `07_6lpKhMDNTmo_Fashion_Lo-Fi_Deep_House_Y2K_by_Infraction_Cop.mp3` | 102.0s | 120 | 9.4/10 | `15.4s` | enérgica/comercial |
-| 9 | `09_vxXMNoAURog_Fashion_Stylish_Deep_House_by_Infraction_OddVi.mp3` | 101.0s | 63 | 8.9/10 | `18.2s` | enérgica/comercial |
-| 10 | `04_q7DEzqt8Q0Q_Fashion_Deep_House_Music_by_Infraction_No_Copy.mp3` | 155.0s | 120 | 7.1/10 | `48.6s` | enérgica/comercial |
-| 11 | `10_XSqTXwsSOIA_Fashion_Deep_House_by_Infraction_No_Copyright.mp3` | 136.0s | 120 | 6.2/10 | `29.5s` | enérgica/comercial |
-| 12 | `01_-mDaDr7_ias_Fashion_Deep_House_by_Infraction_No_Copyright.mp3` | 156.0s | 150 | 6.1/10 | `54.5s` | enérgica/comercial |
+| 1 | `01_0hxtbzRU-Ds_Islandman_-_Agit_Anatolian_Sessions_Remix.mp3` | 445.7s | 104 | 10.0/10 | `35.9s` | Warm Cinema |
+| 2 | `02_gOeYE8iftoE_Rest_In_Space_-_Storm_Official_Music_Video.mp3` | 226.6s | 71 | 9.3/10 | `40.9s` | Warm Cinema |
+| 3 | `03_1rDhkeQRPKY_Shu.mp3` | 376.9s | 67 | 9.1/10 | `10.0s` | Warm Cinema |
+| 4 | `04_AIaqHmjSEx8_KNTR_01_-_Oceanvs_Orientalis_feat_Idil_Mese_-_A1-_Te.mp3` | 351.5s | 109 | 10.0/10 | `16.0s` | Warm Cinema |
+| 5 | `05_qY-ZyMeUEfM_Aliens_Original_Mix.mp3` | 338.2s | 133 | 9.3/10 | `40.8s` | Warm Cinema |
+| 6 | `06_yR7CMQLijzQ_Whistleman.mp3` | 479.9s | 114 | 10.0/10 | `33.5s` | Warm Cinema |
+| 7 | `07_DgltpTe36_M_Satori_-_Umama.mp3` | 332.8s | 150 | 9.8/10 | `13.7s` | Warm Cinema |
+| 8 | `08_FyQ_5uLyFMo_Altn_Gn_-_Goca_Dnya_Live_on_KEXP.mp3` | 264.9s | 96 | 10.0/10 | `23.1s` | Warm Cinema |
+| 9 | `09_InymYroypxg_Altin_Gn_-_Sprgesi_Yoncadan_Live_on_KEXP.mp3` | 321.2s | 104 | 10.0/10 | `33.3s` | Warm Cinema |
+| 10 | `10_uFk9ebxSaRI_Precious_Story.mp3` | 393.9s | 104 | 10.0/10 | `36.2s` | Warm Cinema |
+| 11 | `12_P_ZIJazYS80_Derya_Yldrm_Grup_imek_-_Darldm_Darldm_Berlin_Live_Se.mp3` | 260.4s | 86 | 9.3/10 | `43.2s` | Warm Cinema |
+| 12 | `21_JyKcDPOovSo_Khepre.mp3` | 391.8s | 89 | 10.0/10 | `31.1s` | Warm Cinema |
+| 13 | `22_E6heWUQjrdY_Kadebostany_-_Castle_In_The_Snow_Instrumental.mp3` | 229.0s | 89 | 10.0/10 | `24.6s` | Warm Cinema |
+| 14 | `23_ml5JwsskzZc_Valeron_-_Kynthia_Original_Mix_Organic_House_2022_Sc.mp3` | 315.0s | 114 | 10.0/10 | `35.0s` | Warm Cinema |
 
-## Anatolia Modern — Organic House & Istanbul Groove (`02_anatolian_organic_house` — 12 pistas)
-- **Marcas referentes:** Beni Rugs · Jaipur Rugs · Anatolia Concept | **Voz en off:** Muy buena (ritmo orgánico 108-120 BPM con identidad turca)
-- **Uso ideal:** Alfombras turcas/persas con energía moderna (NO aburrida), artesanía, color Anti-Beige.
-
-| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
-| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `01_p3ALjZJfIAA_Verdant__Free_Organic_House_BGM_for_Focus__Chi.mp3` | 201.0s | 120 | 10.0/10 | `55.0s` | suave/editorial |
-| 2 | `02_T0hRxbLr4Xo_JUMBA__Sahara_Deep_House__Oriental_Afro_Vibes.mp3` | 126.0s | 120 | 10.0/10 | `32.2s` | enérgica/comercial |
-| 3 | `03_kXc9NG3xlMA_NADIA_-_Oriental_Deep_House_Type_Beat__Ethnic.mp3` | 226.0s | 100 | 10.0/10 | `48.9s` | media/con pulso |
-| 4 | `04_9AXVWGuL0xg_Burst_-_Oriental_House_-_Inossi_The_Best_No_Co.mp3` | 182.0s | 109 | 10.0/10 | `11.3s` | enérgica/comercial |
-| 5 | `05_08SpAKRydBM_ZAHIRA__Oriental_Deep_House_Beat_x_Arabic_Hou.mp3` | 170.0s | 120 | 10.0/10 | `49.6s` | enérgica/comercial |
-| 6 | `06_Oxg3VmFF6rk_Arabic_Deep_House_Instrumental_Royalty_Free_Mu.mp3` | 213.0s | 120 | 10.0/10 | `23.9s` | media/con pulso |
-| 7 | `08_pIFdmVjHMog_Black_Coffee_x_Keinemusik_Type_Beat__FEELING.mp3` | 165.0s | 120 | 10.0/10 | `49.5s` | enérgica/comercial |
-| 8 | `09_TJdZGkwYDAQ_FREE_House_x_Amapiano_Type_Beat_-_BLISS__Afro.mp3` | 226.0s | 120 | 10.0/10 | `38.7s` | media/con pulso |
-| 9 | `11_go6YA7Or6qo_Turkish_Deep_House__Beste_Original_Mix.mp3` | 179.0s | 120 | 10.0/10 | `53.2s` | media/con pulso |
-| 10 | `12_eynFzUB9FXs_Sev_Beni_Turkish_Deep_House_2026__Emotional_Lo.mp3` | 242.0s | 120 | 10.0/10 | `48.0s` | media/con pulso |
-| 11 | `10_gkBx3nnnaiY_FREE_Psychedelic_Afro_Jazz_Type_Beat_Nothing_T.mp3` | 228.0s | 92 | 9.6/10 | `54.3s` | media/con pulso |
-| 12 | `07_0-O7Am7SWvU_FREE_Organic_x_Spiritual_Afro_Soul_Type_Beat_E.mp3` | 174.0s | 86 | 9.2/10 | `35.4s` | enérgica/comercial |
-
-## Boutique Warmth — Neo-Soul & Smooth Rhodes (`03_editorial_neosoul_rhodes` — 12 pistas)
-- **Marcas referentes:** Zara Home · McGee & Co. · Aesop | **Voz en off:** 10/10 — Frecuencias cálidas que dejan brillar cualquier locución
-- **Uso ideal:** LA MEJOR BASE PARA VOZ EN OFF PUBLICITARIA cálida, hogar real, dormitorios, asesoría.
+## Anatolian Atelier — Master Oud, Kanun & Ney Cinema (`02_turkish_atelier_oud_kanun` — 10 pistas)
+- **Marcas referentes:** Haremlique Istanbul · Vakko Home · Jaipur Rugs · Artesanía Persa | **Voz en off:** Ideal para storytelling pausado y detalle macro de alfombras persas
+- **Uso ideal:** Planos macro de medallones persas, telares, herencia, coleccionistas y piezas de museo.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `02_8a4fgdHCjog_No_Copyright_Music_Chill_Funky_Jazzy_Lofi_Hip.mp3` | 193.0s | 63 | 8.5/10 | `54.9s` | suave/editorial |
-| 2 | `03_B5YlDkIIQjE_massobeats_-_stroll_royalty_free_lofi_music.mp3` | 180.0s | 92 | 7.2/10 | `40.1s` | suave/editorial |
-| 3 | `09_LnyBXoYqAUQ_no_copyright_cool_jazz_lofi_aesthetic_backgrou.mp3` | 124.0s | 120 | 5.7/10 | `26.0s` | suave/editorial |
-| 4 | `12_6hFWG-whmGI_FREE_RB_Soul_Type_Beat__Smooth_RB_Instrumental.mp3` | 165.0s | 80 | 5.5/10 | `41.5s` | suave/editorial |
-| 5 | `07_GznNhmFUW4A_Holiday_Aesthetic_Beat_no_copyright.mp3` | 154.0s | 133 | 4.0/10 | `53.7s` | media/con pulso |
-| 6 | `04_cWF8pHJyZO4_Non-Copyrighted_Music_Chill_Jazzy_Lofi_Hip_Hop.mp3` | 144.0s | 80 | 3.9/10 | `54.9s` | suave/editorial |
-| 7 | `01_fgyAt1a9rrQ_music_aesthetic_no_copyright____lunch__lukremb.mp3` | 133.0s | 67 | 3.8/10 | `24.1s` | media/con pulso |
-| 8 | `12_NjQ2pbOhzec_FREE_RB_Soul_Type_Beat__Smooth_RB_Instrumental.mp3` | 176.0s | 150 | 3.8/10 | `41.8s` | suave/editorial |
-| 9 | `06_aFDOFDhxwQ0_No_copyright_music_Cold_and_Warm_Free_-Lofi_Ja.mp3` | 191.0s | 80 | 2.9/10 | `46.0s` | media/con pulso |
-| 10 | `05_LwXbl4ko6O0_Jazz_hop_-_Instrumental_Lofi_Chill_Hop_Backgro.mp3` | 163.0s | 80 | 2.3/10 | `31.0s` | media/con pulso |
-| 11 | `10_fWlbhJfRhdg_Aesthetic_music__lofi_no_copyright_chill_beats.mp3` | 150.0s | 67 | 2.0/10 | `51.9s` | media/con pulso |
-| 12 | `08_uC2n_NwQ8zs_lukrembo_-_rudolph.mp3` | 212.0s | 150 | 1.0/10 | `45.1s` | media/con pulso |
+| 1 | `01_SwiHDD8zkFA_Hicaz_Saz_Semaisi_Garip_-_Gksel_Baktagir_Serkan_Hakk.mp3` | 367.3s | 96 | 8.3/10 | `13.8s` | Warm Cinema |
+| 2 | `02_CcqRiqMGlSM_YURDAL_TOKCAN_UD-OUD_SEGAH_SAZ_SEMAS_HANIMELi_TM_DED.mp3` | 404.2s | 96 | 8.5/10 | `10.0s` | Warm Cinema |
+| 3 | `03_sB1BIlhyiBc_Aladka_Picture_--_The_Secret_Trio.mp3` | 313.3s | 114 | 9.4/10 | `14.8s` | Warm Cinema |
+| 4 | `04_ncJxGurA6PE_Mercan_Dede_-_Ab-i-Hayat.mp3` | 460.3s | 120 | 8.6/10 | `19.9s` | Warm Cinema |
+| 5 | `05_5R0stfaDBsU_mer_Faruk_Tekbilek_feat_Hsn_enlendirici-_I_Love_You_.mp3` | 428.2s | 109 | 9.1/10 | `41.2s` | Warm Cinema |
+| 6 | `06_fXlMTA5VHOQ_Anouar_Brahem_Le_Pas_du_Chat_Noir_-_TV5_Monde_-_26_-.mp3` | 376.2s | 141 | 9.5/10 | `27.9s` | Warm Cinema |
+| 7 | `07_dL8fYnUvsho_Anouar_Brahem_-_Etincelles_conte_dincroyable_amour_b.mp3` | 190.1s | 114 | 9.6/10 | `10.0s` | Warm Cinema |
+| 8 | `08_LoiyWTtinbk_Masr.mp3` | 296.9s | 86 | 9.0/10 | `21.4s` | Warm Cinema |
+| 9 | `09_MGBrnW_2ajY_Farid_Farjad_-_Golha_Keman_Violin.mp3` | 250.3s | 96 | 8.4/10 | `21.8s` | Crisp Editorial |
+| 10 | `10_H3IQM6O3fjE_Kayhan_Kalhor_Kamancheh_Solo_Performance.mp3` | 313.3s | 83 | 8.5/10 | `12.9s` | Warm Cinema |
 
-## Dark Luxury — Sleek Minimal Electronic Pulse (`04_dark_luxury_minimal_pulse` — 12 pistas)
-- **Marcas referentes:** RH · Bang & Olufsen · Loewe | **Voz en off:** Excelente para voz grave/sobria de ticket alto
-- **Uso ideal:** Mármol y oro, alfombras negras paisley, macros de lujo con actitud (con pulso, cero somnolencia).
+## Warm Analog Groove — Desert Guitar & Design-World Chic (`03_khruangbin_analog_groove` — 11 pistas)
+- **Marcas referentes:** Beni Rugs · Architectural Digest · Jacquemus · Studio McGee | **Voz en off:** Muy buena cama cálida sin fatiga
+- **Uso ideal:** Salas luminosas, recorridos de casa, comparativas de modelos, vibra cosmopolita sin cliché.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `02_zDrL9l93JlY_Cyberpunk_Sport_EDM_by_Infraction_No_Copyright.mp3` | 164.0s | 133 | 10.0/10 | `29.6s` | enérgica/comercial |
-| 2 | `03_Z7EbUCaTG6E_Deep_House_Music_by_infraction_Free_Vlog_No_Co.mp3` | 146.0s | 120 | 10.0/10 | `39.3s` | media/con pulso |
-| 3 | `08_0Hekcc18vwg_Energetic_Phonk_Gaming_by_Infraction_Emerel_Gr.mp3` | 229.0s | 133 | 10.0/10 | `46.2s` | enérgica/comercial |
-| 4 | `07_c5oUlEEHYqk_Cyberpunk_Stream_Music_by_Infraction_No_Copyri.mp3` | 210.0s | 100 | 9.6/10 | `55.0s` | enérgica/comercial |
-| 5 | `05_KfO5PbJmMkc_Sport_Tech_House_by_Infraction_No_Copyright_Mu.mp3` | 107.0s | 63 | 7.9/10 | `32.2s` | enérgica/comercial |
-| 6 | `06_qijdxzNXQ6s_Technology_Digital_Innovation_by_Infraction_No.mp3` | 164.0s | 67 | 7.2/10 | `48.0s` | enérgica/comercial |
-| 7 | `09_QRKjr2RD-3U_Upbeat_Tropical_House_by_Infraction_No_Copyrig.mp3` | 149.0s | 67 | 7.0/10 | `22.6s` | enérgica/comercial |
-| 8 | `15_GRREzUNUglk_Minimalist_House_Tour_Background_Music__Modern.mp3` | 100.0s | 109 | 6.5/10 | `32.3s` | media/con pulso |
-| 9 | `10_vtF_Qe9RV2E_Midnight_Platinum__Ultimate_Dark_Luxury_Phonk.mp3` | 177.0s | 86 | 5.5/10 | `21.7s` | enérgica/comercial |
-| 10 | `11_7OvoJYFu37E_Black_Diamond__Cold_Aesthetic_Luxury_Phonk_NCM.mp3` | 130.0s | 92 | 4.1/10 | `10.0s` | enérgica/comercial |
-| 11 | `01_1DY9md4eyB8_Cinematic_Energising_Game_Workout_Sport_Fashio.mp3` | 112.0s | 133 | 3.2/10 | `16.6s` | media/con pulso |
-| 12 | `04_muxbDHSDmJY_Fashion_Music_by_Infraction___COPYRIGHT_FREE.mp3` | 97.0s | 75 | 2.8/10 | `13.3s` | suave/editorial |
+| 1 | `01_gk40wQHtR2o_Khruangbin_-_White_Gloves_Official_Video.mp3` | 215.8s | 92 | 8.8/10 | `18.1s` | Warm Cinema |
+| 2 | `02_XutKfAL7wx8_Khruangbin_-_August_10.mp3` | 265.5s | 109 | 9.7/10 | `15.1s` | Warm Cinema |
+| 3 | `03_KjQSSYOTXzk_Khruangbin_-_Friday_Morning_Official_Video.mp3` | 410.7s | 126 | 9.0/10 | `10.9s` | Warm Cinema |
+| 4 | `04_7hlGqj3ImQI_Khruangbin_-_Maria_Tambin_Official_Video.mp3` | 194.4s | 69 | 9.8/10 | `10.0s` | Warm Cinema |
+| 5 | `05_tMjMzklFO_I_Hermanos_Gutirrez_-_El_Bueno_Y_El_Malo_Official_Musi.mp3` | 204.8s | 73 | 9.1/10 | `43.8s` | Warm Cinema |
+| 6 | `06_duT62emRXIk_Hermanos_Gutirrez_featuring_Dan_Auerbach_-_Tres_Herm.mp3` | 211.6s | 126 | 8.7/10 | `34.6s` | Warm Cinema |
+| 7 | `07_c7BxiPq_6Ok_Cerca_De_Ti.mp3` | 108.6s | 104 | 9.5/10 | `26.7s` | Warm Cinema |
+| 8 | `08_865uz4USKYs_Parcels_-_Overnight_Filtered_Instrumental.mp3` | 220.6s | 120 | 10.0/10 | `12.2s` | Warm Cinema |
+| 9 | `09_iZAqaykiS70_LImpratrice_VANILLE_FRAISE.mp3` | 254.6s | 104 | 10.0/10 | `34.2s` | Warm Cinema |
+| 10 | `10_eMpLhLZ9nhg_Men_I_Trust_-_Lauren_Filtered_Instrumental.mp3` | 222.7s | 96 | 10.0/10 | `10.0s` | Warm Cinema |
+| 11 | `11_yNfeUUVjyCA_Tommy_Guerrero_the_endless_road_Official_Video.mp3` | 292.5s | 67 | 9.2/10 | `26.6s` | Warm Cinema |
 
-## Modern Editorial — Contemporary Piano & Strings With Pulse (`05_modern_cinematic_pulse` — 12 pistas)
-- **Marcas referentes:** Nanimarquina · Nordic Knots · Documental | **Voz en off:** Excelente para storytelling de marca y voz íntima
-- **Uso ideal:** Historia de marca, procesos de corte a medida/lavado, piezas elegantes con movimiento.
-
-| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
-| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `10_GeoQuopDlEA_Inspiring_Violins__Classical_Background_Music.mp3` | 147.0s | 86 | 10.0/10 | `46.8s` | media/con pulso |
-| 2 | `01_Zp_iXbDt8V4_Half_Light_-_Royalty_Free_Minimal_Contemporary.mp3` | 177.0s | 120 | 9.8/10 | `51.8s` | media/con pulso |
-| 3 | `04_0-DXMWnSo20_On_The_Horizon_-_Royalty_Free_Minimal_Contempo.mp3` | 121.0s | 80 | 9.4/10 | `55.0s` | media/con pulso |
-| 4 | `05_S1q36a_Tb-M_Timeless_music_for_timeless_ideas.mp3` | 99.0s | 86 | 8.3/10 | `21.2s` | media/con pulso |
-| 5 | `10_3JIC8emVBDo_FREE_Emotional_Piano_Ballad_Type_Beat_-_Burden.mp3` | 174.0s | 120 | 6.6/10 | `48.1s` | suave/editorial |
-| 6 | `09_M2NSuSTm1FU_Minimal_Piano__-_No_Copyright_Royalty_Free_Mus.mp3` | 145.0s | 109 | 6.1/10 | `44.6s` | suave/editorial |
-| 7 | `14_Ouh5b6oPPGQ_FREE_FOR_PROFIT_Experimental_Hip_Hop_Type_Beat.mp3` | 139.0s | 80 | 6.1/10 | `36.1s` | enérgica/comercial |
-| 8 | `06_iccTAX8FHAo_Dark_Cello_Ambient__Background_Music_for_Film.mp3` | 166.0s | 150 | 4.6/10 | `55.0s` | media/con pulso |
-| 9 | `03_OoKMV1zDi0M_Comforting_Embrace_-_Royalty_Free_Minimal_Cont.mp3` | 98.0s | 63 | 3.6/10 | `52.1s` | enérgica/comercial |
-| 10 | `11_VOPs9qJ85NQ_FREE_Piano_Ballad_Type_Beat_-_Cant_Get_Enough.mp3` | 191.0s | 86 | 3.3/10 | `45.9s` | media/con pulso |
-| 11 | `02_x_g4JsgagLA_Neolassical_Trailer_Music_by_SilverSunMusic.mp3` | 76.0s | 80 | 3.1/10 | `32.1s` | suave/editorial |
-| 12 | `07_oyzoGp4eCB4_The_Darkest_Cello_Music_-_Beginning_to_End.mp3` | 171.0s | 150 | 1.6/10 | `52.8s` | suave/editorial |
-
-## European Chic — French Touch & Modern Bossa (`06_french_bossa_chic` — 12 pistas)
-- **Marcas referentes:** Jacquemus · Zara Home · Outdoor Editorial | **Voz en off:** Muy buena para tono cercano y aspiracional
-- **Uso ideal:** Reels en playa, palacio, parque, mañanas soleadas, estilo europeo fresco.
+## European Gallery — Intimate Felt Piano & Chamber Strings (`04_european_felt_piano_strings` — 11 pistas)
+- **Marcas referentes:** Nordic Knots · Zara Home · Loewe · Aesop · Nanimarquina | **Voz en off:** Perfecta para voz en off íntima o cine editorial silencioso
+- **Uso ideal:** Puertas que se abren, comedores en 60fps, cierre de año sobrio, calma arquitectónica.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `06_1SNCYjzY3fk_FREE_Old_Jazz_x_Samba_x_Bossa_Nova_Type_Beat_T.mp3` | 134.0s | 80 | 10.0/10 | `31.3s` | media/con pulso |
-| 2 | `10_UragSE7IPGY_FREE_Bossa_Nova_Type_Beat__Sunrays.mp3` | 123.0s | 92 | 10.0/10 | `46.0s` | media/con pulso |
-| 3 | `05_MT0K87Wm2uY_Where_Am_I__Chill_Lounge_Jazz_Blues_Samba_Boss.mp3` | 96.0s | 75 | 8.9/10 | `15.2s` | media/con pulso |
-| 4 | `02_CE1_hBJV9lo_Bossa_Noir__Bossa_Nova_Brazilian_Jazz__No_copy.mp3` | 165.0s | 67 | 7.8/10 | `53.8s` | media/con pulso |
-| 5 | `11_flhysVGjpWg_FREE_Kaytranada_x_Bossa_Nova_Type_Beat_ALICIA.mp3` | 177.0s | 86 | 7.8/10 | `41.2s` | media/con pulso |
-| 6 | `01_QuZjN1FxitU_50_Grados_-_Chill_Lounge_Latin_Jazz_Bossa_Nova.mp3` | 134.0s | 80 | 7.7/10 | `11.9s` | suave/editorial |
-| 7 | `08_MVwKB6XmDMk_No_Copyright_Music_Suave_-_Acoustic__Chill_Bos.mp3` | 144.0s | 71 | 6.5/10 | `8.9s` | suave/editorial |
-| 8 | `03_nwxDoYuaH6Y_FREE_Frank_Sinatra_x_Bossa_Nova_Type_Beat_Old.mp3` | 214.0s | 92 | 6.0/10 | `15.4s` | media/con pulso |
-| 9 | `07_gan2v2GOR6k_Acoustic_Seaside_Bossa_Nova_Music_by_Flowspher.mp3` | 110.0s | 92 | 5.8/10 | `38.2s` | media/con pulso |
-| 10 | `09_2a6sVhwjV7E_No_Copyright_Music_Stelle_-_Acoustic_Bossa_Nov.mp3` | 124.0s | 120 | 4.8/10 | `32.4s` | media/con pulso |
-| 11 | `04_pWFv0rDBQtA_Brazilian_Breeze_-_no_copyright_bossa_nova_roy.mp3` | 223.0s | 75 | 4.3/10 | `52.2s` | suave/editorial |
-| 12 | `12_107zhSAEvvs_Brazilian_Samba_Mellow_Guitar_Romantic_-_Latin.mp3` | 181.0s | 63 | 2.4/10 | `44.1s` | media/con pulso |
+| 1 | `02_h2I49P19vTY_Nils_Frahm_-_Ambre_CMusic.mp3` | 193.9s | 133 | 9.3/10 | `13.7s` | Warm Cinema |
+| 2 | `03_0kYc55bXJFI_lafur_Arnalds_-_Near_Light_Official_Music_Video.mp3` | 209.0s | 80 | 9.6/10 | `41.4s` | Warm Cinema |
+| 3 | `04_xpZgtFhDbss_lafur_Arnalds_-_saman_Sunrise_Session_II_Performance.mp3` | 155.3s | 109 | 9.1/10 | `27.9s` | Warm Cinema |
+| 4 | `05_EmOcsAIIx1Q_hania_rani_-_esja.mp3` | 262.7s | 96 | 10.0/10 | `43.7s` | Warm Cinema |
+| 5 | `06_l0yRNQj2_tc_Hania_Rani_-_Glass_Official_Video_Gondwana_Records.mp3` | 355.3s | 109 | 10.0/10 | `35.7s` | Warm Cinema |
+| 6 | `07_InyT9Gyoz_o_Max_Richter_-_On_The_Nature_Of_Daylight_Official_Vid.mp3` | 396.1s | 150 | 8.8/10 | `32.3s` | Warm Cinema |
+| 7 | `08_r3gXdYJwrOw_Sleeping_Lotus.mp3` | 152.0s | 133 | 9.6/10 | `10.2s` | Warm Cinema |
+| 8 | `09_JqTgIzvO62s_Gonzales_Overnight_Live.mp3` | 284.2s | 75 | 8.8/10 | `10.0s` | Warm Cinema |
+| 9 | `10_znfYwABeSZ0_Comptine_dun_autre_t_laprs-midi.mp3` | 140.7s | 100 | 9.0/10 | `10.0s` | Warm Cinema |
+| 10 | `11_2WfaotSK3mI_Satie_-_Gymnopdie_No_1.mp3` | 244.6s | 67 | 9.4/10 | `24.6s` | Warm Cinema |
+| 11 | `21_jhzzU_qGKhY_Lambert_-_Stay_in_the_Dark_piano_cover.mp3` | 240.8s | 65 | 10.0/10 | `12.3s` | Warm Cinema |
 
-## Performance & Ofertas — Clean Nu-Disco & Chic Funk (`07_dtc_commercial_groove` — 12 pistas)
-- **Marcas referentes:** Ruggable · Anuncios de Descuento & Promo | **Voz en off:** 10/10 para voz comercial dinámica y cortes al beat
-- **Uso ideal:** ANUNCIOS DE DESCUENTOS Y OFERTAS (30%-50% OFF, 2x1, Black Friday) con energía elegante y alta conversión.
-
-| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
-| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `04_yXeJ8ZRActM_Infraction_-_Disco_Music_Background_Music_Roya.mp3` | 137.0s | 120 | 10.0/10 | `39.2s` | enérgica/comercial |
-| 2 | `09_UWAYcbVvLIc_No_Copyright_Background_Music_Trendy_Upbeat_Co.mp3` | 135.0s | 120 | 10.0/10 | `25.1s` | media/con pulso |
-| 3 | `11_9-XsBQovuT8_Deep_House_Fashion_Music_-_Infraction.mp3` | 125.0s | 120 | 10.0/10 | `54.5s` | suave/editorial |
-| 4 | `06_I2WsLnHIidw_Upbeat_Summer_Nu_Disco__Music_Bay__Royalty_Fre.mp3` | 145.0s | 120 | 7.8/10 | `19.7s` | media/con pulso |
-| 5 | `08_fDs6aDRW6g4_Indie_Dance_Nu_Disco_-_Royalty_Free_Background.mp3` | 132.0s | 63 | 7.8/10 | `18.3s` | enérgica/comercial |
-| 6 | `13_liDdsxz8i8U_City_Groove_-_Funky_City_Pop__Tokyo_Disco__No.mp3` | 111.0s | 67 | 6.8/10 | `54.9s` | media/con pulso |
-| 7 | `07_bmzLuQOcheI_Upbeat_Energetic_Hip-Hop_by_Infraction_No_Copy.mp3` | 111.0s | 92 | 6.3/10 | `15.4s` | enérgica/comercial |
-| 8 | `02_l354-L5AEmY_Energising_Fashion_Travel_Dance_Funk_EDM_by_In.mp3` | 169.0s | 120 | 5.6/10 | `36.6s` | enérgica/comercial |
-| 9 | `01_KPusxccCTbU_Funk_Retro_Disco_Pop_by_Infraction_No_Copyrigh.mp3` | 184.0s | 75 | 4.7/10 | `26.5s` | enérgica/comercial |
-| 10 | `12_jIdLamHFWOI_AUDIOLIME_-_Summer_Voltage__FREE_MODERN_POP__D.mp3` | 91.0s | 109 | 4.4/10 | `53.1s` | enérgica/comercial |
-| 11 | `05_IROVpaBHPfs_Upbeat_Disco_Funk_by_OddVision_Infraction__No.mp3` | 105.0s | 109 | 3.0/10 | `34.7s` | enérgica/comercial |
-| 12 | `03_PZeJMMIrMOM_Upbeat_Disco_Funk_-_Joy_by_OddVision_Infractio.mp3` | 106.0s | 92 | 2.0/10 | `34.6s` | enérgica/comercial |
-
-## Diciembre & Navidad — Luxury Hotel Jazz Lounge (`08_december_hotel_jazz` — 12 pistas)
-- **Marcas referentes:** Zara Home Holiday · 5-Star Hotel Lobby | **Voz en off:** Excelente para promociones navideñas elegantes
-- **Uso ideal:** Campañas navideñas sofisticadas y fin de año sin villancicos baratos.
+## 5-Star Hotel Lobby — Authentic Vinyl Jazz Trio & December Warmth (`05_real_vinyl_jazz_trio` — 10 pistas)
+- **Marcas referentes:** Zara Home Holiday · Vakko Home · Ralph Lauren Home · RH | **Voz en off:** Cálida y sofisticada para Navidad/diciembre sin villancicos cursis
+- **Uso ideal:** Diciembre, cenas en casa, salas iluminadas, elegancia nocturna atemporal.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `10_XGTI5f7iNis_Jazz_instrumental_-_Staycation_no_copyright_mu.mp3` | 129.0s | 100 | 9.7/10 | `30.6s` | media/con pulso |
-| 2 | `09_mNLJMTRvyj8_Jazz_In_Paris__Media_Right_Productions_No_Copy.mp3` | 103.0s | 120 | 8.4/10 | `55.0s` | enérgica/comercial |
-| 3 | `06_QetA-rUvmz4_No_Copyright_Jazz_Background_Music__Gentle_Gr.mp3` | 154.0s | 92 | 7.4/10 | `11.8s` | suave/editorial |
-| 4 | `02_74qYao-HyPk_Smooth_Jazz_Instrumental__Lounge_Bar_Late_Nigh.mp3` | 124.0s | 80 | 5.8/10 | `31.6s` | media/con pulso |
-| 5 | `09_zavgFncieaE_Piano_Trio_Jazz_Lounge_Background_-_Music_by_S.mp3` | 133.0s | 92 | 5.6/10 | `46.5s` | media/con pulso |
-| 6 | `05_qeQvYvDgyyM_A_Brand_New_Start__Chill_Lounge_Jazz_Blues_Ins.mp3` | 166.0s | 92 | 4.5/10 | `36.8s` | suave/editorial |
-| 7 | `01_jUCxIbI9cak_Relaxing_Jazz_Music__Piano__Classic__Lounge_Sh.mp3` | 157.0s | 109 | 3.7/10 | `23.0s` | media/con pulso |
-| 8 | `11_DCn1DWVInhM_Glamorous_Fashionable_Hotel_Lounge_Jazz_Trio_M.mp3` | 144.0s | 67 | 3.4/10 | `45.5s` | media/con pulso |
-| 9 | `03_Cs02aJk3Fno_Moonlight_Haze_-_Chill_Lounge_Smooth_Jazz_Roma.mp3` | 119.0s | 100 | 1.9/10 | `53.4s` | enérgica/comercial |
-| 10 | `07_RKZYILULeD8_Vintage_Jazz_Music_No_Copyright__Retro_Old_Sc.mp3` | 134.0s | 120 | 1.6/10 | `42.7s` | suave/editorial |
-| 11 | `04_KHEmtFo-8eI_Another_Day_of_Moon__Chill_Lounge_Jazz_Blues_R.mp3` | 141.0s | 120 | 1.1/10 | `32.0s` | media/con pulso |
-| 12 | `13_mOsTuyqtAy8_MoonRise_-_Luxury_Hotel_Lobby_Music_Instrument.mp3` | 130.0s | 67 | 1.0/10 | `49.0s` | suave/editorial |
+| 1 | `01_r-Z8KuwI7Gc_Bill_Evans_Trio_-_Autumn_Leaves.mp3` | 360.7s | 69 | 9.0/10 | `20.3s` | Warm Cinema |
+| 2 | `02_Nv2GgV34qIg_Bill_Evans_Peace_Piece.mp3` | 405.1s | 133 | 9.2/10 | `29.8s` | Warm Cinema |
+| 3 | `03_nRCL15_UF6g_A_special_instrumental_edit_of_Almost_Blue_with_Chet.mp3` | 447.0s | 120 | 8.1/10 | `31.4s` | Warm Cinema |
+| 4 | `05_W-YnyZG8fNU_Stan_Getz_Joao_Gilberto_-_Corcovado_Quiet_Nights_of_.mp3` | 256.8s | 83 | 8.5/10 | `29.3s` | Warm Cinema |
+| 5 | `06_TLDflhhdPCg_Miles_Davis_-_Blue_In_Green_Official_Audio.mp3` | 338.7s | 114 | 8.6/10 | `18.0s` | Warm Cinema |
+| 6 | `08_wfSFbk1JscE_BADBADNOTGOOD_-_Time_Moves_Slow_feat_Samuel_T_Herrin.mp3` | 274.1s | 71 | 9.7/10 | `12.5s` | Warm Cinema |
+| 7 | `09_Kz3sj1NFmr4_Yussef_Dayes_-_Black_Classical_Music_feat_Venna_Char.mp3` | 319.1s | 150 | 9.4/10 | `44.5s` | Warm Cinema |
+| 8 | `10_sr4vIBaumiM_Scenery.mp3` | 331.5s | 133 | 8.7/10 | `12.4s` | Warm Cinema |
+| 9 | `19_dH3GSrCmzC8_Bill_Evans_-_Waltz_For_Debby.mp3` | 269.5s | 126 | 8.6/10 | `35.0s` | Warm Cinema |
+| 10 | `20_kd65yIwO6h8_My_Funny_Valentine_-_Chet_Baker_Instrumental.mp3` | 177.7s | 67 | 9.4/10 | `16.4s` | Warm Cinema |
 
-## Runway Edge — Minimal Melodic Techno & Fashion Pulse (`09_minimal_melodic_techno_fashion` — 12 pistas)
-- **Marcas referentes:** Loewe · Balenciaga Editorial · Dark Modern | **Voz en off:** Excelente con voz sobria y pausas dramáticas
-- **Uso ideal:** Cortes precisos de alta moda, alfombras geométricas/oscuras, lanzamientos audaces.
+## Mediterranean & French Touch — Sunlit Editorial & Organic Rhythm (`06_french_chic_mediterranean` — 7 pistas)
+- **Marcas referentes:** Jacquemus · cc-tapis · Mudo Concept · Zara Home Summer | **Voz en off:** Ligera, aireada y moderna
+- **Uso ideal:** Interiores luminosos, colores frescos, transiciones creativas de showroom a hogar.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `02_almLbfW0W-o_Infraction_-_Fashion.mp3` | 139.0s | 120 | 10.0/10 | `33.7s` | enérgica/comercial |
-| 2 | `03__3E1AD4LlMo_Techno_Acid_German_by_Infraction_No_Copyright.mp3` | 191.0s | 133 | 10.0/10 | `42.7s` | enérgica/comercial |
-| 3 | `06_fJUERgKHsa0_Chill_Calm_Electronic_by_Infraction_No_Copyrig.mp3` | 150.0s | 109 | 10.0/10 | `38.0s` | enérgica/comercial |
-| 4 | `07_2olM83oySlQ_No_Copyright_Music_Fashion_Show_Fashion_Music.mp3` | 114.0s | 120 | 10.0/10 | `22.4s` | media/con pulso |
-| 5 | `11_a4LNC7oVXv0_Runway_Fashion__l_Music_with_no_Copyright_l_Ge.mp3` | 101.0s | 63 | 8.4/10 | `54.6s` | media/con pulso |
-| 6 | `09_YpSUuu9_7WA_Runway_Fashion_-_Free_Music_No_Copyright_Licen.mp3` | 101.0s | 100 | 8.0/10 | `52.8s` | media/con pulso |
-| 7 | `12_gsHwL11AICI_Runway_fashionvlog_no_copyright_music.mp3` | 97.0s | 63 | 7.7/10 | `54.4s` | media/con pulso |
-| 8 | `08_vSo5ZKbFqxc_runway_fashion____no_copyright.mp3` | 101.0s | 63 | 7.1/10 | `54.5s` | media/con pulso |
-| 9 | `01_hipp4pgCKRw_Infraction_Feat_Karl_Casey_-_Human_Error__No_C.mp3` | 175.0s | 109 | 5.8/10 | `43.7s` | enérgica/comercial |
-| 10 | `10_ptQUo3VYoKk_Brutal_Fashion_Show_Royalty_Free_Music.mp3` | 121.0s | 109 | 5.1/10 | `37.2s` | enérgica/comercial |
-| 11 | `05_K244zOUYK-g_Chill_Calm_Electronic_by_Infraction_No_Copyrig.mp3` | 165.0s | 80 | 4.0/10 | `37.8s` | enérgica/comercial |
-| 12 | `04_JALJa-VVqRg_Sport_Trap_Guitar_by_Infraction_No_Copyright_M.mp3` | 128.0s | 150 | 1.0/10 | `15.2s` | enérgica/comercial |
+| 1 | `01_YUX8fUrKRNU_AIR_-_La_femme_dargent_from_Moon_Safari_-_Official_A.mp3` | 426.6s | 109 | 9.5/10 | `23.4s` | Warm Cinema |
+| 2 | `02__om0W6xzQd8_POLO_PAN_-_Canope_audio.mp3` | 276.5s | 96 | 10.0/10 | `29.4s` | Warm Cinema |
+| 3 | `03_hVW63Z_8deE_POLO_PAN_-_Dorothy_official_video.mp3` | 270.0s | 120 | 10.0/10 | `41.4s` | Warm Cinema |
+| 4 | `04_S0Q4gqBUs7c_Bonobo_-_Kerala_Official_Audio.mp3` | 243.4s | 104 | 9.7/10 | `33.5s` | Warm Cinema |
+| 5 | `05_WF34N4gJAKE_Bonobo_-_Cirrus_Official_Video.mp3` | 202.2s | 120 | 10.0/10 | `32.2s` | Warm Cinema |
+| 6 | `06_JpWHmFQvNR8_Nicola_Cruz_-_Cumbia_Del_Olvido.mp3` | 216.7s | 86 | 10.0/10 | `22.1s` | Warm Cinema |
+| 7 | `07_DY4EcyPkJ6c_Parra_For_Cuva_-_Paspatou_Official_Video.mp3` | 269.4s | 150 | 9.8/10 | `41.3s` | Warm Cinema |
 
-## Aegean & Bodrum — Balearic Sunset Organic Chill (`10_mediterranean_balearic_sunset` — 7 pistas)
-- **Marcas referentes:** Jacquemus · Anatolia Summer · Outdoor Editorial | **Voz en off:** 10/10 cálida, luminosa y moderna
-- **Uso ideal:** Tomas en playa, exteriores soleados, terrazas, luz de tarde cálida y aspiracional.
+## Minimal Analog Pulse — Runway & Dark Architecture (`07_minimal_analog_architecture` — 10 pistas)
+- **Marcas referentes:** Bang & Olufsen · Loewe · Beymen Home · Stepevi Dark Collection | **Voz en off:** Precisa y contenida para cortes arquitectónicos
+- **Uso ideal:** Alfombras negras y mármol, contraste moderno, montaje geométrico limpio.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `07_6jeWWGNuhIM_Sunny_Balcony__Joyful_Acoustic_Guitar_Music__U.mp3` | 121.0s | 109 | 9.5/10 | `34.9s` | suave/editorial |
-| 2 | `01_DAOL-x_SHdQ_FREE_Spanish_Guitar_Type_Beat_Fell_In_Love_In.mp3` | 155.0s | 120 | 7.8/10 | `52.5s` | media/con pulso |
-| 3 | `06_w9wRROvz4hg_Niles_Harvey__and_Lofi_Wolf___Mediterranean_Mo.mp3` | 131.0s | 100 | 6.5/10 | `35.1s` | enérgica/comercial |
-| 4 | `03_i96goP9aSE4_Mediterranean.mp3` | 170.0s | 80 | 5.5/10 | `30.5s` | media/con pulso |
-| 5 | `02_Oh2dc7mKfCs_free_indie_folk__acoustic_guitar__lizzy_mcalpi.mp3` | 150.0s | 71 | 5.1/10 | `23.9s` | media/con pulso |
-| 6 | `05_JLu2HkzKEYY_Mediterranean_Love_Instrumental_Spanish__Acous.mp3` | 220.0s | 133 | 3.7/10 | `55.0s` | suave/editorial |
-| 7 | `04_Wcj2pdoFyHM_FREE_Spiritual_Latin_Guitar_Type_Beat_Verano_e.mp3` | 257.0s | 86 | 2.6/10 | `55.0s` | suave/editorial |
+| 1 | `03_k64EH1m1NOw_Rival_Consoles_-_Articulation_Official_Audio.mp3` | 390.9s | 67 | 10.0/10 | `17.9s` | Warm Cinema |
+| 2 | `04__K-isImH-jc_Christian_Lffler_-_Haul_feat_Mohna.mp3` | 315.4s | 120 | 10.0/10 | `16.8s` | Warm Cinema |
+| 3 | `05_5ntcVE3AQsg_Floating_Points_-_Silhouettes_Official_Video.mp3` | 231.9s | 133 | 10.0/10 | `44.1s` | Warm Cinema |
+| 4 | `06_d89UrIkZvOM_Four_Tet_-_Lush.mp3` | 312.5s | 67 | 9.5/10 | `10.0s` | Warm Cinema |
+| 5 | `07_QpxFcMYRV08_A_New_Error.mp3` | 367.3s | 109 | 10.0/10 | `34.5s` | Warm Cinema |
+| 6 | `08_ITWK3UIT6KA_Apparat_-_Goodbye_Instrumental.mp3` | 266.0s | 86 | 10.0/10 | `37.8s` | Warm Cinema |
+| 7 | `09_nO9aot9RgQc_Max_Cooper_-_Repetition_Official_Video_By_Kevin_McGl.mp3` | 356.5s | 96 | 10.0/10 | `24.7s` | Warm Cinema |
+| 8 | `10_xF5PzY4b3eQ_Ben_Bhmer_Nils_Hoffmann_Malou_-_Breathing.mp3` | 383.3s | 120 | 10.0/10 | `33.6s` | Warm Cinema |
+| 9 | `18_7tqCc6H51jw_Kiasmos_-_Looped.mp3` | 361.5s | 120 | 10.0/10 | `25.5s` | Warm Cinema |
+| 10 | `19_HbsbieBog1c_Kiasmos_-_Blurred_Official_Music_Video.mp3` | 311.1s | 120 | 10.0/10 | `11.3s` | Warm Cinema |
 
-## Voiceover Gold — Velvet Jazzhop & Warm Beats (`11_velvet_jazzhop_voiceover_bed` — 12 pistas)
-- **Marcas referentes:** Ruggable · Zara Home · Guías & Consejos | **Voz en off:** 10/10 — Frecuencias limpias en medios que no compiten con la voz
-- **Uso ideal:** EL MEJOR COLCHÓN MUSICAL PARA VOZ EN OFF: consejos de decoración, medidas, luz blanca vs cálida.
-
-| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
-| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `01_xakBzg5atsM_massobeats_-_rose_water_royalty_free_lofi_musi.mp3` | 139.0s | 86 | 9.5/10 | `18.2s` | media/con pulso |
-| 2 | `04_7FrSki6hvzs_massobeats_-_until_then_royalty_free_lofi_musi.mp3` | 161.0s | 86 | 7.9/10 | `32.3s` | suave/editorial |
-| 3 | `07_X2t0RPT5F5I_massobeats_-_waiting_lofi_aesthetic_music.mp3` | 148.0s | 80 | 7.3/10 | `34.8s` | enérgica/comercial |
-| 4 | `08_UbwxYGj5phk_massobeats_-_chilly_royalty_free_lofi_music.mp3` | 155.0s | 75 | 7.1/10 | `12.9s` | media/con pulso |
-| 5 | `09_gdJYxSwvUWE_massobeats_-_noon_royalty_free_lofi_music.mp3` | 160.0s | 86 | 7.1/10 | `23.2s` | media/con pulso |
-| 6 | `03_hjVaS8xmWIs_massobeats_-_lavender_royalty_free_lofi_music.mp3` | 152.0s | 75 | 6.1/10 | `35.9s` | media/con pulso |
-| 7 | `06_slnUKMhcQUs_massobeats_-_warmth_royalty_free_lofi_music.mp3` | 152.0s | 75 | 5.2/10 | `32.1s` | enérgica/comercial |
-| 8 | `12_QutwEFKtvPQ_massobeats_-_taro_swirl_royalty_free_lofi_musi.mp3` | 146.0s | 80 | 4.6/10 | `16.3s` | media/con pulso |
-| 9 | `11_OAEE57AwAzc_massobeats_-_thoughts_royalty_free_lofi_music.mp3` | 157.0s | 80 | 4.3/10 | `19.3s` | media/con pulso |
-| 10 | `13_sdk9rnAg37U_massobeats_-_hillside_royalty_free_lofi_music.mp3` | 152.0s | 100 | 4.2/10 | `30.1s` | media/con pulso |
-| 11 | `02_HGMQbVfYVmI_massobeats_-_honey_jam_royalty_free_lofi_music.mp3` | 133.0s | 100 | 3.4/10 | `16.1s` | suave/editorial |
-| 12 | `05_J8n0zKQe35U_massobeats_-_midnight_royalty_free_lofi_music.mp3` | 139.0s | 150 | 3.3/10 | `26.3s` | media/con pulso |
-
-## Craft & Motion — Rhythmic World & Percussive Groove (`12_percussive_craft_world_groove` — 11 pistas)
-- **Marcas referentes:** Jaipur Rugs · cc-tapis · Oficio & Desenrollado | **Voz en off:** Muy buena para documentales ágiles de 15-25s
-- **Uso ideal:** Desenrollados dinámicos, corte ovalado a medida, lavado vintage, secuencias rápidas al beat.
+## Ads-Safe · Anatolian & Mediterranean Acoustic Organic (`08_ads_safe_anatolian_organic` — 8 pistas)
+- **Marcas referentes:** Anatolia Concept Meta Ads · Stepevi · Jaipur Rugs | **Voz en off:** 100% instrumental limpia, ideal para pauta pagada en Meta/TikTok
+- **Uso ideal:** Anuncios pagados con identidad turca/mediterránea elegante sin riesgo editorial ni música stock barata.
 
 | # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
 | :-: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | `02_WFBqnWuf6_Y_Afro_House_Instrumental_2026_SACRED_STEP_Omah.mp3` | 151.0s | 120 | 10.0/10 | `51.2s` | media/con pulso |
-| 2 | `03_bFPirKpbcTs_Kasi_Groove_Theory__South_African_3-Step__Deep.mp3` | 246.0s | 109 | 10.0/10 | `55.0s` | media/con pulso |
-| 3 | `10_44Ku7an9h-g_Afro_House_Type_Beat_2026__TRIBAL__Afro_House.mp3` | 246.0s | 63 | 10.0/10 | `33.1s` | enérgica/comercial |
-| 4 | `01_KRLx5IKkAW4_Deep_House_Type_Beat_2026__GROOVE__Afro_House.mp3` | 221.0s | 120 | 9.5/10 | `22.0s` | enérgica/comercial |
-| 5 | `05_FHw5Qb5o8Ts_Tribal_Dance_Royalty_Free_Music.mp3` | 78.0s | 109 | 9.0/10 | `42.6s` | media/con pulso |
-| 6 | `08_HGO2ypXMWc0_Percussive_Bamboo_Gamelan_-_Royalty_Free_Music.mp3` | 129.0s | 120 | 7.5/10 | `23.7s` | enérgica/comercial |
-| 7 | `06_o6nQ04J4v8o_Mixkit_-_Percussions_5_No_Copyright_MusicRoyal.mp3` | 126.0s | 86 | 6.4/10 | `50.9s` | enérgica/comercial |
-| 8 | `07_iCEw7crXh1U_Stomps_and_Claps__Percussion_Royalty_Free_Musi.mp3` | 93.0s | 63 | 6.0/10 | `50.5s` | enérgica/comercial |
-| 9 | `04_syZqyarRt0E_Ethnic_Royalty_Free_Music_by_Raspberrymusic.mp3` | 114.0s | 86 | 5.9/10 | `20.2s` | enérgica/comercial |
-| 10 | `11_N2j2wfpCJ5U_Into_The_Blue__Rhythmic_Tribal_House__Organic.mp3` | 127.0s | 133 | 5.3/10 | `38.8s` | media/con pulso |
-| 11 | `09_DDkHO50QoXM_Ancient_Festival__Epic_Tribal_Percussion_Instr.mp3` | 125.0s | 150 | 4.7/10 | `30.2s` | media/con pulso |
+| 1 | `02_YA74aXRz4UQ_Blue_Hour_in_Istanbul_Turkish_Psychedelic_Soul_Downt.mp3` | 214.1s | 89 | 10.0/10 | `21.8s` | Warm Cinema |
+| 2 | `06_ha163z6T3v8_IMAGINE_Rumba_Style_-_Acoustic_Mediterranean_Version.mp3` | 200.7s | 71 | 10.0/10 | `42.6s` | Warm Cinema |
+| 3 | `12_DZ9lwxl37-I_Taqasim_Oud_-_Maqam_Hijaz.mp3` | 253.8s | 69 | 8.4/10 | `16.6s` | Warm Cinema |
+| 4 | `13_THm2akHEFXE_Baglama_Saz_instrumental.mp3` | 229.1s | 71 | 9.5/10 | `11.2s` | Warm Cinema |
+| 5 | `15_ALrhXN9qYpI_Professional_Turkish_Ney_-_Mansur_Ney_-_LA.mp3` | 159.9s | 104 | 8.3/10 | `10.6s` | Warm Cinema |
+| 6 | `17_4JowfoNcbW4_Farazi_Kayra_Savai_-_Yayinlanmayan_Mzik_Instrumental.mp3` | 189.0s | 114 | 9.3/10 | `20.9s` | Warm Cinema |
+| 7 | `20_N2ezrR-m1OA_High_Quality_Iranian_Setar_String_Instrument_By_Zolg.mp3` | 101.7s | 100 | 8.7/10 | `17.6s` | Warm Cinema |
+| 8 | `21_bddTfyIwwxw_Cello_Oud_TAANI_Sufian_Ararah_PR.mp3` | 436.7s | 109 | 8.9/10 | `39.8s` | Warm Cinema |
+
+## Ads-Safe · Intimate Felt Piano & Solo Cello (`09_ads_safe_felt_piano_chamber` — 8 pistas)
+- **Marcas referentes:** Nordic Knots · Zara Home · Aesop (Pauta Pagada) | **Voz en off:** Máxima claridad para voz en off comercial a -14 LUFS
+- **Uso ideal:** Anuncios de pauta sobrios, ofertas de alto lujo, recorridos arquitectónicos lentos.
+
+| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
+| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
+| 1 | `01_Kv58OSmYb58_88bw_Still_Waiting_Solo_Felt_Piano_Neoclassical.mp3` | 168.6s | 141 | 9.7/10 | `17.6s` | Warm Cinema |
+| 2 | `02_oyzoGp4eCB4_The_Darkest_Cello_Music_-_Beginning_to_End.mp3` | 170.6s | 150 | 8.8/10 | `12.8s` | Warm Cinema |
+| 3 | `03_pxyQRBO5YBk_Olmaxon_Hayitova_Naylayin_Glamour_Lounge_Cover.mp3` | 308.2s | 104 | 8.7/10 | `28.5s` | Warm Cinema |
+| 4 | `04_zwzMBSsqr_0_Time_from_Inception_Hans_Zimmer_Jacobs_Piano.mp3` | 309.2s | 133 | 9.9/10 | `37.9s` | Warm Cinema |
+| 5 | `05_yzXYdrlRlAI_a_river_landscape_neo-classical_piano_orchestral_swe.mp3` | 337.2s | 65 | 9.1/10 | `17.9s` | Warm Cinema |
+| 6 | `06__o3TOEOJnlI_The_Reading_Room_Elegant_Piano_Cello_Background_Musi.mp3` | 199.6s | 133 | 9.4/10 | `13.5s` | Warm Cinema |
+| 7 | `07_9_T9h63darM_Murmuration_at_Blue_Hour_Original_Minimalist_Orchest.mp3` | 182.0s | 109 | 9.1/10 | `37.1s` | Warm Cinema |
+| 8 | `08_FoCG-WNsZio_Mariage_dAmour_-_Paul_de_Senneville_Jacobs_Piano.mp3` | 270.9s | 80 | 9.5/10 | `38.1s` | Warm Cinema |
+
+## Ads-Safe · Authentic Upright Bass & Brushed Jazz Trio (`10_ads_safe_boutique_jazz_lounge` — 8 pistas)
+- **Marcas referentes:** Vakko Home · Zara Home Holiday · Hotel Boutique (Pauta Pagada) | **Voz en off:** Excelente cama rítmica cálida para voz en off y ofertas de temporada
+- **Uso ideal:** Campañas de diciembre, showroom tours, pauta pagada con sensación de hotel 5 estrellas.
+
+| # | Archivo (`.mp3`) | Dur | BPM~ | Groove | Mejor Inicio | Energía |
+| :-: | :--- | :---: | :---: | :---: | :---: | :--- |
+| 1 | `02_H6c8rtf5sNI_Caf_Jazz_Evening_Cozy_Parisian_Swing_Vintage_French_.mp3` | 199.3s | 92 | 8.5/10 | `18.2s` | Warm Cinema |
+| 2 | `03_ii58SkzRqJc_gua_de_Beber_Bossa_Nova_-_Guitar_Bass_Duo.mp3` | 320.3s | 71 | 9.7/10 | `30.8s` | Warm Cinema |
+| 3 | `04_lf92WFw-17U_04_THE_GENTLEMAN_AT_THE_BAR_Late-Night_Jazz_Piano_Tr.mp3` | 149.7s | 150 | 10.0/10 | `28.9s` | Warm Cinema |
+| 4 | `14_z-xX54RkJjw_Till_There_Was_You_Joscho_Stephan_Trio.mp3` | 252.1s | 80 | 9.7/10 | `10.0s` | Warm Cinema |
+| 5 | `15_1dS2zflx6zM_Yenne_Lee_-_Wave_-_Antnio_Carlos_Jobim_-_Bossa_Nova_.mp3` | 201.9s | 133 | 9.7/10 | `10.0s` | Warm Cinema |
+| 6 | `17_hAItrJP7K-s_Greg_Hutchinson_Trio_7425.mp3` | 213.2s | 133 | 8.6/10 | `39.5s` | Warm Cinema |
+| 7 | `18_yHJZIUTHY7s_D_Minor_Rhodes_Groove_Smooth_Neo_Soul_Backing_Track_.mp3` | 76.9s | 100 | 9.8/10 | `10.4s` | Warm Cinema |
+| 8 | `20_W2ShdwHVeBY_Paul_Desmonds_TAKE_FIVE_played_on_a_1959_Viuda_y_Sob.mp3` | 227.5s | 83 | 8.9/10 | `16.4s` | Warm Cinema |

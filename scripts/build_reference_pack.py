@@ -382,7 +382,7 @@ Balance every weekly content batch using this global benchmark chemistry:
 - **Ready-to-Use `.ttf` Fonts (32 files):** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\brand_references\\fonts\\`
 - **Automated Scripts:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\` (`bulk_downloader.py`, `extract_frames.py`, `analyze_workflow.py`, `clip_cutter.py`, `brand_dna_extractor.py`)
 """
-(SKILL_DIR / "SKILL.md").write_text(SKILL_MD, encoding="utf-8")
+pass  # SKILL.md v6 se edita a mano en agent_skill/anatolia-creative-director/ (no regenerar: volvía a la plantilla "libertad total")
 
 # 3) Write references/offer_typography_recipes.md
 OFFER_MD_LINES = [

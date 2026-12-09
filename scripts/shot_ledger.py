@@ -16,6 +16,7 @@ Rules enforced by `check` (also printed by `pick`):
   - no shot range that the same store used in its last 6 pieces
   - at most 25 % of the shots may have been used before anywhere
   - no shot range used 3+ times in total
+  - not the same music as the store's last 2 pieces, not the same hook, not 2+ copied text lines, not the same end card style as the last piece
   - at most 40 % of the shots may come from source videos the store used in its last 6 pieces
 """
 import argparse
@@ -203,6 +204,29 @@ def cmd_pick(a):
             break
 
 
+def hook_text(spec):
+    for t in spec.get("texts", []):
+        if float(t.get("at", 9)) < 1.0:
+            parts = t.get("lines") or t.get("words") or [t.get("text") or t.get("word") or ""]
+            return " ".join(p[0] if isinstance(p, list) else str(p) for p in parts).replace("*", "").strip().lower()
+    return ""
+
+
+def copy_lines(spec):
+    out = []
+    for t in spec.get("texts", []):
+        for k in ("text", "sub", "word", "kicker", "label"):
+            if isinstance(t.get(k), str) and len(t[k]) > 3:
+                out.append(t[k].replace("*", "").strip().lower())
+        for l in t.get("lines", []) or []:
+            out.append((l[0] if isinstance(l, list) else str(l)).replace("*", "").strip().lower())
+    return out
+
+
+def words(x):
+    return set(re.findall(r"[a-záéíóúñ0-9%]+", x.lower())) - {"de", "la", "el", "en", "tu", "y", "a", "con", "para", "los", "las", "es", "un", "una"}
+
+
 def cmd_check(a):
     d = load()
     spec, shots = shots_from_spec(a.spec)
@@ -229,7 +253,25 @@ def cmd_check(a):
                    f"(different seconds of the same room still look like the same video); the limit is 40 %")
     if share > MAX_REUSED_SHARE:
         bad.append(f"{reused}/{len(shots)} shots ({share:.0%}) were used before; the limit is {MAX_REUSED_SHARE:.0%}")
-    dirs = [p.get("direction") for p in d["pieces"] if p.get("store") in (store, "all")][-3:]
+    mine = [p for p in d["pieces"] if p.get("store") in (store, "all")]
+    music = (spec.get("music") or {}).get("id", "")
+    recent_music = [p.get("music") for p in mine[-2:] if p.get("music")]
+    if music and music in recent_music and not spec.get("music_required"):
+        bad.append(f"music '{music}' was used in this store's last 2 pieces ({recent_music}): same audio again. Pick another track "
+                   f"(or set \"music_required\": true only if the brief names this song)")
+    hk = hook_text(spec)
+    for p in mine:
+        if p.get("hook") and hk and len(words(hk) & words(p["hook"])) >= max(2, 0.6 * len(words(hk))):
+            bad.append(f"hook '{hk}' is almost the same as {p['piece']} ('{p['hook']}')")
+            break
+    old_copy = {c for p in mine[-6:] for c in p.get("copy", [])}
+    rep = [c for c in copy_lines(spec) if c in old_copy and len(c) > 12]
+    if len(rep) >= 2:
+        bad.append(f"{len(rep)} text lines are copied from recent pieces: {rep[:3]}")
+    ec = (spec.get("endcard") or {}).get("style", "classic")
+    if mine and mine[-1].get("endcard") == ec and ec:
+        bad.append(f"end card style '{ec}' is the same as the store's last piece: use classic / split / type / over")
+    dirs = [p.get("direction") for p in mine][-3:]
     if spec.get("direction") and spec["direction"] in dirs:
         bad.append(f"direction '{spec['direction']}' was used in this store's last 3 pieces ({dirs}); pick another one")
     if bad:
@@ -246,7 +288,9 @@ def cmd_register(a):
     piece = a.piece or Path(a.spec).stem
     d["pieces"] = [p for p in d["pieces"] if p["piece"] != piece]
     d["pieces"].append({"piece": piece, "store": a.store or spec.get("store", "all"), "direction": a.direction or spec.get("direction", "desconocida"),
-                        "date": datetime.date.today().isoformat(), "source": str(a.spec), "shots": shots})
+                        "date": datetime.date.today().isoformat(), "source": str(a.spec), "shots": shots,
+                        "music": (spec.get("music") or {}).get("id", ""), "hook": hook_text(spec),
+                        "endcard": (spec.get("endcard") or {}).get("style", "classic"), "copy": copy_lines(spec)})
     save(d)
     print(f"registered {piece}: {len(shots)} shots")
 
