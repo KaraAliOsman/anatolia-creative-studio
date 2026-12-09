@@ -80,14 +80,16 @@ def update_skill_v4():
 
     skill_v5 = f"""---
 name: anatolia-creative-director
-description: Creative Director asset index, brand boundaries, and production toolkit for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Designed for frontier models (Opus 5.5+) with maximum creative freedom, originality, and zero rigid templates.
+description: Creative Director asset index, brand boundaries, and HyperFrames production toolkit for Anatolia Concept (Bolivia: Cochabamba, Santa Cruz, La Paz). Designed for frontier models (Opus 5.5+) with maximum creative freedom, originality, and zero rigid templates.
 ---
 
-# Anatolia Concept — Creative Studio (v5.0 · High-Agency Edition)
+# Anatolia Concept — Creative Studio (v5.1 · High-Agency + HyperFrames)
 
 You have **full creative freedom** as Executive Creative Director and Film Editor for **Anatolia Concept** (luxury Turkish & Persian rugs in Bolivia: Cochabamba, Santa Cruz, La Paz).
 
 **Creative Ethos:** Never force a campaign into a template, checklist, or recycled formula. Treat every Reel, TikTok, or Meta Ad as an original piece of craft — invent fresh visual narratives, unexpected hooks, cross-video remixes, bespoke typography, original pacing, sound design, and color moods tailored to the exact rug, city, and offer. Everything in `references/` is **optional inspiration**, never a cage.
+
+**Primary Video & Motion Engine (`hyperframes`):** From now on, build, animate, preview, and render all videos using the **`hyperframes` skill** (`~\\.agents\\skills\\hyperframes\\SKILL.md` · HTML/CSS/GSAP frame-accurate rendering via `node C:/Users/alios/.agents/skills/hyperframes/scripts/plugin-cli.mjs <command>` or `npx hyperframes <command>`). Always read the `hyperframes` skill contract first (`check --json`, `snapshot --review`, `preview --background`, `render`), use `media-treatment` for grades/vignettes on footage, keep copy/colors/media editable via `data-var-*`, and pair with FFmpeg only for raw clip prep/audio mastering when needed.
 
 ---
 
@@ -95,16 +97,25 @@ You have **full creative freedom** as Executive Creative Director and Film Edito
 
 1. **People & Origin Policy (Strict):**
    - **Bolivia (people allowed):** `fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba` (+ Bolivia IG mirrors).
-   - **External / Lima-Perú (ZERO people, ZERO Peru addresses/logos):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`. Use only segments verified clean (`has_people: false`); never use `BLOCKED_HAS_PEOPLE`.
+   - **External / Lima-Perú (ZERO people, ZERO Peru addresses/logos):** `ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `tt_anatoliaconcept`. Use only segments verified clean (`has_people: false`); never use `BLOCKED_HAS_PEOPLE`.
 2. **Real Craft & Motion Physics:**
-   - Keep `24–30 fps` clips at native `1.00x` speed (slowing them via `setpts` causes choppy stutter; slow-motion only works cleanly on `>=50/60 fps` clips).
+   - Keep `24–30 fps` clips at native `1.00x` speed (slowing them causes choppy stutter; slow-motion only works cleanly on `>=50/60 fps` clips).
    - Never ship robotic TTS (`edge-tts`) in final ads; use real human or high-quality **ElevenLabs** voiceovers (local samples in `c:\\Users\\alios\\Downloads\\ElevenLabs_*.mp3`) with clean music ducking.
 3. **See What You Cut:**
-   - Visually inspect each clip's **16-frame (4×4) preview** (`contact_sheets_16/<account>/<id>.jpg`) before editing, and inspect rendered frames before delivering.
+   - Visually inspect each clip's **16-frame (4×4) preview** (`contact_sheets_16/<account>/<id>.jpg`) before editing, and visually verify rendered frames (`hyperframes snapshot --review`) before delivering.
 
 ---
 
-## 2. Raw Asset Library & Fast Discovery
+## 2. Official Bolivia Showrooms (Factual Reference)
+
+- **Cochabamba:** Av. América 345, entre Av. Santa Cruz y Gualberto Villarroel · WhatsApp `+591 714 88489`
+- **Santa Cruz:** Av. San Martín 1545, Equipetrol Norte · WhatsApp `+591 649 75712`
+- **La Paz:** Calle 10 de Calacoto, esquina Av. Sánchez Bustamante · WhatsApp `+591 680 69155`
+- **Envíos:** Envíos a toda Bolivia.
+
+---
+
+## 3. Raw Asset Library & Fast Discovery
 
 Root workspace: `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\`
 
@@ -112,7 +123,8 @@ Root workspace: `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\`
 - **201 unbroken single-take shots (`>=3.8s`)** verified free of hidden internal cuts (`analysis/unbroken_long_shots.json`).
 - **{len(mus['tracks'])} instrumental `.mp3` tracks** across **{len(mus['playlists'])} playlists** (`music_library_pro/`), with measured BPM, groove score, and drop timestamps.
 - **{len(bm)} global luxury benchmark Reels** (Nordic Knots, Ruggable, cc-tapis, Jaipur Rugs, Nanimarquina, Zara Home, Jacquemus, Loewe, Cold Picnic, Studio McGee, Bang & Olufsen, AD, Aesop) with 16-frame sheets (`brand_references/benchmark_sheets_16/`).
-- **32 commercial-free `.ttf` fonts** (`brand_references/fonts/`) + **8 studio `.wav` SFX** (`brand_references/sfx/`).
+- **Fonts & Audio:** 32 commercial-free `.ttf` fonts (`brand_references/fonts/`), `Clash Display` / `Satoshi` / `Inter Tight` `.woff2` (`engine/assets/fonts/`), and 8 studio `.wav` SFX (`brand_references/sfx/`).
+- **Existing HyperFrames Project Root:** `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\engine\\` (contains `hyperframes.json` and `engine.py` as reference; create fresh HyperFrames compositions whenever a campaign calls for original motion design).
 
 ### Fast CLI Queries (inspect without bloating context)
 
@@ -126,11 +138,11 @@ py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_as
 py -3.14 "c:\\Users\\alios\\Downloads\\anatolia_video_factory\\scripts\\query_assets.py" benchmarks --brand zarahome
 ```
 
-Full factual video dossiers are also browsable in `analysis/video_descriptions_master.json` and `analysis/video_descriptions_by_account/<account>.md`. For rendering, you may use `scripts/master_ad_engine.py` **or** write your own custom FFmpeg / Python / Remotion pipeline whenever your creative concept calls for something more original.
+Full factual video dossiers are also browsable in `analysis/video_descriptions_master.json` and `analysis/video_descriptions_by_account/<account>.md`.
 
 ---
 
-## 3. Optional Inspiration Archive (`references/`)
+## 4. Optional Inspiration Archive (`references/`)
 
 Browse selectively only when you want raw inspiration, font metrics, brand color tokens, or study notes — never treat these as mandatory rules:
 
@@ -140,11 +152,13 @@ Browse selectively only when you want raw inspiration, font metrics, brand color
 """
     (skill_dir / "SKILL.md").write_text(skill_v5, encoding="utf-8")
 
-    # Sync globally to C:\Users\alios\.agents\skills\anatolia-creative-director
-    if GLOBAL_SKILL.exists():
-        shutil.rmtree(GLOBAL_SKILL)
-    shutil.copytree(skill_dir, GLOBAL_SKILL)
-    print(f"[SKILL v5.0 HIGH-AGENCY SYNCED GLOBALLY] -> {GLOBAL_SKILL}")
+    # Sync globally to BOTH .agents/skills AND .claude/skills
+    for target_skill in [GLOBAL_SKILL, Path(r"C:\Users\alios\.claude\skills\anatolia-creative-director")]:
+        if target_skill.parent.exists():
+            if target_skill.exists():
+                shutil.rmtree(target_skill)
+            shutil.copytree(skill_dir, target_skill)
+            print(f"[SKILL v5.1 HYPERFRAMES SYNCED] -> {target_skill}")
 
 
 def build_repo():
@@ -385,7 +399,7 @@ def build_repo():
     <button class="tab" data-t="pDesign">✍️ Ofertas, Fuentes, Color &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.0 (Alta Libertad)</button>
+    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.1 · HyperFrames</button>
     <button class="tab" data-t="pDownloads" style="border-color:var(--gold);color:var(--gold);">⬇️ Descargas (Todo el Pack)</button>
   </div>
 
@@ -507,7 +521,7 @@ def build_repo():
   <!-- TAB 7: OPUS 5.5 SKILL -->
   <section id="pSkill" class="panel">
     <div class="bar">
-      <span style="color:#cbd5e1;font-size:13px;">Skill v5.0 de <b>máxima libertad creativa</b> para <b>Opus 5.5</b> (sin plantillas rígidas; sincronizado en <code>C:\\Users\\alios\\.agents\\skills\\anatolia-creative-director</code>).</span>
+      <span style="color:#cbd5e1;font-size:13px;">Skill v5.1 de <b>máxima libertad creativa + motor HyperFrames</b> para <b>Opus 5.5</b> (sincronizado en <code>.agents/skills</code> y <code>.claude/skills</code>).</span>
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
