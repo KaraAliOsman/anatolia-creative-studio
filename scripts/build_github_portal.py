@@ -247,6 +247,8 @@ def build_repo():
     presets = json.loads((SRC / "brand_references" / "presets" / "color_grades.json").read_text(encoding="utf-8"))
     trans = json.loads((SRC / "brand_references" / "presets" / "transitions_and_motion.json").read_text(encoding="utf-8"))
     dna = json.loads((SRC / "brand_references" / "brand_dna_master.json").read_text(encoding="utf-8"))
+    rel_manifest_path = SRC / "analysis" / "release_manifest.json"
+    downloads = json.loads(rel_manifest_path.read_text(encoding="utf-8")) if rel_manifest_path.exists() else {"release_url": "https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets", "bundles": []}
     sfx_files = sorted(p.name for p in (ASSETS / "sfx").glob("*.wav"))
     skill_md = (REPO / "skill" / "anatolia-creative-director" / "SKILL.md").read_text(encoding="utf-8")
     vo_md = (REPO / "skill" / "anatolia-creative-director" / "references" / "voiceover_and_offer_playbook.md").read_text(encoding="utf-8")
@@ -262,6 +264,7 @@ def build_repo():
         "transitions": trans,
         "brands": dna["brands"],
         "sfx": sfx_files,
+        "downloads": downloads,
         "stats": {
             "total_disk_videos": len(inv),
             "unique_analyzed": len(vid_web),
@@ -383,6 +386,7 @@ def build_repo():
     <button class="tab" data-t="pTrans">⚡ Transiciones &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
     <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v5.0 (Alta Libertad)</button>
+    <button class="tab" data-t="pDownloads" style="border-color:var(--gold);color:var(--gold);">⬇️ Descargas (Todo el Pack)</button>
   </div>
 
   <!-- TAB 1: VIDEOS -->
@@ -507,6 +511,28 @@ def build_repo():
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
+  </section>
+
+  <!-- TAB 8: FULL MEDIA DOWNLOADS (GITHUB RELEASES) -->
+  <section id="pDownloads" class="panel">
+    <div class="card" style="margin-bottom:18px;"><div class="cbody">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <b style="color:var(--gold);font-size:15px;">Descargar el 100% del Pack en cualquier PC (1 solo comando)</b>
+          <div style="color:var(--muted);font-size:12.5px;margin-top:4px;">Todos los 1,088 videos <code>.mp4</code>, 48 Reels mundiales, 179 canciones PRO <code>.mp3</code>, hojas de 16 fotogramas y análisis están alojados en <b>GitHub Releases (<code>v1.0-assets</code>)</b> listos para descargar por paquete o en bloque.</div>
+        </div>
+        <a id="dlRelUrl" class="tab active" href="https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets" target="_blank" style="text-decoration:none;">Abrir Release en GitHub &rarr;</a>
+      </div>
+      <pre class="doc" id="dlCmd" style="max-height:none;padding:12px 14px;margin-top:8px;">git clone https://github.com/KaraAliOsman/anatolia-creative-studio.git
+cd anatolia-creative-studio
+.\\download_all_assets.ps1 -InstallSkill</pre>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="tab" onclick="navigator.clipboard.writeText(document.getElementById('dlCmd').textContent);this.textContent='✅ Comando copiado';setTimeout(()=>this.textContent='📋 Copiar comando Windows',1400)">📋 Copiar comando Windows</button>
+        <span style="color:var(--muted);font-size:11.5px;align-self:center;">Opciones rápidas: <code>-OnlyCore</code> (música + 48 Reels + análisis) · <code>-OnlyBolivia</code> (solo cuentas Bolivia) · Mac/Linux: <code>./download_all_assets.sh</code></span>
+      </div>
+    </div></div>
+    <div id="dlSummary" style="color:var(--gold);font-weight:700;margin-bottom:12px;font-size:13px;"></div>
+    <div class="grid" id="dlGrid"></div>
   </section>
 </div>
 
@@ -640,6 +666,26 @@ async function bootApp() {{
   docAntiSlop.textContent = p.docs.antislop_md;
   docVoice.textContent = p.docs.vo_md;
   docSkill.textContent = p.docs.skill_md;
+
+  // Downloads tab (GitHub Releases v1.0-assets)
+  const dls = (p.downloads && p.downloads.bundles) ? p.downloads.bundles : [];
+  const totalGb = (dls.reduce((a, b) => a + (b.size_mb || 0), 0) / 1024).toFixed(2);
+  dlSummary.textContent = `${{dls.length}} paquetes descargables directos en GitHub Releases · Total: ${{totalGb}} GB`;
+  dlGrid.innerHTML = dls.map(b => {{
+    const badge = b.policy === 'PEOPLE_OK' ? '<span class="b b-full">Bolivia · Personas SÍ</span>'
+      : b.policy === 'NO_PEOPLE' ? '<span class="b b-trim">Solo Producto · Sin Personas</span>'
+      : '<span class="b b-gold">' + esc(b.policy) + '</span>';
+    return `<div class="card"><div class="cbody">
+      <div style="display:flex;justify-content:space-between;gap:6px;align-items:center;">
+        <span class="tag">${{esc(b.group)}}</span>
+        <span style="color:var(--gold);font-weight:700;font-size:12px;">${{b.size_mb}} MB</span>
+      </div>
+      <b style="color:#fff;font-size:13.5px;">${{esc(b.title)}}</b>
+      <div>${{badge}} <span class="tag">${{esc(b.filename)}}</span></div>
+      <div style="color:var(--muted);font-size:11.5px;">${{esc(b.description)}}</div>
+      <a class="tab active" href="${{b.url}}" target="_blank" style="text-align:center;text-decoration:none;margin-top:6px;">⬇️ Descargar ZIP (${{b.size_mb}} MB)</a>
+    </div></div>`;
+  }}).join('');
 }}
 
 function polTag(p) {{
@@ -763,6 +809,20 @@ Sistema profesional de dirección creativa, referencias mundiales, activos tipog
   - **Catálogo completo de {len(mus_web['tracks'])} canciones PRO** en **{len(mus_web['playlists'])} playlists** (archivos `.mp3` locales instalados con `scripts/taste_music_installer.py` + `scripts/music_library_v2_expand.py`).
   - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **6 Color Grades FFmpeg** + **7 Transiciones y Puentes J-Cut/L-Cut**.
   - **Suite completa de automatización (`scripts/`)**: `query_assets.py`, `master_ad_engine.py`, `bulk_downloader.py`, `extract_frames_16.py`, `taste_music_installer.py`, `analyze_workflow.py`.
+
+## Descargar el 100% de los Videos (.mp4) y Música (.mp3) desde GitHub
+
+Todos los archivos pesados (**1,088 videos `.mp4` propios**, **48 Reels mundiales `.mp4`**, **179 pistas `.mp3` PRO**, y **1,088 hojas de 16 fotogramas**) están empaquetados y listos en [**GitHub Releases (`v1.0-assets`)**](https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets).
+
+### Instalación completa en 1 comando (Windows PowerShell)
+```powershell
+git clone https://github.com/KaraAliOsman/anatolia-creative-studio.git
+cd anatolia-creative-studio
+.\\download_all_assets.ps1 -InstallSkill
+```
+- Solo música + 48 Reels + análisis: `.\\download_all_assets.ps1 -OnlyCore`
+- Solo cuentas oficiales Bolivia + música + análisis: `.\\download_all_assets.ps1 -OnlyBolivia`
+- Mac / Linux: `./download_all_assets.sh`
 """
     (REPO / "README.md").write_text(readme, encoding="utf-8")
     (REPO / ".gitignore").write_text("*.mp4\n*.mp3\n*.mkv\n__pycache__/\n.tmp_*\n", encoding="utf-8")
