@@ -59,11 +59,11 @@ def prep(key, a, b, look):
 
 
 # ------------------------------------------------------------------ audio
-def mix(sid, total, music, m_start, m_gain=-3.0, mute_until=0.0, fade_in=0.4, vo=(), sfx=()):
+def mix(sid, total, music, m_start, m_gain=-3.0, mute_until=0.0, fade_in=0.4, vo=(), sfx=(), pre=0.0):
     """vo: [(archivo, seg, echo:bool)]; sfx: [(archivo, seg, gain_db)]. Música baja 9 dB bajo la voz (rampa 0,2 s)."""
     ins = ["-ss", f"{m_start:.3f}", "-t", f"{total + 0.3:.3f}", "-i", str(music)]
     fc = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-17:TP=-2:LRA=9,volume={m_gain}dB[m0]"]
-    gate = f"volume='if(lt(t\\,{mute_until:.3f})\\,0\\,1)':eval=frame," if mute_until else ""
+    gate = f"volume='if(lt(t\\,{mute_until:.3f})\\,{pre}\\,1)':eval=frame," if mute_until else ""
     spans, labels = [], []
     k = 1
     for f, at, echo in vo:
@@ -91,7 +91,7 @@ def mix(sid, total, music, m_start, m_gain=-3.0, mute_until=0.0, fade_in=0.4, vo
         duckf = f"volume='1-0.645*{duck}':eval=frame,"
     else:
         duckf = ""
-    fc.append(f"[m0]{gate}{duckf}afade=t=in:st={mute_until:.3f}:d={fade_in},afade=t=out:st={total - 2.2:.3f}:d=2.2[m]")
+    fc.append(f"[m0]{gate}{duckf}afade=t=in:st={0 if pre else mute_until:.3f}:d={fade_in},afade=t=out:st={total - 2.2:.3f}:d=2.2[m]")
     if labels:
         fc.append("[m]" + "".join(labels) + f"amix=inputs={len(labels) + 1}:normalize=0[mx]")
         last = "[mx]"
@@ -206,16 +206,15 @@ NEUTRAL = "eq=contrast=1.04:saturation=0.95,curves=all='0/0.025 1/0.975'"
 # ================================================================== E60 · Ningún eco
 def build_E(store):
     st = engine.STORES[store]
-    LAND = 8.45  # la alfombra "cae": entra el golpe de Kiasmos
+    LAND = 6.05  # la alfombra "cae": entra el golpe de Kiasmos
     shots = [
-        {"key": None, "d": 2.4},                                                     # negro: "una sala sin alfombra suena así."
-        {"key": "ig_casalfombras/DURgdzDjtST", "a": 0.05, "b": 1.82, "d": 1.75},     # la sala vacía, piso desnudo
+        {"key": "fb_anatoliaconcept_lp/1053169369672448", "a": 19.3, "b": 21.08, "d": 1.75},  # cuadro 0: pasillo de mármol desnudo
         {"key": "fb_anatoliabolivia/1332169862148719", "a": 5.0, "b": 7.45, "d": 2.45},  # se desenrolla
         {"key": "fb_anatoliabolivia/1332169862148719", "a": 7.55, "b": 9.4, "d": 1.85},
         {"key": "ig_casalfombras/DURgdzDjtST", "a": 18.4, "b": 20.25, "d": 1.8},     # la misma sala, con alfombra
         {"key": "fb_anatoliabolivia/927652095509916", "a": 0.5, "b": 4.3, "d": 3.75},
-        {"key": None, "d": 3.9},                                                     # oferta en negro
-        {"key": "fb_AnatoliaconceptSC/1783166466350578", "a": 5.0, "b": 8.0, "d": 2.9},  # fechas
+        {"key": "fb_AnatoliaconceptSC/1783166466350578", "a": 5.0, "b": 8.95, "d": 3.9},  # oferta sobre la sala
+        {"key": "fb_anatoliabolivia/927652095509916", "a": 12.0, "b": 14.95, "d": 2.9},  # fechas
         {"key": None, "d": 3.5},                                                     # cierre
     ]
     css = """
@@ -226,17 +225,24 @@ def build_E(store):
 #off .a { font: 600 128px Inst; letter-spacing: -0.02em; line-height: 1; }
 #off .b { font: 500 40px Inst; margin-top: 30px; letter-spacing: 0; color: rgba(255,255,255,.85); }
 #t3 { top: 1300px; }
+#t1 { top: 1260px; color: #1b1814; text-shadow: none; font-weight: 600; }
+#vel { left: 0; top: 0; width: 1080px; height: 1920px; background: #000; z-index: 58; }
 """
-    over = ['<div class="o e1" id="t1">una sala sin alfombra<br />suena así.</div>',
+    over = ['<div class="o" id="vel"></div>',
+            '<div class="o e1" id="t1" style="opacity:1">una casa sin alfombras<br />suena así.</div>',
             '<div class="o e1 sh" id="t2">que se escuche la familia,<br />no el piso.</div>',
             '<div class="o" id="off"><div class="a">hasta 60%</div><div class="b">en alfombras turcas y persas</div></div>',
             '<div class="o e1 sh" id="t3">del 15 al 31 de diciembre</div>']
-    js = [show("#t1", 0.0, 2.3, 0.12), show("#t2", 10.5, 13.95), show("#off", 14.2, 17.85, 0.25), show("#t3", 18.1, 20.75)]
+    O, D = 11.6, 15.5  # inicio de la oferta y de las fechas
+    js = ['  tl.to("#t1", { opacity: 0, duration: 0.15, ease: "none" }, 1.6);',
+          show("#t2", 8.1, 11.55), show("#off", O + 0.2, D - 0.05, 0.25), show("#t3", D + 0.25, 18.35),
+          f'  tl.fromTo("#vel", {{ opacity: 0 }}, {{ opacity: 0.42, duration: 0.3, ease: "none" }}, {O:.3f});',
+          f'  tl.to("#vel", {{ opacity: 0, duration: 0.3, ease: "none" }}, {D - 0.1:.3f});']
     music = MP / "07_minimal_analog_architecture" / "18_7tqCc6H51jw_Kiasmos_-_Looped.mp3"
-    audio = lambda total: mix(f"E60_{store}", total, music, 15.9 - LAND, m_gain=-1.0, mute_until=LAND - 0.04, fade_in=0.03,
-                              vo=[(vo("C_01"), 0.45, True), (vo("C_04"), 14.15, False), (vo("C_05"), 18.1, False), (vo("C_06"), 21.0, False)],
-                              sfx=[(SFX / "fabric_unroll_swell.wav", 4.15, -10), (SFX / "sub_drop_obsidian.wav", LAND - 0.02, -8)])
-    return assemble(f"E60_{store}", st, shots, NEUTRAL, css, over, js, audio, end_at=20.8)
+    audio = lambda total: mix(f"E60_{store}", total, music, 15.9 - LAND, m_gain=-1.0, mute_until=LAND - 0.04, fade_in=1.5, pre=0.22,
+                              vo=[(vo("C_01"), 0.3, True), (vo("C_04"), O + 0.2, False), (vo("C_05"), D + 0.2, False), (vo("C_06"), 18.7, False)],
+                              sfx=[(SFX / "fabric_unroll_swell.wav", 1.75, -10), (SFX / "sub_drop_obsidian.wav", LAND - 0.02, -8)])
+    return assemble(f"E60_{store}", st, shots, NEUTRAL, css, over, js, audio, end_at=18.4)
 
 
 # ================================================================== L60 · La lista del 24
