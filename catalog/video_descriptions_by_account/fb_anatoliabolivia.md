@@ -1,4 +1,4 @@
-# Catálogo de Descripciones y Contexto — `fb_anatoliabolivia` (99 videos únicos)
+# Catálogo de Descripciones y Contexto — `fb_anatoliabolivia` (103 videos únicos)
 
 - **Origen:** Anatolia Concept Bolivia (Facebook) (Cochabamba / Bolivia)
 - **Política de Personas:** PERSONAS PERMITIDAS (cuenta oficial Bolivia)
@@ -39,6 +39,22 @@
 - **Producto y Cámara:** Colores: `` | Estilos: `moderna abstracta` | Cámara: Plano en movimiento lento (paneo, tilt y desplazamiento) sin cortes de escena detectados. Formato vertical 9:16 (720x1280). Sin texto, logo ni música identificable (audio presente, -12,9 dB de media).
 - **Post Original:** https://m.facebook.com/watch/?v=758268968970473&_rdr
 
+## `fb_anatoliabolivia/1146536517566349` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 23.03s · 476x636 @ 30.0fps · 176 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2025-11-25):** Anatolia Concept on Reels
+- **Tramos Disponibles:** `0.0–23.03s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.facebook.com/anatoliabolivia/videos/1146536517566349/
+
+## `fb_anatoliabolivia/1563541768372058` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 7.06s · 360x360 @ 30.0fps · 234 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2024-11-06):** Anatolia Concept on Reels
+- **Tramos Disponibles:** `0.0–7.06s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.facebook.com/anatoliabolivia/videos/1563541768372058/
+
 ## `fb_anatoliabolivia/569306829336455` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 30.77s · 720x1280 @ 30.0fps · 182 vistas | Texto incrustado: `no`
 - **Descripción Visual:** Toma continua y sin textos de un living luminoso con sofá crema en L y mesa de madera rústica sobre una alfombra abstracta en tonos gris, crema y toques ocre.
@@ -47,6 +63,14 @@
 - **Planos Continuos (`scdet`):** `0.5–14.0s` (13.5s continuo)
 - **Producto y Cámara:** Colores: `gris carbón, crema, amarillo ocre, marrón madera` | Estilos: `abstracta moderna, trazos contemporáneos` | Cámara: Paneo orbital lento y acercamiento continuo muy estable
 - **Post Original:** https://m.facebook.com/watch/?v=569306829336455&_rdr
+
+## `fb_anatoliabolivia/708914912289551` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 8.41s · 720x720 @ 30.0fps · 91 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2025-12-16):** Anatolia Concept on Reels
+- **Tramos Disponibles:** `0.0–8.41s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.facebook.com/anatoliabolivia/videos/708914912289551/
 
 ## `fb_anatoliabolivia/815567013612406` — Revelación de Comedor
 - **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 9.07s · 720x1280 @ 60.0fps · 240 vistas | Texto incrustado: `no`
@@ -205,6 +229,14 @@
 - **Tramos Disponibles:** `2–22s` (personas OK): Presentador explicando servicios y asesoría en el pasillo principal del showroom (con texto fijo en pantalla). ; `51–55.5s` (personas OK): Presentador cerrando el mensaje frente a pilas de alfombras y sobre alfombra colorida.
 - **Producto y Cámara:** Colores: `azul, beige, verde, blanco, marrón` | Estilos: `clásico, moderno, étnico` | Cámara: cámara fija en el showroom con corte a otro ángulo en tienda al final
 - **Post Original:** https://m.facebook.com/watch/?v=1659301368165623&_rdr
+
+## `fb_anatoliabolivia/1612262936048059` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 114.52s · 1080x1920 @ 25.0fps · 175 vistas | Texto incrustado: `sí`
+- **Descripción Visual:** Video navideño familiar en casa sobre alfombras clásicas de sala, intercalando detalles del árbol de Navidad, un plano limpio de alfombra y una tarjeta final de felicitación.
+- **Contexto Original (2024-12-21):** Anatolia Concept te desea felices fiestas
+- **Tramos Disponibles:** `55–60s` (limpio): Plano detalle limpio de alfombra clásica beige con tonos terracota sin personas ni texto. ; `42–48s` (personas OK): Escena familiar navideña con dos niñas sentadas sobre alfombra clara en la sala.
+- **Producto y Cámara:** Colores: `beige, terracota, rojo, verde, dorado` | Estilos: `clásico, vintage, desgastado` | Cámara: cámara en mano con planos familiares, detalles navideños y transiciones por disolvencia
+- **Post Original:** https://m.facebook.com/watch/?v=1612262936048059&_rdr
 
 ## `fb_anatoliabolivia/1031611241251239` — Acción de Desenrollado de Alfombra
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=8/10 · 37.27s · 720x1280 @ 30.0fps · 133 vistas | Texto incrustado: `no`

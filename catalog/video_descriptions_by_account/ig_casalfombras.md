@@ -1,4 +1,4 @@
-# Catálogo de Descripciones y Contexto — `ig_casalfombras` (91 videos únicos)
+# Catálogo de Descripciones y Contexto — `ig_casalfombras` (262 videos únicos)
 
 - **Origen:** Referencia externa @casalfombras (Instagram) (Externa / Perú (SOLO PRODUCTO))
 - **Política de Personas:** PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente
@@ -23,6 +23,62 @@
 - **Producto y Cámara:** Colores: `beige, gris, azul, blanco` | Estilos: `geométrica moderna, contemporánea abstracta, clásica azul, efecto mármol` | Cámara: Paneo orbital y desplazamiento suave a baja altura recorriendo las capas de alfombras
 - **Post Original:** https://www.instagram.com/reel/DgqlsCEN9w5/
 
+## `ig_casalfombras/DAorgRsSFRE` — Revelación de Comedor
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 7.68s · 720x1280 @ 30.0fps · 32 likes | Texto incrustado: `no`
+- **Descripción Visual:** Comedor elegante con alfombra redonda texturizada.
+- **Contexto Original (2024-10-02):** El toque final para tu comedor consíguelo con nuestras alfombras. 🤩 Hasta 40% de descuento en todos nuestros modelos. ¡Conoce nuestro catálogo enviándonos un mensaje! 📩 · . · .
+- **Tramos Disponibles:** `0.0–7.68s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, white, wood` | Estilos: `modern, minimalist` | Cámara: static_pan
+- **Post Original:** https://www.instagram.com/reel/DAorgRsSFRE/
+
+## `ig_casalfombras/DGT_VelOMiW` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 27.07s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido por sala moderna con alfombra de diseño neutro.
+- **Contexto Original (2025-02-20):** Av Iquitos 694 la victoria lima.. tel 940122700
+- **Tramos Disponibles:** `0.0–27.07s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, beige, marble` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DGT_VelOMiW/
+
+## `ig_casalfombras/DIAAQrRO1jX` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 38.03s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Sala amplia con alfombra estilo mármol en tonos grises.
+- **Contexto Original (2025-04-03):** Video by casalfombras
+- **Tramos Disponibles:** `0.0–38.03s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, black, white` | Estilos: `modern, marble_effect` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DIAAQrRO1jX/
+
+## `ig_casalfombras/DJm_s8ES3Xe` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 22.0s · 360x640 @ 30.0fps · 809 likes | Texto incrustado: `no`
+- **Descripción Visual:** Decoración de sala moderna con alfombra texturizada.
+- **Contexto Original (2025-05-13):** Es muy fácil decorar su sala.Primero tener medidas de sus muebles y unas fotos referencias de su ambiente y listo ✅, solo falta elegir el modelo segun su gusto. · Tu hogar merece estas bellezas😉 · Contáctanos por WhatsApp ☺️ Cel: 928485786 Dirección de correo:Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Tramos Disponibles:** `0.0–10.0s` (limpio):  ; `13.0–22.0s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, white` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DJm_s8ES3Xe/
+
+## `ig_casalfombras/DKM5LP1tdVS` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 19.13s · 360x640 @ 30.0fps · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Sala moderna con sofá curvo y alfombra abstracta gris.
+- **Contexto Original (2025-05-28):** Elegante! 😍 · Hay de para todo el ambiente del interior de casa ,para convertirla exclusiva !Confianos! 😇 · Contáctanos por WhatsApp Cel: 928485786 · Dirección de la tienda :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Tramos Disponibles:** `0.0–19.13s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, black, white` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DKM5LP1tdVS/
+
+## `ig_casalfombras/DKswGeBNtYa` — Revelación de Comedor
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 36.38s · 360x640 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Comedor elegante con mesa de vidrio y alfombra moderna.
+- **Contexto Original (2025-06-09):** Es muy fácil decorar su sala.Primero tener medidas de sus muebles y unas fotos referencias de su ambiente y listo ✅, solo falta elegir el modelo segun su gusto. · Tu hogar merece estas bellezas😉 · Contáctanos por WhatsApp ☺️ Cel: 928485786 Dirección :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)#alfombrasturcas #diseñodeinteriores #diseñodeinteriores #hogarconestilo
+- **Tramos Disponibles:** `0.0–36.38s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, dark_wood` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DKswGeBNtYa/
+
+## `ig_casalfombras/DLBLzzKSqni` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 14.6s · 720x1280 @ 30.0fps · 14 likes | Texto incrustado: `no`
+- **Descripción Visual:** Sala cálida con alfombra de diseño sutil y mesa de centro.
+- **Contexto Original (2025-06-17):** Consiéntete haciendo un lindo cambio en tu vida hoy 🍀🦋 · Contáctanos por WhatsApp ☺️ Cel: 928485786 Dirección :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Tramos Disponibles:** `0.0–14.6s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, beige, wood` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DLBLzzKSqni/
+
 ## `ig_casalfombras/DSk-E7lgegZ` — Revelación de Dormitorio
 - **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 12.9s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
 - **Descripción Visual:** Recorrido limpio y sin personas por un dormitorio moderno de madera y cama crema, mostrando cómo viste el espacio una alfombra clara con líneas grises y detalles turquesa y dorados, con un destello de transición a mitad del clip.
@@ -30,6 +86,462 @@
 - **Tramos Disponibles:** `0–5.8s` (limpio): Paneo inicial y plano general del dormitorio moderno con alfombra clara puesta bajo la cama ; `7.2–12.9s` (limpio): Planos medios y detalle de textura y borde turquesa de la alfombra junto a la cama
 - **Producto y Cámara:** Colores: `blanco crema, gris, azul petróleo, dorado, madera clara` | Estilos: `modernas minimalistas, lineales texturizadas` | Cámara: paneos suaves y acercamientos fluidos recorriendo el dormitorio y la alfombra
 - **Post Original:** https://www.instagram.com/reel/DSk-E7lgegZ/
+
+## `ig_casalfombras/C3JuasXNJOI` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.77s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-02-10):** Summer Collection ✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C3JuasXNJOI/
+
+## `ig_casalfombras/C3REMcwNJZz` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 15.14s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-02-12):** 50% en Alfombras Turcas Seleccionadas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C3REMcwNJZz/
+
+## `ig_casalfombras/C3YyjLfpN9B` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 31.09s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-02-15):** Llegaron Modelos Nuevos de Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C3YyjLfpN9B/
+
+## `ig_casalfombras/C3_SLkFJIgq` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 27.96s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-01):** Enamorate de Nuestra Linea Exclusiva de Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C3_SLkFJIgq/
+
+## `ig_casalfombras/C3jA9rYJBlq` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.72s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-02-19):** Variedad de Modelos de Alfombras Turcas te esperan✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C3jA9rYJBlq/
+
+## `ig_casalfombras/C44JU0LJlln` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 18.23s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-24):** Visitanos y encuentra nuestra gran variedad de Alfombras Turcas Exclusivas para tu Hogar✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda turca 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C44JU0LJlln/
+
+## `ig_casalfombras/C4JlZJApLRx` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 27.75s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-05):** Exclusividad a tus pies✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C4JlZJApLRx/
+
+## `ig_casalfombras/C4RT8xqJMMs` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.29s · 720x1280 @ 30.0fps · 14 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-08):** Alfombras de Alta Gama✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C4RT8xqJMMs/
+
+## `ig_casalfombras/C4ZCgxZpI7b` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.57s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-11):** Elegancia y Exclusividad Garantizada con Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C4ZCgxZpI7b/
+
+## `ig_casalfombras/C4gwkRvJ2TF` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.24s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-14):** Para una mejor vista, hacemos la correcta instalacion en tu hogar✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C4gwkRvJ2TF/
+
+## `ig_casalfombras/C4rN3GspXNm` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.77s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-19):** El Lujo a tus pies✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C4rN3GspXNm/
+
+## `ig_casalfombras/C57Vz54NFbU` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 5.85s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-19):** Dias de Locura!! Del 18 al 30 de Abril 20% de Descuento en toda la Tienda. ✨ · Solicita más información vía WhatsApp · 📲 +51 928 485 786 · ¡Ven a visitarnos! 👇 · Alfombras Turcas de Anatolia! · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a Todo el Peru ✈️
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C57Vz54NFbU/
+
+## `ig_casalfombras/C5KHSZ3p-GR` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.27s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-03-31):** Descubre el Lujo a tus Pies con nuestra Coleccion Exclusiva de Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda turca 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C5KHSZ3p-GR/
+
+## `ig_casalfombras/C5SGLtjNHbD` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.27s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-03):** Suavidad y Elegancia a Tus Pies✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C5SGLtjNHbD/
+
+## `ig_casalfombras/C5ZjK1zJEai` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 15.72s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-06):** Las Alfombras mas Elegantes del Mundo las encuentras en Casa Alfombras Sehrazat✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C5ZjK1zJEai/
+
+## `ig_casalfombras/C5kINw5Nhdp` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 5.11s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-10):** Tenemos Variedad de Diseños Exclusivos traidos desde Turquia para ti✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C5kINw5Nhdp/
+
+## `ig_casalfombras/C5rwMvkNRG_` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.0s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-13):** Alfombras Exclusivas de Turquia✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C5rwMvkNRG_/
+
+## `ig_casalfombras/C6M5JfXph5L` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 20.36s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-04-25):** Te ayudamos la Alfombra Correcta para tu Hogar✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda de Alfombras Turcas👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C6M5JfXph5L/
+
+## `ig_casalfombras/C74iXJgJmeb` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 39.23s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-06-06):** Para lograr una decoración armoniosa, recomendamos elegir primero la alfombra, ya que establece la base de colores y estilos del ambiente. A partir de ahí, puede seleccionar otros elementos decorativos que complementen y realcen el conjunto.😌🙌 · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · ¡Esperamos su visita pronto para brindarle una atención excepcional!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C74iXJgJmeb/
+
+## `ig_casalfombras/C7Mbyw2uahX` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.0s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-05-20):** ¡Oferta especial en Alfombras Turcas de Anatolia! · Aproveche un 10% de descuento en todas sus compras al pagar en efectivo o mediante transferencia. Renueve sus espacios con nuestras alfombras de alta calidad. · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · ¡No deje pasar esta oportunidad! #alfombrasturcas #decoraciónturca #arteturco #estiloturco #alfombrashechasaam
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C7Mbyw2uahX/
+
+## `ig_casalfombras/C7X0pZ-JYZc` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 35.93s · 720x1280 @ 29.9fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-05-25):** ¡Oferta especial en Alfombras Turcas de Anatolia! · Aproveche un 10% de descuento en todas sus compras al pagar en efectivo o mediante transferencia. Renueve sus espacios con nuestras alfombras de alta calidad. · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · ¡No deje pasar esta oportunidad!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C7X0pZ-JYZc/
+
+## `ig_casalfombras/C7ZhrOSAfXd` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 51.63s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-05-25):** Video by casalfombras
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C7ZhrOSAfXd/
+
+## `ig_casalfombras/C7c4dGVp1jG` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.21s · 720x1280 @ 24.0fps · 11 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-05-27):** ✨ **Descubre la Elegancia Natural** ✨ · Nos complace presentar nuestra colección de alfombras de seda de bambú, una combinación perfecta de lujo y sostenibilidad. 🌿 · 🌟 **Características Destacadas:** · - **Textura Suave:** La seda de bambú ofrece una sensación increíblemente suave y delicada bajo tus pies. · - **Brillo Natural:** Añade un toque de elegancia con su brillo natural y su apariencia sofisticada. · - **Sostenibilidad:** Hechas de bambú cultivado de manera sostenib
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C7c4dGVp1jG/
+
+## `ig_casalfombras/C7nHIAwJylM` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 30.63s · 720x1280 @ 30.0fps · 11 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-05-30):** ¡Alfombra,tal como la has deseado😉 ! · Totalmente tejidas, fáciles de limpiar, anti alérgicas y anti ácaros, son la combinación perfecta de estilo y comodidad para cualquier espacio. · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C7nHIAwJylM/
+
+## `ig_casalfombras/C8KigDRpF3t` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 45.73s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-06-13):** Tenemos una gran variedad para todo el ambiente de su hogar, ven a visitanos! 😊🙌 · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · ¡Esperamos su visita pronto para brindarle una atención excepcional!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C8KigDRpF3t/
+
+## `ig_casalfombras/C8nZCYFJNsy` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 40.27s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-06-24):** Todavía no ha visitado a nuestra tienda? 😯 · No se preocupe! Todavía tenemos disponibilidad de estos modelos y mucho más... · Estamos en el distrito La Victoria, Les esperamos😁👍 · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C8nZCYFJNsy/
+
+## `ig_casalfombras/C98wVhWN-J6` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.67s · 360x640 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-07-28):** Casa Alfombras, tu respuesta en mejores alfombras!
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C98wVhWN-J6/
+
+## `ig_casalfombras/C9N6ncAy68L` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 30.27s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-07-09):** ✨ LLEGO GRAN OFERTA ✨ · Obtén 30% descuento con pago de efectivo o transferencia en la mayoría de nuestros productos! · Para la mayor información ℹ️ deja un mensaje al Dm o WhatsApp 📱 · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · #alfombrasturcas #decoraciónturca #arteturco #estiloturco #alfombrashechasaamano #diseñoturco #hogarconestilo #alfombrasartesanales #cult
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C9N6ncAy68L/
+
+## `ig_casalfombras/C9gRFHjJHGy` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 45.23s · 720x1280 @ 30.0fps · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-07-17):** Una viaje corta entre gran variedad de bellezas✨ · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786 · #alfombrasturcas #decoraciónturca #arteturco #estiloturco #alfombrashechasaamano #diseñoturco #hogarconestilo #alfombrasartesanales #culturaturca #estilodevidaturco #diseñodeinteriores #decoracióndelhogar #artehechoamano #alfombrasvintage #artesaniaturca #turquía #tradici
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C9gRFHjJHGy/
+
+## `ig_casalfombras/C9yM-LBpA82` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 41.2s · 360x640 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Primer plano estético de alfombra de alta calidad con excelente textura y diseño.
+- **Contexto Original (2024-07-23):** ¡Renueva tu hogar con nuestras elegantes alfombras! · Estamos aquí en Lima para ofrecerle buen calidad de alfombra😃👌 · Totalmente tejidas🪡, fáciles de limpiar🫧, anti alérgicas y anti ácaros ✖️, son la combinación perfecta de estilo y comodidad para cualquier espacio. · 📍 Av. Iquitos 694, La Victoria · ⏰ Lunes a Sábado de 9am a 6pm · 📦 Envíos a todo el Perú · Para más información, contáctenos por WhatsApp: +51 928 485 786
+- **Tramos Disponibles:** `0.0–0.0s` (limpio): 
+- **Producto y Cámara:** Colores: `neutral, beige` | Estilos: `modern, minimalist` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C9yM-LBpA82/
+
+## `ig_casalfombras/DOE9878jkMz` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.7s · 360x640 @ 30.0fps · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-01):** Asesoría que marca la diferencia 😌 · No solo ofrecemos alfombras, ofrecemos una · experiencia personalizada. Nuestro equipo te guía · para que encuentres la pieza ideal que transforme · tu hogar. · 📩 Visítanos y descubre todas las opciones que · tenemos para ti. · Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOE9878jkMz/
+
+## `ig_casalfombras/DOPUisCDkF2` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.33s · 360x640 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-05):** El detalle que transforma 🛋️ · Cada ambiente tiene su encanto, pero con una · alfombra turca se convierte en un espacio lleno de · distinción, elegancia y estilo incomparable. · 📩 Escríbenos y conoce nuestro catálogo · exclusivo o ven a visitarnos a nuestra tienda física · en Av. Iquitos 694, La Victoria y encuentra la · pieza que tu ambiente necesita. · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOPUisCDkF2/
+
+## `ig_casalfombras/DOXDgjLDpoB` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 25.0s · 360x640 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-08):** Una alfombra no es solo decoración, es el alma · de tu sala. 🏡✨ Descubre toda la variedad de · modelos y calidades con nosotros. · Transforma tu espacio en un ambiente lleno de · estilo y armonía. · 📩 Visítanos y descubre todas las opciones que · tenemos para ti. · Av. Iquitos 694, La Victoria · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOXDgjLDpoB/
+
+## `ig_casalfombras/DOgmpVdDjKe` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.74s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-12):** No todas las piezas son iguales… algunas se · convierten en protagonistas. ✨ · Nuestras alfombras exclusivas son diseño, calidad · y elegancia para toda la vida. · 📩 Visítanos o escríbenos y descubre todas las · alfombras que tenemos para ti. · Av. Iquitos 694, La Victoria · . · . · . · #decoracion #salas #alfombrasturcas
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOgmpVdDjKe/
+
+## `ig_casalfombras/DOoa3jZjk_-` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.34s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-15):** Renovar tu casa nunca fue tan fácil. Encuentra alfombras turcas con acabados de lujo y la mejor variedad para cada espacio. 🏡 · 📩 Pide hoy mismo nuestro catálogo virtual y acércate a nuestra tienda en Av. Iquitos 694 – La Victoria. · . · . · #alfombras #alfombrasturcas #decoracion
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOoa3jZjk_-/
+
+## `ig_casalfombras/DOyk5BrjtfD` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.93s · 360x640 @ 30.0fps · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-19):** Tu hogar merece un detalle especial! Alfombras · turcas que combinan calidad, diseño y tradición. · El complemento perfecto para cada ambiente. · 📩 Solicita nuestro catálogo virtual y visítanos en · Av. Iquitos 694 – La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DOyk5BrjtfD/
+
+## `ig_casalfombras/DP6pC__jiny` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 17.75s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-17):** Donde el diseño se convierte en elegancia y lujo 🤩 No son simples alfombras. Son piezas que elevan tu hogar, reflejan tu estilo y perduran en el tiempo. · Haz que cada rincón hable de elegancia. · 📞 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual · 📍 O visítanos en Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DP6pC__jiny/
+
+## `ig_casalfombras/DPEuRs1ju73` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.2s · 360x640 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-26):** Las alfombras turcas no solo decoran: transforman. 🤩 · Diferentes colores, estilos y acabados que harán de tu hogar un espacio único. · Aprovecha ahora nuestro 20% de descuento. · 📩 Escríbenos y recibe nuestro catálogo virtual o visítanos en Av. Iquitos 694 – La Victoria. ¡Delivery disponible en todo el Perú! · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DPEuRs1ju73/
+
+## `ig_casalfombras/DPM4vnojobY` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.04s · 360x640 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-09-29):** Transforma tu hogar en un espacio único, donde cada rincón cuente una historia. · Con nuestras alfombras turcas, tu casa se llena de calidez, estilo y personalidad. · 📲 Escríbenos al 928 485 786 para solicitar nuestro catálogo virtual o visítanos en Av. Iquitos 694, La Victoria · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DPM4vnojobY/
+
+## `ig_casalfombras/DPXTgv5jjWp` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 24.6s · 360x640 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-03):** Los espacios que inspiran se construyen con · piezas únicas. 🤩 · Descubre la elegancia y autenticidad de nuestras · alfombras turcas y renueva tu casa con estilo. · 📲 Escríbenos al 928 485 786 para recibir el · catálogo virtual o acércate a Av. Iquitos 694, La · Victoria · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DPXTgv5jjWp/
+
+## `ig_casalfombras/DPesgO9jkJJ` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 35.7s · 360x640 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-06):** Descubre la belleza y tradición detrás de cada · alfombra turca ✨ · Modelos únicos, llenos de arte y calidez para · transformar tu hogar. · 📲 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual o visítanos en Av. Iquitos 694, La · Victoria · . · . · . · #decoracion #disenodeinteriores #hogar #hogarconestilo
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DPesgO9jkJJ/
+
+## `ig_casalfombras/DPpYv6iDnAa` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 18.12s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-10):** Un toque de elegancia puede cambiarlo todo 🌿 Explora nuestras alfombras turcas premium y descubre cómo elevar cada rincón de tu hogar. · 📩 Solicita nuestro catálogo virtual al 928 485 · 786 o visítanos en Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DPpYv6iDnAa/
+
+## `ig_casalfombras/DQ4nfvtjrTr` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 22.2s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-10):** Renueva tu hogar con el arte y la elegancia de las · alfombras turcas 🕌✨ Cada pieza está tejida con historia, diseño y una calidad que transforma cualquier ambiente. · Descubre la alfombra perfecta para darle vida y calidez a tus espacios. · 📍 Av. Iquitos 694, La Victoria · 💬 Escríbenos y recibe el catálogo completo · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQ4nfvtjrTr/
+
+## `ig_casalfombras/DQCW1hWjtVw` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.65s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-20):** Cada espacio cuenta una historia… haz que la tuya brille con el arte y la textura de nuestras alfombras turcas. Encuéntralas hoy hasta con 40% de descuento en modelos seleccionados. Diseños que transforman ambientes y despiertan · emociones. ✨ · 📞 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual · 📍 O visítanos en Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQCW1hWjtVw/
+
+## `ig_casalfombras/DQMj0MMjic8` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 30.07s · 360x640 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-24):** Renueva tus espacios con la armonía y el encanto de · nuestras alfombras turcas. El complemento perfecto para dar calidez y personalidad a tu hogar. 💫 Solo hasta el 26 de octubre disfruta de descuentos hasta del 40% menos. ¡Descúbrelos tu mismo! · 📞 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual. · 📍 O visítanos en Av. Iquitos 694, La Victoria · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQMj0MMjic8/
+
+## `ig_casalfombras/DQVRflUjsHZ` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.81s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-28):** ¡Aprovecha hasta 50% de descuento en modelos seleccionados! 🔝😎 · Cada una de nuestras alfombras turcas es una · expresión de arte, tradición y elegancia atemporal. · Tejidas con precisión y alma, transforman cualquier espacio en un reflejo de sofisticación, calidez y carácter. Porque un hogar con historia comienza desde el suelo. ✨ · 📞 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual · 📍 O visítanos en Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQVRflUjsHZ/
+
+## `ig_casalfombras/DQfY1BmjvyY` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 15.51s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-10-31):** Cuando el arte se vuelve parte de tu hogar, todo · cambia. Descubre la sofisticación y calidez de nuestras · auténticas alfombras turcas. 💫 · 📞 Escríbenos al 928 485 786 y recibe nuestro · catálogo virtual · 📍 O visítanos en Av. Iquitos 694, La Victoria · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQfY1BmjvyY/
+
+## `ig_casalfombras/DQzgsCODkko` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.21s · 720x1280 @ 30.0fps · 1 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-08):** Redescubre tu hogar con la elegancia y calidez de las · alfombras turcas ✨ Cada diseño está pensado para transformar tus espacios con estilo, textura y ese · toque único que marca la diferencia. · Y ahora, aprovecha hasta 50% de descuento en modelos seleccionados. Es el momento ideal para elegir la alfombra perfecta y renovar tu ambiente con calidad y buen gusto. · 📍 Visítanos en Av. Iquitos 694, La Victoria · 💬 Escríbenos y recibe nuestro catálogo virtual · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DQzgsCODkko/
+
+## `ig_casalfombras/DR4yaUBjkJq` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 40.93s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-12-05):** El detalle que cambia todo está más cerca de lo que imaginas. Texturas que invitan, colores que fluyen con la luz y diseños que elevan cualquier ambiente. La alfombra perfecta para tu sala, comedor o dormitorio te espera. · 📍 Av. Iquitos 694, La Victoria · 💬 Pide aquí el catálogo virtual · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DR4yaUBjkJq/
+
+## `ig_casalfombras/DRCvYfQjlD5` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.93s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-14):** Tu espacio merece una pieza que hable por sí sola. 🌿 Las alfombras turcas fusionan estilo, color y elegancia para elevar cada rincón de tu hogar. Explora nuestra colección y descubre cómo un detalle puede cambiarlo todo. · 📍 Av. Iquitos 694, La Victoria · 💬 Escríbenos para recibir el catálogo · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRCvYfQjlD5/
+
+## `ig_casalfombras/DRLKkazDgzr` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 20.4s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-17):** tu espacio con piezas que cambian la · energía de tu hogar. · Alfombras turcas que enamoran por su textura, · diseño y presencia. · 📍 Av. Iquitos 694, La Victoria · 💬 Escríbenos y recibe el catálogo completo · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRLKkazDgzr/
+
+## `ig_casalfombras/DRUw7orjv1U` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 25.37s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-21):** Colores que envuelven, texturas que conquistan y · diseños que elevan tu estilo. 🤩 · Date el gusto de renovar con elegancia. 🛋 · 📍 Av. Iquitos 694, La Victoria · 💬 Escríbenos y recibe el catálogo completo · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRUw7orjv1U/
+
+## `ig_casalfombras/DRdSDwbDin8` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.53s · 720x1280 @ 30.0fps · 21 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-24):** Cada espacio tiene su esencia, y la alfombra correcta la potencia. · Descubre texturas únicas, colores que abrazan la luz y diseños que transforman la energía de tu hogar desde el primer vistazo. ¡Seguimos con 20% de descuento en todos nuestros modelos! · 📍 Visítanos en Av. Iquitos 694, La Victoria · 💬 Escríbenos para ver el catálogo virtual · . · . · . · #alfombras #alfombrasdediseño #alfombrasturcas #decoracion
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRdSDwbDin8/
+
+## `ig_casalfombras/DRmybFLDmTU` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 25.93s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-11-28):** Para renovar tu hogar no necesitas grandes cambios: solo la pieza correcta. Nuestras alfombras turcas traen calidez, diseño y carácter a cualquier ambiente —así de simple. · 📍 Visítanos en Av. Iquitos 694, La Victoria · 💬 Solicita el catálogo por WhatsApp · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRmybFLDmTU/
+
+## `ig_casalfombras/DRvYZQEDvfR` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 18.1s · 1080x1920 @ 30.0fps · 74 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-12-02):** Los ambientes cambian cuando eliges la pieza · correcta. Nuestras alfombras turcas elevan la vibra de tu · hogar con texturas que enamoran, colores que · iluminan y diseños que hablan por ti. Encuentra la · que hará que tu espacio respire distinto. Mira lo bien qué combinan con los muebles de @saloni_peru · 💬 Pide nuestro catálogo virtual y descubre todo lo que tenemos para tu hogar. · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DRvYZQEDvfR/
+
+## `ig_casalfombras/DSBYZJTjjW5` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.17s · 1080x1920 @ 30.0fps · 70 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-12-08):** Cuando un detalle transforma todo el ambiente, lo notas al instante. Nuestras alfombras turcas en este espacio de @saloni_peru aportan calidez, estilo y ese toque especial. · Haz que tu sala, dormitorio o comedor se sientan realmente tuyos. · 📍 Av. Iquitos 694, La Victoria · 💬 Solicita nuestro catálogo virtual · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DSBYZJTjjW5/
+
+## `ig_casalfombras/DSK1itVDhUi` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 24.6s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2025-12-12):** Hay ambientes que cambian por completo con la · textura adecuada. · Nuestras alfombras turcas aportan armonía, estilo · y una sensación acogedora que se siente desde · el primer paso. · Elige la pieza ideal y redescubre tu hogar. · 📍 Av. Iquitos 694, La Victoria · 💬 Pide nuestro catálogo virtual · . · . · .
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/DSK1itVDhUi/
 
 ## `ig_casalfombras/DSTRA2vjjnE` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.7s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
@@ -39,15 +551,6 @@
 - **Producto y Cámara:** Colores: `blanco, gris, negro, mostaza, madera` | Estilos: `redonda moderna, distressed abstracto` | Cámara: cortes dinámicos con paneos cortos y cambio de ángulos en sala
 - **Post Original:** https://www.instagram.com/reel/DSTRA2vjjnE/
 
-## `ig_casalfombras/DTLcmhojnqX` — Acción de Desenrollado de Alfombra
-- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.42s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `no`
-- **Descripción Visual:** Secuencia limpia sin personas donde se desenrollan y superponen varias alfombras turcas beige, gris desgastado y burdeos clásico sobre piso parquet.
-- **Contexto Original (2026-01-06):** Nuestras alfombras turcas clásicas combinan arte, tradición y presencia para convertir cualquier ambiente en un espacio con carácter y elegancia real. Asesoría personalizada vía mensaje. Catálogo virtual disponible. · 📍 Av. Iquitos 694, La Victoria · . · . · . · . · #alfombras #alfombrasturcas #deco #diseñodeinteriores
-- **Tramos Disponibles:** `0.5–8.8s` (limpio): Desenrollado consecutivo de alfombras beige, crema y medallón burdeos clásico sin personas ; `11–19s` (limpio): Planos limpios de alfombras clásicas burdeos y vintage gris superpuestas con flecos
-- **Planos Continuos (`scdet`):** `0.5–8.8s` (8.3s continuo)
-- **Producto y Cámara:** Colores: `beige, crema, burdeos, gris` | Estilos: `turca clásica con medallón, vintage desgastada` | Cámara: Movimientos suaves en picado acompañando el desenrollado y paneos entre capas
-- **Post Original:** https://www.instagram.com/reel/DTLcmhojnqX/
-
 ## `ig_casalfombras/DUJAfk-Dv_6` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 8.47s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
 - **Descripción Visual:** Recorrido ágil y sin personas por múltiples alfombras turcas y persas tradicionales extendidas y colgadas en el showroom, destacando colores vivos y flecos.
@@ -55,6 +558,22 @@
 - **Tramos Disponibles:** `0.2–6.4s` (limpio): Vistas limpias de alfombras tradicionales en piso de madera (terracota, verde, negro floral y caucásica) ; `6.8–8.3s` (limpio): Toma limpia de exhibidor con alfombra azul marino colgada y alfombras con flecos dobladas
 - **Producto y Cámara:** Colores: `rojo terracota, azul marino, negro, turquesa, verde` | Estilos: `persa floral árbol de la vida, kilim rayas tradicionales, caucásica geométrica` | Cámara: Paneos cortos y planos picados continuos recorriendo alfombras en tienda
 - **Post Original:** https://www.instagram.com/reel/DUJAfk-Dv_6/
+
+## `ig_casalfombras/Dg0G9wtNL7l` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 29.03s · 1080x1920 @ 30.0fps · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Muestra elegante de alfombra turca en ambiente moderno.
+- **Contexto Original (2026-12-11):** Hay estilos que sorprenden a primera vista. 🤎 · Diseños con personalidad, combinaciones únicas y detalles que hacen la diferencia. Descubre nuevas opciones para darle carácter a tus espacios. · 📍 Av. Iquitos 694, La Victoria. · 📩 Solicita nuestro catálogo por mensaje y conoce toda la colección.
+- **Tramos Disponibles:** `0.0–5.0s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris` | Estilos: `Moderno, Geométrico` | Cámara: Panorámica suave
+- **Post Original:** https://www.instagram.com/reel/Dg0G9wtNL7l/
+
+## `ig_casalfombras/DGHL6LNuwrZ` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=7/10 · 9.33s · 720x1280 @ 30.0fps · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras colgantes tradicionales y persas.
+- **Contexto Original (2025-02-15):** #alfombrasturcas #diseñodeinteriores #alfombras · Escríbenos: 940122700 · Visitanos: ave Iquitos 694 La Victoria Lima
+- **Tramos Disponibles:** `0.0–9.33s` (limpio): 
+- **Producto y Cámara:** Colores: `red, blue, gold` | Estilos: `classical, traditional, patchwork` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DGHL6LNuwrZ/
 
 ## `ig_casalfombras/DSx2BOVAZso` — Detalle Macro de Textura y Tejido
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=7/10 · 21.19s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
@@ -192,6 +711,830 @@
 - **Producto y Cámara:** Colores: `gris, crema, beige, rojo burdeos` | Estilos: `moderna abstracta, geométrica, relieve hojas, clásica persa` | Cámara: Cámara en mano con cortes dinámicos entre planos medios y detalle de texturas
 - **Post Original:** https://www.instagram.com/reel/DfH_Pk1NxmX/
 
+## `ig_casalfombras/CgM7amQgD8n` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 12.1s · 720x1280 @ 30.0fps · 72 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Primeros planos de alfombra abstracta con detalles en tonos dorados.
+- **Contexto Original (2022-07-19):** Video by casalfombras
+- **Tramos Disponibles:** `0.0–12.1s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, blue, gold` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CgM7amQgD8n/
+
+## `ig_casalfombras/CuhgRumg3eb` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 35.99s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra de alta gama con diseño sofisticado para transformar espacios.
+- **Contexto Original (2023-07-10):** ¡Dale un toque de estilo y confort a tu hogar con nuestra increíble alfombra! 🏠✨ Confeccionada con materiales de alta calidad, esta alfombra moderna transformará cualquier espacio en un oasis de elegancia. Su diseño único y detalles decorativos la convierten en una pieza imprescindible para aquellos que buscan un ambiente acogedor y sofisticado. ¡Deja que nuestra alfombra se convierta en el centro de atención de tu decoración! 😍✨
+- **Tramos Disponibles:** `0.0–35.99s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, gold, brown` | Estilos: `modern, luxurious` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CuhgRumg3eb/
+
+## `ig_casalfombras/DFGf7XThOrd` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 46.28s · 360x640 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Comparativa visual entre poliéster y seda de bambú en sala amoblada.
+- **Contexto Original (2025-01-21):** Poliester o seda?
+- **Tramos Disponibles:** `0.0–46.28s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, brown, grey` | Estilos: `modern, luxury` | Cámara: slow_pan
+- **Post Original:** https://www.instagram.com/reel/DFGf7XThOrd/
+
+## `ig_casalfombras/DHOUAZJOrdv` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 21.55s · 360x640 @ 30.0fps · 10 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Primer plano poético de los hilos y texturas de una alfombra turca.
+- **Contexto Original (2025-03-15):** Cada hilo, cada color, cada detalle… Es Amor… · Esta alfombra no es solo un decoracion, es una obra maestra tejida con historia y pasión. ¡Dale un toque de elegancia y calidez a tu espacio! · 📍 Disponible ahora en Avenida Iquitos 694 La Victoria Escríbenos a 940122700 · #AlfombrasConEstilo #decoraciónexclusiva
+- **Tramos Disponibles:** `0.0–21.55s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, silver` | Estilos: `luxury, geometric` | Cámara: macro_pan
+- **Post Original:** https://www.instagram.com/reel/DHOUAZJOrdv/
+
+## `ig_casalfombras/DKIiWROSdvx` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 34.77s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra clásica y auténtica en tonos vino y beige.
+- **Contexto Original (2025-05-26):** Clásica ,autentica...😮‍💨 · Contáctanos por WhatsApp Cel: 928485786 Dirección de la tienda :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Tramos Disponibles:** `0.0–5.0s` (limpio):  ; `10.0–15.0s` (limpio):  ; `20.0–34.77s` (limpio): 
+- **Producto y Cámara:** Colores: `burgundy, beige, gold` | Estilos: `classical, vintage` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DKIiWROSdvx/
+
+## `ig_casalfombras/DLI5rY6S5UO` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 27.77s · 360x640 @ 30.0fps · 11 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra redonda con tonos de la tierra y textura abstracta.
+- **Contexto Original (2025-06-20):** Colores de la tierra siempre es moda ✨🤎🤍🩶 · Cualquier modelo se puede convertir en redonda o otras formas de su diseño. · Contáctanos por WhatsApp ☺️ Cel: 928485786 Dirección :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue) #alfombraredonda #alfombraparasala
+- **Tramos Disponibles:** `0.0–27.77s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, earth_tones` | Estilos: `luxury, round` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DLI5rY6S5UO/
+
+## `ig_casalfombras/DMGpG9ruact` — Acción de Desenrollado de Alfombra
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 10.58s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Detalle de alfombra marmoleada con despliegue de rollo.
+- **Contexto Original (2025-07-14):** Detalles que hacen la diferencia. 💫 · Descubre nuestras alfombras turcas únicas.😌 · 📍Visítanos en nuestra tienda en Av. Iquitos 694, La Victoria solicita nuestro catálogo y compra desde donde estés. 🤝🏻
+- **Tramos Disponibles:** `0.0–2.5s` (limpio):  ; `5.0–10.58s` (limpio): 
+- **Producto y Cámara:** Colores: `white, grey` | Estilos: `modern, marble_effect` | Cámara: closeup
+- **Post Original:** https://www.instagram.com/reel/DMGpG9ruact/
+
+## `ig_casalfombras/DNOkWkAOoFC` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 16.1s · 360x640 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Tips de decoración: cómo elegir la alfombra perfecta para tu espacio.
+- **Contexto Original (2025-08-11):** Elegir la alfombra perfecta es más que · decoración… es encontrar esa pieza que hará que · tu hogar se sienta 100% tuyo 🏠✨ · ¿Quieres ver cuál iría para tu espacio? · 📩 Escríbenos para ver el catálogo virtual · 🚚 Delivery a todo el Perú · . · . · . · #alfombras #decoracion #alfombrasturcas #diseñodeinteriores
+- **Tramos Disponibles:** `2.5–12.0s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, wood` | Estilos: `modern, scandinavian` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DNOkWkAOoFC/
+
+## `ig_casalfombras/DNyKx3FXCc9` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 26.29s · 720x1280 @ 30.0fps · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Alfombra clásica de gran formato en tonos vino tinto y crema.
+- **Contexto Original (2025-08-25):** Descubre la alfombra que cambiará tu hogar ✨ · Una alfombra turca no es solo decoración, es una · pieza de arte que eleva la armonía y la calidez de · cada ambiente. · Aprovecha nuestro 20% de · descuento en toda la tienda y elige la que mejor · refleje tu estilo. · 📩 Escríbenos para recibir nuestro catálogo o · visítanos en nuestra tienda física y vive la experiencia · de elegir tu alfombra ideal en persona · . · . · #alfombrasdediseño #alfombrasturcas #diseñointeriorperu #h
+- **Tramos Disponibles:** `0.0–3.8s` (limpio):  ; `5.0–26.29s` (limpio): 
+- **Producto y Cámara:** Colores: `burgundy, cream` | Estilos: `classical, ornate` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DNyKx3FXCc9/
+
+## `ig_casalfombras/DO7AqIgDhF9` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=9/10 · 10.51s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recorrido por múltiples salas con diferentes estilos de alfombras.
+- **Contexto Original (2025-09-22):** Tu casa merece un detalle que hable de estilo y buen gusto. ✨ Descubre nuestras alfombras turcas: diseños modernos, clásicos y en todos los tamaños que transformarán tus ambientes. · 👉 Aprovecha el 20% de descuento y renueva tu sala, comedor o dormitorio. · 📩 Escríbenos para recibir el catálogo virtual o visítanos en Av. Iquitos 694 – La Victoria. Delivery a todo el Perú. · . · .
+- **Tramos Disponibles:** `0.0–10.51s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, grey, beige` | Estilos: `modern, geometric, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DO7AqIgDhF9/
+
+## `ig_casalfombras/C_OMbn1pGXD` — Revelación de Dormitorio
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 7.01s · 360x640 @ 24.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra shaggy de alta suavidad para dormitorios acogedores.
+- **Contexto Original (2024-08-28):** ¡Es hora de escoger tu nueva alfombra! 👀 Explora nuestra selección para ti y añade un toque de frescura a tu hogar. 🛋 · . · . · .
+- **Tramos Disponibles:** `0.0–7.01s` (limpio): 
+- **Producto y Cámara:** Colores: `white, silver` | Estilos: `shaggy, soft` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C_OMbn1pGXD/
+
+## `ig_casalfombras/DM9EeQquJ28` — Transformación Antes y Después
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=9/10 · Hook=8/10 · 16.13s · 360x640 @ 30.0fps · 19 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Transformación visual de sala al agregar alfombra turca.
+- **Contexto Original (2025-08-05):** Mira cómo cambia el ambiente con solo agregar · una alfombra 😍 · La sala se siente más cálida, más completa y con · muchísimo más estilo ✨ · Estas son alfombras turcas originales. · Elegantes, resistentes y con diseños que se · adaptan a cualquier hogar 🧡 · ¿Te imaginas una así en tu sala? · 📩 Escríbenos para ver el catálogo virtual · 🚚 Delivery a todo el Perú · . · . · #alfombras #alfombrasturcas #hogar #hogares
+- **Tramos Disponibles:** `0.0–16.13s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, blue, beige` | Estilos: `modern, patchwork` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DM9EeQquJ28/
+
+## `ig_casalfombras/Cv91g33txJH` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 17.95s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Anuncio de 50% de descuento en bella alfombra turca seleccionada.
+- **Contexto Original (2023-08-15):** Tenemos los Mejores Precios del Peru!! 50% de Descuento en esta bella Alfombra Turca para tu Hogar!!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–17.95s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, gold` | Estilos: `modern, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cv91g33txJH/
+
+## `ig_casalfombras/CvNVWTht862` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 19.16s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Descuentos de hasta 50% en colección Şehrazat durante todo el mes.
+- **Contexto Original (2023-07-27):** Alfombras Şehrazat te regala increibles descuentos hasta con el 50% por todo este mes en alfombras seleccionadas. · Alfombras Turcas decorativas · ✨Esperamos su visita pronto!✨ · Los horarios de atención son de lunes a sábado/ 9.00am - 5.45pm · Av. Iquitos 694, La Victoria, Perú · . · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–19.16s` (limpio): 
+- **Producto y Cámara:** Colores: `red, gold` | Estilos: `sehrazat, turkish` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CvNVWTht862/
+
+## `ig_casalfombras/CvpP-kkNgw1` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 28.7s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Promoción especial de agosto con descuentos de hasta 50% en alfombras turcas.
+- **Contexto Original (2023-08-07):** Tienes Todo lo que Necesitas , Empieza a Hacer!! Por todo el mes de agosto tenemos alfombras turcas hasta con 50% de descuento!!. · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–28.7s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, grey` | Estilos: `modern, turkish` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CvpP-kkNgw1/
+
+## `ig_casalfombras/Cw2d218uEoi` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 10.77s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recordatorio de hasta 50% de descuento en alfombras turcas seleccionadas.
+- **Contexto Original (2023-09-06):** Ya lo sabes!! Hasta 50% de Descuentos en Alfombras Turcas Seleccionadas!! · Los esperamos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492
+- **Tramos Disponibles:** `0.0–10.77s` (limpio): 
+- **Producto y Cámara:** Colores: `red, gold` | Estilos: `turkish, selected` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cw2d218uEoi/
+
+## `ig_casalfombras/CwAdQ7xN72r` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 9.75s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Oferta especial de alfombra turca a mitad de precio hoy.
+- **Contexto Original (2023-08-16):** Hoy llevate esa Bella Alfombra Turca a Mitad de Precio!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.75s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, gold` | Estilos: `turkish, luxury` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CwAdQ7xN72r/
+
+## `ig_casalfombras/DItyE92xPeI` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=9/10 · 50.04s · 360x640 @ 30.0fps · 61 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Demostración tactile de texturas y cambio de tonalidad a 45 grados.
+- **Contexto Original (2025-04-21):** Whatsapp: 928 485 786 · Dirección: Av iquitos 694 La Victoria Lima Perú #alfombra #decoracionhogar #decoraciónhogar #alfombrasturcas #remodelar #diseñointeriores #disenointeriores #alfombradecorativa #alfombratejida #alfombrabonita #alfombramoderna #alfombradormitorio #alfombrasala #alfombraparaniños #alfombraparaninos #modacasa #decorar Música: Electric Bloom Músico: VN Video Editor
+- **Tramos Disponibles:** `0.0–7.0s` (limpio):  ; `45.0–50.04s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, blue, white` | Estilos: `modern, shaggy` | Cámara: handheld_closeup
+- **Post Original:** https://www.instagram.com/reel/DItyE92xPeI/
+
+## `ig_casalfombras/C-8BsOrJ3Nj` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.68s · 360x640 @ 24.0fps · 10 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-08-21):** Dale un extra a tu decoración con nuestras alfombras llenas de color y personalidad. 🤗 ¡Visítanos en nuestra tienda y enamórate de todos los modelos que tenemos para ti! ✨ · 📍 Av. Iquitos 694, La Victoria 15033 · . · . · .
+- **Tramos Disponibles:** `0.0–13.68s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C-8BsOrJ3Nj/
+
+## `ig_casalfombras/C-DnBIjSMtU` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.59s · 1080x1920 @ 24.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-07-30):** Alfombras con los tonos, formas y tamaños justos para tu espacio soñado. Escríbenos un mensaje para conocer nuestro catálogo 📩
+- **Tramos Disponibles:** `0.0–11.59s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C-DnBIjSMtU/
+
+## `ig_casalfombras/C-Nwlt5JgUJ` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 23.65s · 360x640 @ 30.0fps · 15 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-08-03):** Es nuestro tarea asegurarnos de que usted reciba a sus invitados con estas bellezas en su hogar y tenga un hogar feliz y cómodo 😌🙏 · #alfombraroja #decohome #interiordesign
+- **Tramos Disponibles:** `0.0–23.65s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C-Nwlt5JgUJ/
+
+## `ig_casalfombras/C-kxIwWpYjX` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.9s · 360x640 @ 24.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-08-12):** Encuentra la alfombra perfecta para cada espacio de tu hogar en Casa Alfombdas. ¡Envíanos un mensaje · para ver nuestras colecciones! · 📍 Av. Iquitos 694, La Victoria, Lima
+- **Tramos Disponibles:** `0.0–21.9s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C-kxIwWpYjX/
+
+## `ig_casalfombras/C-vK2xDJNUe` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.63s · 360x640 @ 24.0fps · 11 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-08-16):** Tenemos diseños modernos y clásicos para cada estilo. 🤩 Encuentra tu nueva alfombra con nosotros. ¡Disfruta las súper promociones disponibles! 😎 · . · . · .
+- **Tramos Disponibles:** `0.0–9.63s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C-vK2xDJNUe/
+
+## `ig_casalfombras/C04kZh3pcVm` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.51s · 1080x1920 @ 30.0fps · 41 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-15):** Por todo Diciembre aprovecha nuestros descuento navideños que no se volveran a repetir✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–14.51s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C04kZh3pcVm/
+
+## `ig_casalfombras/C0J6pIvuGvY` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.4s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-11-27):** Aporta Encanto a tu espacio con estas Bellas Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–10.4s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C0J6pIvuGvY/
+
+## `ig_casalfombras/C0XDyv8J2ND` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 8.64s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-02):** El Mejor Regalo para ustedes por Fiestas Navideñas · 20% en toda la tienda por todo el Mes de Diciembre✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–8.64s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C0XDyv8J2ND/
+
+## `ig_casalfombras/C0hJBm4Oyih` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.13s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-06):** Apresurate en adquirir una Alfombra Turca al Mejor Precio✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.13s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C0hJBm4Oyih/
+
+## `ig_casalfombras/C12w4Jxph3m` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.81s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-08):** Alfombras Originales de Turquia✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria
+- **Tramos Disponibles:** `0.0–14.81s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C12w4Jxph3m/
+
+## `ig_casalfombras/C1FDw3muqu1` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.38s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-20):** 50% en Alfombras Turcas por todo Diciembre✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–12.38s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1FDw3muqu1/
+
+## `ig_casalfombras/C1KLo5aurh-` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.52s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-22):** Calidad que mereces al Mejor Precio ✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.52s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1KLo5aurh-/
+
+## `ig_casalfombras/C1N99vKNaNX` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 7.69s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-24):** Casa Alfombras te desea Feliz Navidad y Prospero año Nuevo, nos vemos en tienda Fisica el dia Martes de 9am a 5.45pm✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria
+- **Tramos Disponibles:** `0.0–7.69s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1N99vKNaNX/
+
+## `ig_casalfombras/C1cgR9WOeS5` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 17.69s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2023-12-29):** Precios de Infarto por Todo Diciembre✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–17.69s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1cgR9WOeS5/
+
+## `ig_casalfombras/C1lNtyUNIqH` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 27.84s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-02):** Casa Alfombras Te Desea un Feliz y Prospero Año Nuevo ✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria
+- **Tramos Disponibles:** `0.0–27.84s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1lNtyUNIqH/
+
+## `ig_casalfombras/C1xNBxlpemw` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 20.83s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-06):** 50% en Alfombras Turcas seleccionadas por todo Enero✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria
+- **Tramos Disponibles:** `0.0–20.83s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C1xNBxlpemw/
+
+## `ig_casalfombras/C253oU6Joyb` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.26s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-02-03):** Nuevas Colecciones de Alfombras Turcas 2024✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–13.26s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C253oU6Joyb/
+
+## `ig_casalfombras/C2BCGc6JYU7` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.55s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-12):** New Colecction 2024 Alfombras Turcas✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria
+- **Tramos Disponibles:** `0.0–19.55s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2BCGc6JYU7/
+
+## `ig_casalfombras/C2LZ3jkpBIF` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.49s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-16):** Llevate esta bella Alfombra Turca a mitad de precio✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.49s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2LZ3jkpBIF/
+
+## `ig_casalfombras/C2TJcHFpjmE` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 18.85s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-19):** Diseños exclusivos en Casa Alfombras✨ · No esperes mas y aprovecha nuestras increibles promociones de Enero. · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–18.85s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2TJcHFpjmE/
+
+## `ig_casalfombras/C2a_jEtJVq0` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 24.89s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-22):** Ultimos Dias de Ofertas en Alfombras Turcas, corre que se terminan✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–24.89s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2a_jEtJVq0/
+
+## `ig_casalfombras/C2isPRtJKg-` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.57s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-25):** Alfombras naturales solo en Casa Alfombras Sehrazat✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–10.57s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2isPRtJKg-/
+
+## `ig_casalfombras/C2qbfCRJa_g` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.79s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-28):** Las Alfombras Turcas brindan el toque de Elegancia que necesita tu Hogar✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–14.79s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2qbfCRJa_g/
+
+## `ig_casalfombras/C2yKV87J7Ui` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.43s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-01-31):** Alfombras Turcas Brindan Elegancia a tu Hogar✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–9.43s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C2yKV87J7Ui/
+
+## `ig_casalfombras/C33y926NRKR` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.21s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-02-28):** Te gustaria una Alfombra Turca Exclusiva para tu Hogar?✨ · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–13.21s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C33y926NRKR/
+
+## `ig_casalfombras/C3BmQ9np3MR` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.44s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de alfombras turcas de alta calidad.
+- **Contexto Original (2024-02-06):** Summer Collection ✨ · Alfombras Turcas en Peru!! · Escríbenos a nuestro WhatsApp! · 📲 +51 928 485 786 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm. · Hacemos envios a todo el Peru!
+- **Tramos Disponibles:** `0.0–13.44s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Gris, Multicolor` | Estilos: `Moderno, Persa, Minimalista` | Cámara: Panorámica suave y acercamiento de detalles
+- **Post Original:** https://www.instagram.com/reel/C3BmQ9np3MR/
+
+## `ig_casalfombras/C_-_Zyip2-o` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.58s · 360x640 @ 30.0fps · 9 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de alfombras modernas y elegantes para la sala con patrones geométricos.
+- **Contexto Original (2024-09-16):** ¡Estamos seguros que todas te encantarán! 🤗 Visítanos en nuestra tienda y conoce todos los modelos que tenemos para tus ambientes 🤩 · . · . · . · #alfombras #alfombrasmodernas #decoracion #decohome
+- **Tramos Disponibles:** `0.0–9.58s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, grey, cream` | Estilos: `modern, geometric` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/C_-_Zyip2-o/
+
+## `ig_casalfombras/CbLRBcsgCHB` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 29.82s · 720x1280 @ 30.0fps · 11 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recorrido por la tienda mostrando múltiples opciones de alfombras apiladas.
+- **Contexto Original (2022-03-16):** Video by casalfombras
+- **Tramos Disponibles:** `0.0–29.82s` (limpio): 
+- **Producto y Cámara:** Colores: `multi, beige` | Estilos: `mixed` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CbLRBcsgCHB/
+
+## `ig_casalfombras/Cc5gPS9A6fX` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 59.99s · 720x1270 @ 30.0fps · 19 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación completa de nuevas colecciones Xhantos, Quadro y Superrose.
+- **Contexto Original (2022-04-28):** Nuevos modelos de las colecciones Xhantos ,Quadro ,Superrose,Shaggy ✨ puede visitar a nuestra tienda o por vía de WhatsApp puede pedir su producto, le enviaremos su alfombra hasta su domicilio.Tambien hacemos servicio de enviar a provincias. · Nos ubicamos Av.Iquitos 694 La Victoria WhatsApp : +51 916 596 492 · Le esperamos 😃🙌🏻
+- **Tramos Disponibles:** `0.0–59.99s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, beige, gold` | Estilos: `xhantos, quadro, shaggy` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cc5gPS9A6fX/
+
+## `ig_casalfombras/Cel316BAmVE` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.56s · 720x1280 @ 30.0fps · 27 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Renovación de energía y estilo en ambientes modernos con alfombras turcas.
+- **Contexto Original (2022-06-09):** Alfombras Turcas decorativas · Las alfombras turcas cambian el ambiente en tu hogar. Renueva la energía positiva del ambiente desde cero🍃✨. Le da color y vida a tu hogar❤️🧡💛💚💙💜🤎🖤🤍♥️. Visita nuestra tienda o puedes pedir tu alfombra para tu hogar por vía de WhatsApp📱, el envío es gratis 😃 · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–12.56s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, blue` | Estilos: `modern, minimalist` | Cámara: static
+- **Post Original:** https://www.instagram.com/reel/Cel316BAmVE/
+
+## `ig_casalfombras/CfpSjKCJ0-s` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 31.37s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de la colección Quadro con diseños geométricos modernos.
+- **Contexto Original (2022-07-05):** Alfombras Turcas decorativas · La colección Quadro · ✨Esperamos su visita pronto!✨ · Los horarios de atención son de lunes a sábado/ 9.00am - 5.45pm · Av. Iquitos 694, La Victoria, Perú · . · . · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–31.37s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, silver` | Estilos: `quadro, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CfpSjKCJ0-s/
+
+## `ig_casalfombras/CgClyqAALfJ` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 35.57s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas que transforman la atmósfera del hogar.
+- **Contexto Original (2022-07-15):** Alfombras Turcas decorativas · Las alfombras turcas cambian el ambiente en tu hogar. Renueva la energía positiva del ambiente desde cero🍃✨. Le da color y vida a tu hogar❤️🧡💛💚💙💜🤎🖤🤍♥️. Visita nuestra tienda o puedes pedir tu alfombra para tu hogar por vía de WhatsApp📱, el envío es gratis 😃 · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–35.57s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, gold` | Estilos: `turkish, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CgClyqAALfJ/
+
+## `ig_casalfombras/Cifq1olJstM` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.63s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra turca tradicional con cenefas ornamentales detalladas.
+- **Contexto Original (2022-09-14):** Alfombras Turcas decorativas · Las alfombras turcas cambian el ambiente en tu hogar. Renueva la energía positiva del ambiente desde cero🍃✨. Le da color y vida a tu hogar❤️🧡💛💚💙💜🤎🖤🤍♥️. Visita nuestra tienda o puedes pedir tu alfombra para tu hogar por vía de WhatsApp📱, el envío es gratis 😃 · Los horarios de atención son de lunes a sábado/ 9.00am - 5.45pm · Av. Iquitos 694, La Victoria, Perú · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–13.63s` (limpio): 
+- **Producto y Cámara:** Colores: `red, beige` | Estilos: `turkish, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cifq1olJstM/
+
+## `ig_casalfombras/CsRb9JXp2KV` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.21s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombra moderna en tonos neutros ideal para decoración minimalista.
+- **Contexto Original (2023-05-15):** Alfombras Turcas decorativas · Las alfombras turcas cambian el ambiente en tu hogar. Renueva la energía positiva del ambiente desde cero🍃✨. Le da color y vida a tu hogar❤️🧡💛💚💙💜🤎🖤🤍♥️. Visita nuestra tienda o puedes pedir tu alfombra para tu hogar por vía de WhatsApp📱, el envío es gratis 😃 · Los horarios de atención son de lunes a sábado/ 9.00am - 5.45pm · Av. Iquitos 694, La Victoria, Perú · . · . · . · . · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–12.21s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, white` | Estilos: `modern, geometric` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CsRb9JXp2KV/
+
+## `ig_casalfombras/Cuzn2rDgk_I` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 32.69s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Alfombras turcas de colores vibrantes y artesanía exótica única.
+- **Contexto Original (2023-07-17):** Descubre la belleza de las alfombras turcas con colores vibrantes, patrones exquisitos y artesanía única que embellecerán tu hogar con estilo exótico. ¡No podrás resistirte a su encanto! · . · . · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–32.69s` (limpio): 
+- **Producto y Cámara:** Colores: `multicolor, red, blue` | Estilos: `turkish, exotic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cuzn2rDgk_I/
+
+## `ig_casalfombras/Cv7LOGftWhZ` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.77s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Promoción de las mejores alfombras de Turquía con contacto directo.
+- **Contexto Original (2023-08-14):** Las Mejores Alfombras de Turquia!!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–12.77s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, beige` | Estilos: `turkish, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cv7LOGftWhZ/
+
+## `ig_casalfombras/Cv92cBpNN-Q` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.07s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Promoción de elegancia garantizada y servicios de decoración.
+- **Contexto Original (2023-08-15):** Elegancia 100% Garantizada!! Acercate a nosotros y descubre nuestros mejores servicios y promociones !! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–16.07s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, brown` | Estilos: `classic, elegant` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cv92cBpNN-Q/
+
+## `ig_casalfombras/CvkfSATtRFq` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.68s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Consejo de diseño: alfombras turcas neutras como apuesta segura.
+- **Contexto Original (2023-08-05):** Sabias que : Las Alfombras Turcas Neutras son una apuesta segura para los colores de tu casa. · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.68s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, beige` | Estilos: `neutral, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CvkfSATtRFq/
+
+## `ig_casalfombras/CvuZyQstgh3` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 21.25s · 720x1280 @ 30.0fps · 1 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación del staff de decoradores profesionales al servicio del cliente.
+- **Contexto Original (2023-08-09):** Tenemos un Staff de Decoradores Profesionales a su servicio!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–21.25s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, brown` | Estilos: `showroom, variety` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CvuZyQstgh3/
+
+## `ig_casalfombras/Cvuaqm5t_BW` — Oficio / Remallado / Corte a Medida
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.24s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Demostración del servicio de corte a elección del cliente.
+- **Contexto Original (2023-08-09):** Servicio de Corte a tu Eleccion!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–12.24s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, red` | Estilos: `custom, service` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cvuaqm5t_BW/
+
+## `ig_casalfombras/Cvxn3ANpNHH` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.19s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Variedad de modelos en colores neutros para cualquier hogar.
+- **Contexto Original (2023-08-10):** Tenemos Variedad de Modelos en Colores Neutros para tu Hogar!!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–13.19s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, white, grey` | Estilos: `neutral, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cvxn3ANpNHH/
+
+## `ig_casalfombras/Cw-N7cfOyQL` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 6.39s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Breve muestra de las mejores alfombras del mundo en tienda física.
+- **Contexto Original (2023-09-09):** Las Mejores Alfombras del mundo!! · Los esperamos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492
+- **Tramos Disponibles:** `0.0–6.39s` (limpio): 
+- **Producto y Cámara:** Colores: `gold, red` | Estilos: `turkish, luxury` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cw-N7cfOyQL/
+
+## `ig_casalfombras/Cw0yN7OJ9-Q` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 20.25s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Promociones exclusivas y atención de lunes a sábado en tienda.
+- **Contexto Original (2023-09-05):** Las Mejores Promociones las Brindamos nosotros!! · Los esperamos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492
+- **Tramos Disponibles:** `0.0–20.25s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, grey` | Estilos: `modern, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cw0yN7OJ9-Q/
+
+## `ig_casalfombras/Cw8EltMuqpq` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.42s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Inspiración y combinación perfecta de alfombras para el hogar.
+- **Contexto Original (2023-09-08):** Nos inspiramos en ti, para hacer de nuestras alfombras la mejor combinacion para tu Hogar!! · Los esperamos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492
+- **Tramos Disponibles:** `0.0–13.42s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, elegant` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Cw8EltMuqpq/
+
+## `ig_casalfombras/CwDIl1BNPmg` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 15.46s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de las mejores alfombras turcas importadas en Perú.
+- **Contexto Original (2023-08-17):** Alfombras Turcas En Peru!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–15.46s` (limpio): 
+- **Producto y Cámara:** Colores: `red, beige` | Estilos: `turkish, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CwDIl1BNPmg/
+
+## `ig_casalfombras/CwGIsSGpyAx` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 30.91s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Tenemos los Mejores Precios del Peru!! 50% de Descuento en A...
+- **Contexto Original (2023-08-18):** Tenemos los Mejores Precios del Peru!! 50% de Descuento en Alfombras Turcas seleccionadas. · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–30.91s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwGIsSGpyAx/
+
+## `ig_casalfombras/CwI-C58pkH2` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.8s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Precios de Locura!!! Hasta 50% de Descuento en Alfombras Tur...
+- **Contexto Original (2023-08-19):** Precios de Locura!!! Hasta 50% de Descuento en Alfombras Turcas Seleccionadas!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.8s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwI-C58pkH2/
+
+## `ig_casalfombras/CwNvTNNt5kR` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.2s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: 30% de Descuento en Alfombras Turcas de Sedas Seleccionadas!...
+- **Contexto Original (2023-08-21):** 30% de Descuento en Alfombras Turcas de Sedas Seleccionadas!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.2s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwNvTNNt5kR/
+
+## `ig_casalfombras/CwQhFIupIQq` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.71s · 720x1280 @ 30.0fps · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Alfombras Turcas para 100pre!! 
+Hasta 50% de Descuento en Al...
+- **Contexto Original (2023-08-22):** Alfombras Turcas para 100pre!! · Hasta 50% de Descuento en Alfombras Turcas seleccionadas por todo Agosto!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.71s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwQhFIupIQq/
+
+## `ig_casalfombras/CwXwCeNtyfG` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.49s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Alfombras Turcas Seleccionadas hasta con 50% de Descuento!!
+...
+- **Contexto Original (2023-08-25):** Alfombras Turcas Seleccionadas hasta con 50% de Descuento!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.49s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwXwCeNtyfG/
+
+## `ig_casalfombras/CwaVKtDtij0` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.31s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Alfombras Turcas Seleccionadas hasta con 50%, 30% y 10% en T...
+- **Contexto Original (2023-08-26):** Alfombras Turcas Seleccionadas hasta con 50%, 30% y 10% en Toda la Tienda (Promocion Valida por todo el mes de Agosto) · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–12.31s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwaVKtDtij0/
+
+## `ig_casalfombras/CwdUDOQJIc-` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 12.89s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Las Mejores Alfombras del Mundo!! Ven y descubre nuestras in...
+- **Contexto Original (2023-08-27):** Las Mejores Alfombras del Mundo!! Ven y descubre nuestras increibles promociones por todo el mes de Agosto. · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–12.89s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwdUDOQJIc-/
+
+## `ig_casalfombras/CwfXkoEtJjR` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 7.15s · 720x1280 @ 30.0fps · 32 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Ultimos dias de Ofertas en Alfombras Turcas!! 
+
+Para mayor i...
+- **Contexto Original (2023-08-28):** Ultimos dias de Ofertas en Alfombras Turcas!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–7.15s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwfXkoEtJjR/
+
+## `ig_casalfombras/CwiNRP4NKwJ` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.28s · 1080x1920 @ 30.0fps · 137 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Alfombra Verano con 50% de Descuento!! Les esperamos mañana ...
+- **Contexto Original (2023-08-29):** Alfombra Verano con 50% de Descuento!! Les esperamos mañana feriado de 10am a 5pm. · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.28s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwiNRP4NKwJ/
+
+## `ig_casalfombras/CwkbwMHNMaB` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.31s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Te ayudamos a Elegir la Alfombra Correcta!!
+
+Para mayor info...
+- **Contexto Original (2023-08-30):** Te ayudamos a Elegir la Alfombra Correcta!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–13.31s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwkbwMHNMaB/
+
+## `ig_casalfombras/CwsZzuLumu5` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 26.19s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Go Go Go , Estas y otras Alfombras Seleccionadas a mitad de ...
+- **Contexto Original (2023-09-02):** Go Go Go , Estas y otras Alfombras Seleccionadas a mitad de precio!! · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492 · Tambien puede visitarnos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–26.19s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CwsZzuLumu5/
+
+## `ig_casalfombras/CxGQJNMODFh` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 13.19s · 720x1280 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Tenemos Gran Variedad de Diseños Exclusivos para ti!!
+
+Los e...
+- **Contexto Original (2023-09-12):** Tenemos Gran Variedad de Diseños Exclusivos para ti!! · Los esperamos en Av Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm · Para mayor informacion pedidos o catalogos escribanos por wspt al siguiente numero: · +51 916 596 492
+- **Tramos Disponibles:** `0.0–13.19s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CxGQJNMODFh/
+
+## `ig_casalfombras/CxMSeaiNJWK` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 20.02s · 720x1280 @ 30.0fps · 10 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Dejate llenar por el arte de Nuestras Alfombras Turcas!!
+Esc...
+- **Contexto Original (2023-09-15):** Dejate llenar por el arte de Nuestras Alfombras Turcas!! · Escríbenos: 📲 WhatsApp: · +51 916 596 492 · Visítanos en: · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm
+- **Tramos Disponibles:** `0.0–20.02s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CxMSeaiNJWK/
+
+## `ig_casalfombras/CxZG1KeJWQB` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.98s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Tenemos una amplia coleccion de Alfombras para cada espacio ...
+- **Contexto Original (2023-09-19):** Tenemos una amplia coleccion de Alfombras para cada espacio de tu Hogar ✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · ¡Ven a visitarnos! · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.98s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CxZG1KeJWQB/
+
+## `ig_casalfombras/CxqjY0YJvw4` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.11s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Gran Liquidacion!! Hasta 50% de Descuento en Alfombras Turca...
+- **Contexto Original (2023-09-26):** Gran Liquidacion!! Hasta 50% de Descuento en Alfombras Turcas Seleccionadas. · Escríbenos: 📲 WhatsApp: · +51 916 596 492 · Visítanos en: · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm
+- **Tramos Disponibles:** `0.0–19.11s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CxqjY0YJvw4/
+
+## `ig_casalfombras/Cy8mGhzu2VL` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.88s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Aprovecha nuestro DESCUENTO DE HASTA 50% en Alfombras Turcas...
+- **Contexto Original (2023-10-28):** Aprovecha nuestro DESCUENTO DE HASTA 50% en Alfombras Turcas Seleccionadas!! · Contáctanos vía WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · ALFOMBRAS TURCAS DE ANATOLIA!! · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–14.88s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/Cy8mGhzu2VL/
+
+## `ig_casalfombras/CyFHnvBN4Hu` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 22.8s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Creado como una obra de arte, Este bello modelo de la colecc...
+- **Contexto Original (2023-10-07):** Creado como una obra de arte, Este bello modelo de la coleccion quadro a mitad de precio ✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–22.8s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CyFHnvBN4Hu/
+
+## `ig_casalfombras/CyRnVFgJLjF` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 5.18s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Aprovecha Nuestro Descuento Especial en toda la coleccion Xa...
+- **Contexto Original (2023-10-11):** Aprovecha Nuestro Descuento Especial en toda la coleccion Xanthos y Zenit a mitad de Precio!! · Escríbenos: 📲 WhatsApp: · +51 916 596 492 · Visítanos en: · 📍Av. Iquitos 694 La Victoria de Lunes a Sabado de 9am a 5.45pm
+- **Tramos Disponibles:** `0.0–5.18s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CyRnVFgJLjF/
+
+## `ig_casalfombras/CymTzcvpEx_` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.98s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Luce cualquier Ambiente de tu Hogar con Nuestras Alfombras N...
+- **Contexto Original (2023-10-19):** Luce cualquier Ambiente de tu Hogar con Nuestras Alfombras Naturales ✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–10.98s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CymTzcvpEx_/
+
+## `ig_casalfombras/CzOwPKKO6DG` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.22s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Diseños Originales traidos desde Turquia !! ✨
+Escríbenos a n...
+- **Contexto Original (2023-11-04):** Diseños Originales traidos desde Turquia !! ✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–9.22s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CzOwPKKO6DG/
+
+## `ig_casalfombras/CzXVrc6twmq` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.59s · 720x1280 @ 30.0fps · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: En Textura y Calidad somos el numero "1" en el Mundo ✨
+Escrí...
+- **Contexto Original (2023-11-08):** En Textura y Calidad somos el numero "1" en el Mundo ✨ · Escríbenos a nuestro WhatsApp · 📲+51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–11.59s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CzXVrc6twmq/
+
+## `ig_casalfombras/CzeMF4SOfnf` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.87s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: El Lujo que mereces en estas proximas Fiestas Navideñas✨
+Esc...
+- **Contexto Original (2023-11-10):** El Lujo que mereces en estas proximas Fiestas Navideñas✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–10.87s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CzeMF4SOfnf/
+
+## `ig_casalfombras/CzgrG3uuY_u` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 7.89s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Coleccion Quadro "Un Look Moderno"✨
+Escríbenos a nuestro Wha...
+- **Contexto Original (2023-11-11):** Coleccion Quadro "Un Look Moderno"✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–7.89s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/CzgrG3uuY_u/
+
+## `ig_casalfombras/Czl60ioLoYg` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.57s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Alfombras Turcas Exlusivas✨
+Escríbenos a nuestro WhatsApp
+ 📲...
+- **Contexto Original (2023-11-13):** Alfombras Turcas Exlusivas✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–14.57s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/Czl60ioLoYg/
+
+## `ig_casalfombras/Czthctnu66R` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 8.31s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Adquiere la Mejor Calidad de Alfombra con nosotros✨
+Escríben...
+- **Contexto Original (2023-11-16):** Adquiere la Mejor Calidad de Alfombra con nosotros✨ · Escríbenos a nuestro WhatsApp · 📲 +51 916 596 492 · Te esperamos en nuestra tienda 👇 · 📍Av. Iquitos 694 La Victoria de Lunes a sabado de 9am a 5.45pm.
+- **Tramos Disponibles:** `0.0–8.31s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/Czthctnu66R/
+
+## `ig_casalfombras/DA9vvlftozw` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 57.31s · 360x640 @ 30.0fps · 58 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Le di un toque especial a este proyecto con esta alfombra y ...
+- **Contexto Original (2024-10-11):** Le di un toque especial a este proyecto con esta alfombra y les muestro el resultado 🔝 · . · . · Mis amigos de @anatolia.concept me dieron muchas opciones insitu ¡eliges y te lo llevan a casa! 🚗 · . · Yo terminé seleccionando esta que iba totalmente con el estilo y ambiente de la sala deseada 🙌🏼 · . · 🎥: @goodviewscc · . · .
+- **Tramos Disponibles:** `0.0–57.31s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/DA9vvlftozw/
+
+## `ig_casalfombras/DAGjue1pn-n` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 38.79s · 360x640 @ 24.0fps · 22 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: ¡Renueva tu hogar con nuestra promo en alfombras de 1.60 m x...
+- **Contexto Original (2024-09-19):** ¡Renueva tu hogar con nuestra promo en alfombras de 1.60 m x 2.30 m! 🚨 Combina el estilo, elegancia y modernidad en cada uno de tus espacios con nosotros. 🛋️ · Escríbenos ahora 👆🏻 · . · . · .
+- **Tramos Disponibles:** `0.0–38.79s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/DAGjue1pn-n/
+
+## `ig_casalfombras/DAQ85AxJzSx` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 15.01s · 360x640 @ 30.0fps · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: ¡Transforma tu hogar con nuestras alfombras turcas de alta c...
+- **Contexto Original (2024-09-23):** ¡Transforma tu hogar con nuestras alfombras turcas de alta calidad! 🛋️ Elige entre una amplia variedad de diseños únicos y recibe tu alfombra favorita en la puerta de tu casa con nuestro servicio de delivery a domicilio. Renueva tus espacios sin moverte de casa. ¡Calidad, estilo y comodidad al alcance de un clic! 🏡📦 · . · .
+- **Tramos Disponibles:** `0.0–15.01s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/DAQ85AxJzSx/
+
+## `ig_casalfombras/DA_M79lJKsl` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 8.01s · 360x640 @ 24.0fps · 9 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: Si aún no renuevas tus alfombras, hoy es la oportunidad perf...
+- **Contexto Original (2024-10-11):** Si aún no renuevas tus alfombras, hoy es la oportunidad perfecta. Aprovecha nuestro 40% de descuento en todos nuestros modelos. 🤩 · ¡Escríbenos ahora! 📩 · . · . · .
+- **Tramos Disponibles:** `0.0–8.01s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/DA_M79lJKsl/
+
+## `ig_casalfombras/DAi1MC9pCgB` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 14.11s · 360x640 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras turcas de alta calidad: ¿Ya te imaginas dónde la colocarías? 👀 Renueva tus espacios ...
+- **Contexto Original (2024-09-30):** ¿Ya te imaginas dónde la colocarías? 👀 Renueva tus espacios y dales un nuevo toque con nuestras alfombras. 🛋️ · . · .
+- **Tramos Disponibles:** `0.0–14.11s` (limpio): 
+- **Producto y Cámara:** Colores: `Beige, Grey, Blue` | Estilos: `Modern, Geometric, Classic` | Cámara: Pan / Static
+- **Post Original:** https://www.instagram.com/reel/DAi1MC9pCgB/
+
+## `ig_casalfombras/DAmTLI3ycUF` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 19.23s · 360x640 @ 24.0fps · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de alfombras turcas en tienda con asesor y exhibición.
+- **Contexto Original (2024-10-01):** Es tu oportunidad de llevar la elegancia y calidad de nuestras alfombras turcas a tu hogar, ¡Con un 40% de descuento en toda la tienda! · 🧵 Diseños únicos y artesanales para cualquier estilo de decoración. 🏠 Delivery a domicilio, para que renueves tu espacio sin complicaciones. · ⏳ Promoción por tiempo limitado. ¡Haz de tu hogar un lugar aún más acogedor! · . · .
+- **Tramos Disponibles:** `3.1–6.7s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, grey, dark` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DAmTLI3ycUF/
+
+## `ig_casalfombras/DBrBGM8J0Fu` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.32s · 720x1280 @ 30.0fps · 13 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Asesor mostrando alfombra en tienda con oferta especial.
+- **Contexto Original (2024-10-28):** ¿Aún no renuevas tus alfombras? Es el momento para consentirte y darle una nueva vida a tu hogar. · Encuentra modelos que van perfectos con tu decoración, estilo y presupuesto. Escríbenos para ver nuestro catálogo 🤩 · . · .
+- **Tramos Disponibles:** `13.7–14.5s` (limpio): 
+- **Producto y Cámara:** Colores: `brown, grey` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DBrBGM8J0Fu/
+
+## `ig_casalfombras/DL0GwRjupCZ` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.4s · 360x640 @ 30.0fps · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de rollos de alfombra nórdica en tienda.
+- **Contexto Original (2025-07-07):** Un detalle lo cambia todo 🧵 · Nuestras alfombras realzan tus espacios con estilo, calidez y personalidad. · 📍 Descúbrelas en nuestra tienda. · . · . · .
+- **Tramos Disponibles:** `0.0–3.5s` (limpio): 
+- **Producto y Cámara:** Colores: `beige, cream` | Estilos: `nordic, geometric` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DL0GwRjupCZ/
+
+## `ig_casalfombras/DLiPf4LOG7P` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 10.34s · 720x1280 @ 30.0fps · 10 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Muestrario de alfombras turcas con gran variedad de diseños y colores.
+- **Contexto Original (2025-06-30):** Dale vida a tus espacios con una alfombra que lo cambia todo. · Nuestras alfombras turcas combinan diseño, calidad y estilo en cada detalle 💫 · 📦 Delivery a todo Lima | ❤️ Te van a encantar · . · . · . · #alfombras #alfombrasdediseño #alfombrasmodernas #diseño
+- **Tramos Disponibles:** `1.0–10.34s` (limpio): 
+- **Producto y Cámara:** Colores: `red, blue, beige` | Estilos: `traditional, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DLiPf4LOG7P/
+
+## `ig_casalfombras/DN8aSskDi9T` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 9.6s · 360x640 @ 30.0fps · 9 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Volteo de múltiples diseños de alfombras en muestrario.
+- **Contexto Original (2025-08-29):** Haz de tu hogar un espacio único 🏡 · Las alfombras turcas son ese detalle que transforma lo cotidiano en extraordinario. · Si buscas calidad, estilo y distinción, este es el momento: disfruta de nuestro 20% de descuento en toda la tienda. · 📩 Escríbenos y solicita nuestro catálogo, o ven a visitarnos a nuestra tienda física en Av. Iquitos 694, La Victoria y encuentra la pieza que convertirá tu casa en un verdadero refugio de elegancia. · . · . · .
+- **Tramos Disponibles:** `0.0–7.5s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, grey, beige` | Estilos: `modern, geometric, classical` | Cámara: roll_flip
+- **Post Original:** https://www.instagram.com/reel/DN8aSskDi9T/
+
+## `ig_casalfombras/DNZKJVVupFV` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 8.2s · 360x640 @ 30.0fps · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación de colección étnica y moderna de alfombras.
+- **Contexto Original (2025-08-15):** Nuestra colección de alfombras tiene el diseño perfecto para cada espacio de tu hogar. · ¿Cuál llevarías tú? · 📍Ven a Av. Iquitos 694, La Victoria o escríbenos y te enviamos el catálogo. · . · . · .
+- **Tramos Disponibles:** `0.0–8.2s` (limpio): 
+- **Producto y Cámara:** Colores: `orange, beige, blue` | Estilos: `boho, ethnic, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DNZKJVVupFV/
+
+## `ig_casalfombras/DNhCY1HO693` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.67s · 360x640 @ 30.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Demostración de despliegue de alfombra moderna en tienda.
+- **Contexto Original (2025-08-19):** ¡Renueva tu hogar hoy! Alfombras turcas con · diseños únicos, calidad premium y a precios · irresistibles. 📦 Delivery inmediato. · ¿Quieres ver cuál iría para tu espacio? · 📩 Escríbenos para ver el catálogo virtual · 🚚 Delivery a todo el PerÚ · . · . · #alfombras #alfombrasdediseño #decoracion #decohome
+- **Tramos Disponibles:** `6.5–12.0s` (limpio): 
+- **Producto y Cámara:** Colores: `grey, white` | Estilos: `modern, abstract` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DNhCY1HO693/
+
+## `ig_casalfombras/DNqlQAjO2EH` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 16.1s · 360x640 @ 30.0fps · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición de alfombras con detalles turcos tradicionales y modernos.
+- **Contexto Original (2025-08-22):** Nuestra colección de alfombras tiene el diseño · perfecto para cada espacio de tu hogar. · ¿Cuál llevarías tú? · 📍Ven a Av. Iquitos 694, La Victoria o escríbenos · y te enviamos el catálogo · . · . · . · #alfombras #alfombrasdediseño
+- **Tramos Disponibles:** `0.0–2.5s` (limpio):  ; `12.0–13.5s` (limpio): 
+- **Producto y Cámara:** Colores: `blue, beige, red` | Estilos: `classical, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DNqlQAjO2EH/
+
 ## `ig_casalfombras/DXPRt5Sh-q-` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=8/10 · 11.21s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
 - **Descripción Visual:** Muestra limpia sin personas de tres salas decoradas con distintas alfombras turcas (abstracta azul/dorado y diseño clásico). El tramo #6-#11 no tiene texto incrustado y es ideal para B-roll.
@@ -207,6 +1550,22 @@
 - **Tramos Disponibles:** `25.8–28.2s` (limpio): Toma exterior limpia de la entrada de la tienda (694) con exhibición de alfombras al fondo y sin personas.
 - **Producto y Cámara:** Colores: `beige, blanco, gris, rojo burdeos, naranja` | Estilos: `moderna mármol, clásica medallón, abstracta` | Cámara: cámara en mano siguiendo al presentador y zoom hacia la fachada
 - **Post Original:** https://www.instagram.com/reel/DdpF9FnNcYG/
+
+## `ig_casalfombras/C_JCxt-p-c1` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=7/10 · 14.89s · 360x640 @ 24.0fps · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Muestra detallada de alfombra turca clásica con ornamentos tradicionales.
+- **Contexto Original (2024-08-26):** Crea un ambiente acogedor y elegante con nuestras alfombras Turcas. Perfectas para cualquier estilo y espacio. 🙌🏻 Envíanos un mensaje para conocer las opciones disponibles. 📩 · . · . · .
+- **Tramos Disponibles:** `0.0–14.89s` (limpio): 
+- **Producto y Cámara:** Colores: `red, gold, beige` | Estilos: `classic, turkish` | Cámara: static
+- **Post Original:** https://www.instagram.com/reel/C_JCxt-p-c1/
+
+## `ig_casalfombras/CbsrmPBJzmy` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=8/10 · Hook=7/10 · 48.73s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Exhibición extendida de la colección de alfombras decorativas en tienda.
+- **Contexto Original (2022-03-29):** Alfombras decorativas de varios colores para su hogar 🤍🖤🤎💜💙💚💛🧡❤️ Síguenos para descuentos y nuevos modelos ✨Le enviamos los catálagos por vía de WhatsApp 📱 · . · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–48.73s` (limpio): 
+- **Producto y Cámara:** Colores: `brown, cream, blue` | Estilos: `modern, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CbsrmPBJzmy/
 
 ## `ig_casalfombras/DURgdzDjtST` — Transformación Antes y Después
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=8/10 · Hook=7/10 · 20.63s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
@@ -288,6 +1647,14 @@
 - **Producto y Cámara:** Colores: `gris, azul marino, blanco crema, beige dorado` | Estilos: `vintage desgastada, textura relieve blanco, marmolada moderna` | Cámara: Paneo por la tienda y planos cerrados sobre pilas de alfombras mientras las voltean
 - **Post Original:** https://www.instagram.com/reel/Dd2EGbrNDUd/
 
+## `ig_casalfombras/CfH2IL3plVG` — Oficio / Remallado / Corte a Medida
+- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=7/10 · Hook=7/10 · 49.34s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Demostración del servicio gratuito de corte y remallado en tienda.
+- **Contexto Original (2022-06-22):** Hacemos el servicio de corte y remallado gratuito 😃✌🏻 · Av iquitos 694 ,La Victoria, Lima, Perú · Atendemos lunes a sábado de 9 am a 5.45 pm · . · . · . · . · . · . · . · .
+- **Tramos Disponibles:** `0.0–4.5s` (limpio):  ; `15.0–49.34s` (limpio): 
+- **Producto y Cámara:** Colores: `red, beige` | Estilos: `commercial, classic` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/CfH2IL3plVG/
+
 ## `ig_casalfombras/DTTH69PDl7S` — Comparativa / Carrusel de Modelos
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=7/10 · Hook=7/10 · 16.77s · 360x640 @ 30.0fps · 13 likes | Texto incrustado: `no`
 - **Descripción Visual:** Exhibición rápida de varios modelos de alfombras turcas sobre una pila en tienda, donde un vendedor voltea cada pieza continuamente; solo los frames #11 y #16 quedan sin manos visibles, por lo que no hay segmentos largos seguros sin personas.
@@ -359,14 +1726,6 @@
 - **Producto y Cámara:** Colores: `` | Estilos: `moderna abstracta de grietas negras sobre crema, shaggy de pelo alto blanco, geométrica dorada y azul, leopardo beige con manchas doradas` | Cámara: Ritmo rápido en la primera mitad, con cortes cada 2 a 4 s (6,8, 9,6, 13,1, 18,6 s), y lento en la sala final (25-30 s). Planos de detalle en picado y de cerca. Sin rótulos. Audio presente a -16,8 dB.
 - **Post Original:** https://www.instagram.com/reel/Dc6HuGyu9Qc/
 
-## `ig_casalfombras/DUtDuR9ge2j` — Revelación de Sala / Living
-- **Política y Técnico:** `USABLE_CLEAN_NO_PEOPLE` | Q=6/10 · Hook=7/10 · 8.87s · 360x640 @ 30.0fps · 2 likes | Texto incrustado: `sí`
-- **Descripción Visual:** Presentación de alfombra turca neutra instalada en sala de estar con sofás beige y mesa de madera, sin personas pero en baja resolución y con textos en inicio y cierre.
-- **Contexto Original (2026-02-13):** Cuando todo encaja, el espacio se ordena solo. Alfombras turcas que aportan base, textura y una sensación de armonía constante. Diseño honesto, calidad que no necesita explicación. · 📍 Av. Iquitos 694, La Victoria · 💬 Catálogo virtual por mensaje · . · .
-- **Tramos Disponibles:** `4.2–6.8s` (limpio): Plano amplio de sala y detalle de textura completamente limpios sin texto ni personas ; `0.3–3.8s` (limpio): Recorrido por sala y alfombra bajo mesa de centro sin personas (con texto blanco)
-- **Producto y Cámara:** Colores: `beige, gris topo, crema` | Estilos: `moderna texturizada abstracta, relieve neutro` | Cámara: Paneos suaves por sala amoblada alternados con acercamientos a la textura de la alfombra
-- **Post Original:** https://www.instagram.com/reel/DUtDuR9ge2j/
-
 ## `ig_casalfombras/DV_VNocDnPR` — Transformación Antes y Después
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=6/10 · Hook=7/10 · 30.93s · 360x640 @ 30.0fps · 13 likes | Texto incrustado: `no`
 - **Descripción Visual:** Instalación y decoración de sala con alfombra turca abstracta café y crema; muestra hombres colocando alfombra y mesas (#1, #5-#9, #13-#14) y tramos limpios sin personas ni texto (#2-#4, #10-#12, #15-#16).
@@ -390,14 +1749,6 @@
 - **Tramos Disponibles:** `0.3–1.8s` (limpio): Borde de alfombra beige desenrollándose sobre piso de madera (con texto 30%) ; `6.7–9.1s` (limpio): B-roll limpio sin texto ni personas de sala con sofá blanco, sillón amarillo y alfombra redonda ; `13.1–14.8s` (limpio): Plano amplio limpio sin texto de sala iluminada con alfombra redonda abstracta
 - **Producto y Cámara:** Colores: `crema, beige, gris pardo, blanco` | Estilos: `minimalista beige, abstracta redonda` | Cámara: Planos picados de armado y tomas abiertas de sala moderna
 - **Post Original:** https://www.instagram.com/reel/DYPfYJTTiPp/
-
-## `ig_casalfombras/DT2_AExDvTE` — Detalle Macro de Textura y Tejido
-- **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=6/10 · Hook=6/10 · 21.33s · 360x640 @ 30.0fps · 2 likes | Texto incrustado: `no`
-- **Descripción Visual:** Video detalle de alfombra clásica beige con relieves sutiles junto a muebles de madera tallada; muestra manos tocando y levantando la alfombra entre 11.4s y 16.6s, pero ofrece tramos limpios sin personas al principio y al final.
-- **Contexto Original (2026-01-23):** Cada diseño tiene intención, detalle y una estética que se siente. Alfombras turcas pensadas para salas, dormitorios y espacios que quieren destacar. Atención personalizada y catálogo virtual inmediato. · Escríbenos y renueva tu espacio. · 📍 Av. Iquitos 694, La Victoria · . · . · .
-- **Tramos Disponibles:** `0.5–8s` (limpio): Primeros planos limpios de textura clásica beige/dorada y detalle junto a pata de mesa de madera tallada. ; `17.5–21s` (limpio): Plano general limpio de la alfombra clásica extendida sobre piso de madera sin manos ni personas.
-- **Producto y Cámara:** Colores: `beige, crema, dorado suave, topo` | Estilos: `clásico ornamentado, vintage elegante` | Cámara: paneos lentos de detalle macro y transiciones suaves
-- **Post Original:** https://www.instagram.com/reel/DT2_AExDvTE/
 
 ## `ig_casalfombras/DUbCDqbjoyq` — Revelación de Dormitorio
 - **Política y Técnico:** `USABLE_TRIM_ONLY_NO_PEOPLE` | Q=6/10 · Hook=6/10 · 21.93s · 360x640 @ 30.0fps · 2 likes | Texto incrustado: `sí`
@@ -695,12 +2046,40 @@
 - **Producto y Cámara:** Colores: `crema, beige, gris, rojo, blanco` | Estilos: `persa clásico, tejido relieve neutro, abstracto rayado` | Cámara: cámara en mano siguiendo el desenrollado de alfombras
 - **Post Original:** https://www.instagram.com/reel/Dej8HD1N3Sc/
 
+## `ig_casalfombras/DJ7tkLZyxOe` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=8/10 · Hook=8/10 · 21.47s · 360x640 @ 30.0fps · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Volteo rápido de muestrario físico de alfombras en tienda.
+- **Contexto Original (2025-05-21):** Si! Podrás encontrar cualquier tipo de alfombra que estés buscando 😁✌🏻 · Contáctanos por WhatsApp ☺️ Cel: 928485786 · Dirección :Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Producto y Cámara:** Colores: `grey, blue, multicolor` | Estilos: `mixed, variety` | Cámara: overhead_flip
+- **Post Original:** https://www.instagram.com/reel/DJ7tkLZyxOe/
+
+## `ig_casalfombras/DJkYR_sSGMa` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=8/10 · Hook=8/10 · 26.98s · 360x640 @ 30.0fps · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Caminando sobre alfombra con zapatos y demostración táctil.
+- **Contexto Original (2025-05-12):** Frescura en cada paso, limpieza en cada toque...También es cómodo con zapatos, no te preocupes 😉 · Tu hogar merece esta belleza! · Contáctanos por WhatsApp ☺️ Cel: 928485786 Dirección de correo:Av Iquitos 694 La Victoria (Referencia al lado del Multitop ,Av Iquitos con Jr Unanue)
+- **Producto y Cámara:** Colores: `grey, white` | Estilos: `modern, distressed` | Cámara: pov_walking
+- **Post Original:** https://www.instagram.com/reel/DJkYR_sSGMa/
+
 ## `ig_casalfombras/Dcw0o7zN3-0` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=8/10 · Hook=8/10 · 25.53s · 1080x1920 @ 30.0fps · 9 likes | Texto incrustado: `no`
 - **Descripción Visual:** Presentador de camisa negra que recorre el showroom y muestra tres tipos de alfombra: medallón rojo, blanca geométrica y marmolada beige-dorada. Combina planos de presentador con primeros planos de manos y de tejido. Sin texto en pantalla. Duración 25,5 s con 7 cortes detectados.
 - **Contexto Original (2026-09-01):** Una gran sala empieza por los detalles. ✨ · Descubre algunos de nuestros modelos favoritos · para darle a tu sala un toque de elegancia, calidez · y personalidad. · ¿Cuál elegirías para tu espacio? Te esperamos. · 📍 Av. Iquitos 694, La Victoria · . · . · . · #alfombras #decohome #hogar
 - **Producto y Cámara:** Colores: `` | Estilos: `clásica medallón, moderna abstracta, geométrica` | Cámara: Ritmo rápido: 10 planos en 25 s (unos 2,5 s). Cámara en mano con movimiento al caminar; hay desenfoque por movimiento en 4,3 s y 22,2 s. Alternancia entre planos del presentador y primeros planos. Sin
 - **Post Original:** https://www.instagram.com/reel/Dcw0o7zN3-0/
+
+## `ig_casalfombras/DAyjz1BpPtF` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=7/10 · Hook=7/10 · 5.01s · 720x1280 @ 30.0fps · 14 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentación dinámica de alfombra clásica con descuento.
+- **Contexto Original (2024-10-06):** Cambia tu ambiente en un instante 💫 Alfombras turcas que combinan diseño y elegancia. 👌🏻 Ahora con un descuento especial para ti. 📩 · . · . · .
+- **Producto y Cámara:** Colores: `red, beige` | Estilos: `classical, ornate` | Cámara: static
+- **Post Original:** https://www.instagram.com/reel/DAyjz1BpPtF/
+
+## `ig_casalfombras/DMY10zCOIpj` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=7/10 · Hook=7/10 · 11.0s · 360x640 @ 30.0fps · 13 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Clientes siendo asesorados en la tienda de alfombras.
+- **Contexto Original (2025-07-21):** ¿Buscas una alfombra que le dé vida a tus espacios? · En nuestra tienda de Av. Iquitos 694 encontrarás alfombras turcas para todos los gustos: · clásicas, modernas y minimalistas, en todos los tamaños y colores. · 📩 Pide el catálogo o visítanos. ¡Te esperamos! · . · . · . · #alfombras #alfombrasturcas #alfombraselegantes #artedeturquía
+- **Producto y Cámara:** Colores: `multicolor, store_interior` | Estilos: `traditional, modern` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/DMY10zCOIpj/
 
 ## `ig_casalfombras/Da5mCTPhiGU` — Acción de Desenrollado de Alfombra
 - **Política y Técnico:** `BLOCKED_HAS_PEOPLE` | Q=6/10 · Hook=8/10 · 26.5s · 1080x1920 @ 30.0fps · 9 likes | Texto incrustado: `no`

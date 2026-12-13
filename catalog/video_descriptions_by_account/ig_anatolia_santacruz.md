@@ -1,4 +1,4 @@
-# Catálogo de Descripciones y Contexto — `ig_anatolia_santacruz` (6 videos únicos)
+# Catálogo de Descripciones y Contexto — `ig_anatolia_santacruz` (3 videos únicos)
 
 - **Origen:** Anatolia Concept Santa Cruz (Instagram) (Santa Cruz, Bolivia)
 - **Política de Personas:** PERSONAS PERMITIDAS (cuenta oficial Bolivia)
@@ -15,39 +15,17 @@
 - **Producto y Cámara:** Colores: `beige, crema, topo, dorado suave` | Estilos: `geométrica minimalista, líneas contemporáneas` | Cámara: Transición por lanzamiento de alfombra seguida de alejamiento suave en dormitorio
 - **Post Original:** https://www.instagram.com/reel/DchOCM2J4vE/
 
-## `ig_anatolia_santacruz/DXuzht3AFiT` — Comparativa / Carrusel de Modelos
-- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 9.87s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `no`
-- **Descripción Visual:** Comparativa limpia de tres estilos de alfombras en espacios reales: comedor tradicional con alfombra persa roja y crema, sala con alfombra abstracta gris-azul y sala con alfombra geométrica taupe. Excelente B-roll sin texto ni personas.
-- **Contexto Original (2026-04-29):** La alfombra marca tu estilo, cuál es el tuyo ? · 🇹🇷#anatoliaconceptbolivia #alfombrasturcas🇹🇷
-- **Tramos Disponibles:** `0.3–7.5s` (limpio): Paneo lento y plano general de comedor clásico sobre alfombra persa roja y crema ; `8–9.8s` (limpio): Salas modernas con alfombras abstracta gris-azul y geométrica taupe
-- **Planos Continuos (`scdet`):** `0.3–6.18s` (5.88s continuo)
-- **Producto y Cámara:** Colores: `rojo, crema, gris, beige` | Estilos: `persa floral clásico, abstracto desgastado, geométrico moderno` | Cámara: paneo lento continuo y cortes a planos generales
-- **Post Original:** https://www.instagram.com/reel/DXuzht3AFiT/
+## `ig_anatolia_santacruz/Df3h7vejSzj` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 29.93s · 720x1280 @ 30.0fps · 16 likes | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 🖤 BLACK FRIDAY en Anatolia Concept Santa Cruz
 
-## `ig_anatolia_santacruz/DYYBht0pD4j` — Revelación de Sala / Living
-- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 8.87s · 720x1280 @ 30.0fps · 5 likes | Texto incrustado: `no`
-- **Descripción Visual:** Recorrido fluido por una sala luminosa con decoración navideña que luce una alfombra turca beige con motivos sutiles y toques dorados bajo una mesa de centro de vidrio.
-- **Contexto Original (2026-05-15):** Diseño, textura y comodidad en una sola pieza · ANATOLIA CONCEPT 🇹🇷 mundo de alfombras turcas · #alfombrasturcas🇹🇷 #interiordesign · #decorhome #anatoliaconceptbolivia
-- **Tramos Disponibles:** `0–8.8s` (limpio): Paneo continuo en sala moderna mostrando alfombra turca beige con detalles dorados bajo mesa de vidrio
-- **Planos Continuos (`scdet`):** `0.05–8.8s` (8.75s continuo)
-- **Producto y Cámara:** Colores: `beige, crema, dorado, azul marino, marrón madera` | Estilos: `turca clásica, medallón contemporáneo` | Cámara: Paneo lateral lento y fluido en sala de estar
-- **Post Original:** https://www.instagram.com/reel/DYYBht0pD4j/
+Hasta 60% de descuento en alfombras seleccionadas. Ven a verlas en tienda y te la llevamos a casa.
 
-## `ig_anatolia_santacruz/DYkRkR2ArKo` — Presentador / Asesoría a Cámara
-- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 36.9s · 720x1280 @ 30.0fps · 13 likes | Texto incrustado: `sí`
-- **Descripción Visual:** Presentador en el showroom promocionando descuentos por el Día de las Madres, intercalando tomas de exhibición de alfombras geométricas y clásicas.
-- **Contexto Original (2026-05-20):** Mamá merece un hogar tan cálido como su amor ❤️ · Desde el 20 al 31 de Mayo rebajas hasta el 50% · Solicita catálogo al 649-75-712 📱 · 📌 Visítanos en Av. San Martin entre 3er y 4to anillo entre calle Dalias y Jazmines · #alfombrasturcas🇹🇷 · #santacruzdelasierra🇳🇬 #interiordesign #anatoliaconcept
-- **Tramos Disponibles:** `1.5–7.5s` (personas OK): Presentador hablando en el showroom rodeado de rollos y alfombras exhibidas ; `9.8–15s` (limpio): Tomas B-roll limpias de alfombras geométricas y exhibición en el showroom sin personas ; `18–32s` (personas OK): Presentador mostrando alfombras en el local con subtítulos promocionales
-- **Producto y Cámara:** Colores: `beige, gris, azul, rojo, blanco` | Estilos: `geométrica moderna, medallón clásico, abstracta` | Cámara: Cortes dinámicos con cámara en mano y leves acercamientos en tienda
-- **Post Original:** https://www.instagram.com/reel/DYkRkR2ArKo/
-
-## `ig_anatolia_santacruz/DZcs6fTg09D` — Recorrido por Showroom / Tienda
-- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 9.13s · 720x1280 @ 30.0fps · 4 likes | Texto incrustado: `sí`
-- **Descripción Visual:** Video corto del showroom mostrando rollos y alfombras turcas con rótulo inicial de la marca, letrero de precios accesibles y cierre en primer plano sobre textura.
-- **Contexto Original (2026-06-11):** Te esperamos en la Av. San Martin entre 3er y 4to anillo entre calle dalias y jazmines ✨🇹🇷 · #alfombrasturcas🇹🇷 #santacruzdelasierra🇳🇬 #anatoliaconcept #viralvideos
-- **Tramos Disponibles:** `3.2–5s` (limpio): Paneo limpio por rollos y alfombras exhibidas en tienda sin texto sobreimpreso ; `6.4–9.1s` (limpio): Primer plano rasante avanzando sobre alfombra texturizada en tonos beige y gris
-- **Producto y Cámara:** Colores: `beige, gris, rojo, blanco` | Estilos: `medallón clásico, textura moderna, líneas abstractas` | Cámara: Paneo lateral en tienda seguido de transición y acercamiento rasante sobre textura
-- **Post Original:** https://www.instagram.com/reel/DZcs6fTg09D/
+📅 Del 17 al 3
+- **Contexto Original (2026-11-18):** 🖤 BLACK FRIDAY en Anatolia Concept Santa Cruz · Hasta 60% de descuento en alfombras seleccionadas. Ven a verlas en tienda y te la llevamos a casa. · 📅 Del 17 al 30 de noviembre · 📍 Av. San Martín 1545, Equipetrol Norte · 💬 WhatsApp: +591 649 75712 · 🚚 Envíos a toda Bolivia
+- **Tramos Disponibles:** `0.0–29.93s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.instagram.com/reel/Df3h7vejSzj/
 
 ## `ig_anatolia_santacruz/DXjuAKWgFbw` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=5/10 · Hook=5/10 · 6.4s · 720x1280 @ 30.0fps · 3 likes | Texto incrustado: `sí`

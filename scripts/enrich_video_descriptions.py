@@ -46,6 +46,20 @@ ACCOUNT_META = {
     "ig_casalfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @casalfombras (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
     "ig_alfombras_turcas": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @alfombras.turcas (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
     "ig_mundo_de_alfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @mundo_de_alfombras (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS — usar únicamente tramos 100% limpios de producto/ambiente"},
+    "tt_anatoliaconcept": {"city": "Externa / Lima-Perú (SOLO PRODUCTO)", "origin": "Referencia externa @anatoliaconcept Lima (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "tt_casalfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @casalfombras (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "tt_alfombras_turcas": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @alfombras.turcas (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "tt_alfombrasturcas": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @alfombrasturcas (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "tt_mundo_de_alfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa @mundo_de_alfombras (TikTok)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "local_bolivia_03videos": {"city": "Bolivia (Archivo Local)", "origin": "Archivo local Anatolia Concept Bolivia (03-Videos)", "people_rule": "PERSONAS PERMITIDAS (material oficial Bolivia)"},
+    "local_externa_03videos": {"city": "Externa / Perú (Archivo Local - SOLO PRODUCTO)", "origin": "Archivo local externo / Perú (03-Videos)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "ig_anatolia_concept_pe": {"city": "Externa / Lima-Perú (SOLO PRODUCTO)", "origin": "Referencia hermana @anatolia.concept Lima (Instagram)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "fb_casaalfombras": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa Casa Alfombras Sehrazat (Facebook)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "fb_casalfombrasoficial": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa Casalfombras Oficial (Facebook)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "fb_alfombras_turcas": {"city": "Externa / Perú (SOLO PRODUCTO)", "origin": "Referencia externa Alfombras Turcas (Facebook)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "fb_anatoliaconcept_pe": {"city": "Externa / Lima-Perú (SOLO PRODUCTO)", "origin": "Referencia hermana Anatolia Concept Lima (Facebook)", "people_rule": "PROHIBIDO MOSTRAR PERSONAS ni direcciones de Perú — usar únicamente tramos limpios de producto/ambiente"},
+    "ig_anatoliaconcept_cl": {"city": "Concepción, Chile", "origin": "Anatolia Concept Concepción (Instagram)", "people_rule": "PERSONAS PERMITIDAS para campañas de Chile (cuenta oficial Concepción)"},
+    "fb_anatoliaconcept_cl": {"city": "Concepción, Chile", "origin": "Anatolia Concept Concepción (Facebook)", "people_rule": "PERSONAS PERMITIDAS para campañas de Chile (cuenta oficial Concepción)"},
 }
 
 CATEGORY_LABELS_ES = {
@@ -222,25 +236,25 @@ def recommend_music_and_grade(item: dict, topics: list[str]) -> tuple[list[str],
     blob = f"{colors} {styles} {' '.join(topics)}"
 
     if "navidad_fiestas" in topics:
-        playlists = ["08_december_hotel_jazz", "03_editorial_neosoul_rhodes"]
+        playlists = ["05_real_vinyl_jazz_trio", "04_european_felt_piano_strings", "10_ads_safe_boutique_jazz_lounge"]
         grade = "quiet_luxury_gold"
     elif cat == "craft_detail" or any(k in blob for k in ("persa", "turca", "otomana", "terracota", "rojo", "burdeos", "medall")):
-        playlists = ["02_anatolian_organic_house", "12_percussive_craft_world_groove"]
+        playlists = ["01_istanbul_anatolian_modern", "02_turkish_atelier_oud_kanun", "08_ads_safe_anatolian_organic"]
         grade = "terracotta_dtc_clean" if "terracota" in blob or "rojo" in blob else "warm_linen_editorial"
     elif any(k in blob for k in ("negro", "oro", "dorado", "mármol", "marmol", "antracita", "azul petróleo", "azul marino")):
-        playlists = ["04_dark_luxury_minimal_pulse", "01_fashion_house_runway"]
+        playlists = ["07_minimal_analog_architecture", "01_istanbul_anatolian_modern", "08_ads_safe_anatolian_organic"]
         grade = "quiet_luxury_gold" if ("oro" in blob or "dorado" in blob) else "warm_obsidian_contrast"
     elif cat in ("unrolling_action", "before_after_transform", "comparison_carousel"):
-        playlists = ["07_dtc_commercial_groove", "01_fashion_house_runway"]
+        playlists = ["03_khruangbin_analog_groove", "06_french_chic_mediterranean", "08_ads_safe_anatolian_organic"]
         grade = "terracotta_dtc_clean"
     elif cat == "texture_macro":
-        playlists = ["09_minimal_melodic_techno_fashion", "11_velvet_jazzhop_voiceover_bed"]
+        playlists = ["04_european_felt_piano_strings", "07_minimal_analog_architecture", "09_ads_safe_felt_piano_chamber"]
         grade = "warm_linen_editorial"
     elif any(k in blob for k in ("crema", "beige", "blanco", "marfil", "arena", "nórdic", "minimal")):
-        playlists = ["06_french_bossa_chic", "10_mediterranean_balearic_sunset"]
+        playlists = ["06_french_chic_mediterranean", "04_european_felt_piano_strings", "09_ads_safe_felt_piano_chamber"]
         grade = "scandi_daylight" if "blanco" in blob else "warm_linen_editorial"
     else:
-        playlists = ["11_velvet_jazzhop_voiceover_bed", "03_editorial_neosoul_rhodes"]
+        playlists = ["05_real_vinyl_jazz_trio", "03_khruangbin_analog_groove", "10_ads_safe_boutique_jazz_lounge"]
         grade = "arch_digest_natural"
     return playlists, grade
 
@@ -255,6 +269,12 @@ def build_agent_description(item: dict, social: dict, safe_segs: list, unbroken:
 
     parts = []
     parts.append(f"Escena: {item.get('summary_es', '').strip()}")
+    if item.get("gancho"):
+        parts.append(f"Gancho (0–2s): {str(item.get('gancho')).strip()}")
+    if item.get("idea_reutilizar"):
+        parts.append(f"Idea creativa / uso sugerido: {str(item.get('idea_reutilizar')).strip()}")
+    if item.get("ai_enhance_idea"):
+        parts.append(f"Complemento IA (Higgsfield/Runway): {str(item.get('ai_enhance_idea')).strip()}")
 
     if safe_segs:
         seg_strs = []
@@ -416,6 +436,9 @@ def main():
                 "dominant_colors": item.get("dominant_colors") or [],
                 "camera_motion": item.get("camera_motion", ""),
                 "summary_es": item.get("summary_es", ""),
+                "gancho": item.get("gancho", ""),
+                "idea_reutilizar": item.get("idea_reutilizar", ""),
+                "ai_enhance_idea": item.get("ai_enhance_idea", ""),
                 "one_line_context": one_line,
                 "agent_description": agent_desc,
                 "usable_segments_safe": safe_segs,

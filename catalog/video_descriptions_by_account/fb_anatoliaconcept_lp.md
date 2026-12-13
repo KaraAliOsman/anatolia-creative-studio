@@ -1,4 +1,4 @@
-# Catálogo de Descripciones y Contexto — `fb_anatoliaconcept_lp` (106 videos únicos)
+# Catálogo de Descripciones y Contexto — `fb_anatoliaconcept_lp` (109 videos únicos)
 
 - **Origen:** Anatolia Concept La Paz (Facebook) (La Paz, Bolivia)
 - **Política de Personas:** PERSONAS PERMITIDAS (cuenta oficial Bolivia)
@@ -14,6 +14,30 @@
 - **Planos Continuos (`scdet`):** `0.05–5.0s` (4.95s continuo)
 - **Producto y Cámara:** Colores: `` | Estilos: `clásica medallón persa beige-rojizo, moderna abstracta gris desgastada, moderna abstracta gris-negra desgastada, geométrica gris-beige sobre parquet, beige lisa de comedor` | Cámara: Un único plano secuencia de 54 s, sin cortes detectados (0 cambios de escena), con movimiento de cámara fluido y ritmo pausado. Sin transiciones ni texto. Audio presente con volumen alto (media -12,6 
 - **Post Original:** https://m.facebook.com/watch/?v=1053169369672448&_rdr
+
+## `fb_anatoliaconcept_lp/1175273160695048` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 33.8s · 360x640 @ 30.0fps · 1 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2025-11-17):** Anatolia Concept La Paz on Reels
+- **Tramos Disponibles:** `0.0–33.8s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.facebook.com/anatoliaconcept.lp/videos/1175273160695048/
+
+## `fb_anatoliaconcept_lp/1426052584987263` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 19.85s · 720x1312 @ 25.0fps · 186 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2023-12-11):** Anatolia Concept La Paz on Reels
+- **Tramos Disponibles:** `0.0–19.85s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://www.facebook.com/anatoliaconcept.lp/videos/1426052584987263/
+
+## `fb_anatoliaconcept_lp/3621428958021688` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 44.65s · 480x640 @ 60.0fps · 32 vistas | Texto incrustado: `no`
+- **Descripción Visual:** Exhibición de alfombras Anatolia. 
+- **Contexto Original (2026-08-08):** Anatolia Concept La Paz on Reels
+- **Tramos Disponibles:** `0.0–44.65s` (limpio): Clean rug showcase
+- **Producto y Cámara:** Colores: `beige, grey` | Estilos: `modern, oriental` | Cámara: pan
+- **Post Original:** https://m.facebook.com/watch/?v=3621428958021688&_rdr
 
 ## `fb_anatoliaconcept_lp/1335574397370602` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=6/10 · 14.07s · 720x1280 @ 30.0fps · 136 vistas | Texto incrustado: `no`

@@ -1,4 +1,4 @@
-# Catálogo de Descripciones y Contexto — `tt_anatolia_concept_cbba` (83 videos únicos)
+# Catálogo de Descripciones y Contexto — `tt_anatolia_concept_cbba` (132 videos únicos)
 
 - **Origen:** Anatolia Concept Cochabamba (TikTok) (Cochabamba, Bolivia)
 - **Política de Personas:** PERSONAS PERMITIDAS (cuenta oficial Bolivia)
@@ -6,13 +6,23 @@
 
 ---
 
-## `tt_anatolia_concept_cbba/7571195198814866744` — Revelación de Dormitorio
-- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 25.47s · 478x850 @ 29.9fps · 505 vistas · 17 likes | Texto incrustado: `no`
-- **Descripción Visual:** Recorrido limpio y pausado por un dormitorio de bebé decorado con una amplia alfombra turca en tonos beige y gris claro desgastado bajo cuna y mobiliario infantil, completamente libre de personas y texto.
-- **Contexto Original (2025-11-10):** Los más pequeños de la casa se merecen lo mejor, merecen alfombras de calidad y de durabilidad, merecen alfombras turcas.
-- **Tramos Disponibles:** `0.5–11s` (limpio): Paneo suave en habitación infantil mostrando alfombra beige y gris desgastada bajo cuna y gimnasio de madera. ; `11–24.8s` (limpio): Continuación de recorrido por el dormitorio infantil destacando la amplitud y textura de la alfombra.
-- **Producto y Cámara:** Colores: `beige, gris claro, crema, topo` | Estilos: `vintage desgastado, abstracto suave` | Cámara: paneo panorámico lento de izquierda a derecha y retorno
-- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7571195198814866744
+## `tt_anatolia_concept_cbba/7626761290022669575` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 16.52s · 576x768 @ 25.0fps · 591 vistas · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Carrusel CapCut con transiciones circulares y polaroid que culmina en tomas limpias de alfombras en sala clásica, comedor, dormitorio y sala moderna.
+- **Contexto Original (2026-04-09):** #CapCut
+- **Tramos Disponibles:** `4–8.8s` (limpio): Presentación con marcos circulares y polaroid de alfombras en distintas salas. ; `9.5–16.3s` (limpio): Tomas limpias a pantalla completa de alfombras en sala, comedor, dormitorio y sala moderna.
+- **Planos Continuos (`scdet`):** `9.5–15.81s` (6.31s continuo)
+- **Producto y Cámara:** Colores: `beige, crema, gris, rojo, azul` | Estilos: `clásica persa, geométrica minimalista, abstracta desgastada` | Cámara: carrusel de fotos con transiciones circulares y estilo polaroid
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7626761290022669575
+
+## `tt_anatolia_concept_cbba/7654723983358594311` — Estilo de Vida / Pisada / Ambiente
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 49.37s · 720x1280 @ 30.0fps · 715 vistas · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Escena lifestyle acogedora de invierno donde una mujer lee y descansa sobre una alfombra beige desgastada en un rincón con espejos, cojines y alfombra roja de fondo.
+- **Contexto Original (2026-06-23):** Aprovecha los descuentos por temporada de Invierno. #alfombrasturcas #CochabambaBolivia #paratii #disñodeinteriores
+- **Tramos Disponibles:** `0–4s` (limpio): Primer plano de textura de alfombra beige y ocre con plato y libro sin personas ; `7–43s` (personas OK): Escena acogedora de mujer sentada y recostada leyendo sobre alfombra en rincón decorado ; `45.5–49.3s` (limpio): Acercamiento a la textura suave de la alfombra junto a libro abierto sin personas
+- **Planos Continuos (`scdet`):** `35.55–43.0s` (7.45s continuo) ; `0.05–4.0s` (3.95s continuo)
+- **Producto y Cámara:** Colores: `beige, crema, rojo, marrón` | Estilos: `moderno desgastado, clásico oriental` | Cámara: cámara fija con planos detalle al inicio y final
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7654723983358594311
 
 ## `tt_anatolia_concept_cbba/7431713403753843974` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 12.68s · 576x1024 @ 25.0fps · 593 vistas · 2 likes | Texto incrustado: `no`
@@ -38,6 +48,15 @@
 - **Producto y Cámara:** Colores: `#D8D2C6, #2E3440, #8C7B68, #E0B84A` | Estilos: `distresado gris y beige, geometrico triangular azul marino y beige, abstracto gris con mostaza` | Cámara: cortes entre varias salas, planos fijos y verticales
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7540442935398092088
 
+## `tt_anatolia_concept_cbba/7613794422383201543` — Estilo de Vida / Pisada / Ambiente
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 25.63s · 720x1280 @ 30.0fps · 565 vistas · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido por varias salas con alfombras geométricas y texturizadas. Tono rosado en la grabación. Sin personas. Los fotogramas 1-2 son collage con transición.
+- **Contexto Original (2026-03-05):** TikTok video #7613794422383201543
+- **Tramos Disponibles:** `7–10.5s` (limpio): Sofá de cuero con alfombra de triángulos azul petróleo y crema ; `12.8–19s` (limpio): Dormitorio, comedor y sillón con alfombras texturizadas, sin personas ; `21.5–25.6s` (limpio): Comedor y mesa de centro con alfombra de patrón escamado, toma en movimiento
+- **Planos Continuos (`scdet`):** `12.8–19.0s` (6.2s continuo)
+- **Producto y Cámara:** Colores: `azul petróleo, beige, rosa pálido por tinte, café` | Estilos: `geométrica triángulos azul petróleo y crema, geométrica triángulos negros y beige, texturizada gris, moteada beige` | Cámara: Recorrido con paneos; desenfoque de movimiento en fotogramas 8 y 2; inicio en collage
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7613794422383201543
+
 ## `tt_anatolia_concept_cbba/7620479643681885458` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 28.13s · 576x1024 @ 30.0fps · 618 vistas · 10 likes | Texto incrustado: `no`
 - **Descripción Visual:** Serie de salas y comedores con transiciones de paneles y abanicos blancos sobre alfombras beige y grises. Sin personas; buenos cortes de alfombra en planos fijos.
@@ -46,6 +65,15 @@
 - **Planos Continuos (`scdet`):** `19.5–28.0s` (8.5s continuo)
 - **Producto y Cámara:** Colores: `beige, gris, blanco, marron, verde` | Estilos: `beige texturizada, gris distressed blanco y negro, geometrica crema y marron` | Cámara: Transiciones con paneles y abanicos, luego planos fijos en cada escena
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7620479643681885458
+
+## `tt_anatolia_concept_cbba/7631264432768748818` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 30.0s · 720x1280 @ 25.0fps · 651 vistas · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recopilación de fotografías de salas decoradas con alfombras geométricas de triángulos y diseños abstractos en tonos neutros y azul, unidas con transiciones dinámicas.
+- **Contexto Original (2026-04-21):** Transforma tu hogar y tu comodidad. Encuentranos en Av. América entre Santa Cruz y Villarroel
+- **Tramos Disponibles:** `0.5–13s` (limpio): Secuencia de fotos de salas modernas con alfombras geométricas y abstractas ; `20.5–23.2s` (limpio): Vista de sala luminosa con alfombra abstracta crema y gris
+- **Planos Continuos (`scdet`):** `0.5–5.85s` (5.35s continuo)
+- **Producto y Cámara:** Colores: `beige, gris, azul marino, crema, dorado` | Estilos: `geométrica, abstracta, moderna, vintage desgastada` | Cámara: transiciones animadas con desenfoque y zoom entre fotografías de salas
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7631264432768748818
 
 ## `tt_anatolia_concept_cbba/7322206316271766789` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 18.27s · 576x576 @ 30.0fps · 663 vistas | Texto incrustado: `no`
@@ -87,6 +115,51 @@
 - **Producto y Cámara:** Colores: `gris, beige, amarillo, verde azulado, madera` | Estilos: `geométrica triangular gris y amarillo, abstracta distresed beige, gris con textura` | Cámara: Planos fijos de salas con cortes y barras negras de letterbox
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7508076437354646789
 
+## `tt_anatolia_concept_cbba/7530768731950042373` — Revelación de Dormitorio
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 25.47s · 478x850 @ 29.9fps · 229 vistas · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido por un cuarto de bebe con cuna tapizada, silla y ventana. La alfombra gris distresado ocupa buena parte del encuadre. Sin personas ni texto.
+- **Contexto Original (2025-07-24):** Dale a tú familia lo que merece. Alfombras Turcas, las mejores del mundo #DecoraciónExclusiva #alfombrasturcas #decoraciónbebé #parti
+- **Tramos Disponibles:** `9.9–15.6s` (limpio): Cuna y alfombra gris distresado, plano bajo, sin personas ; `18.5–24.2s` (limpio): Alfombra en primer plano junto a la cuna, sin personas
+- **Planos Continuos (`scdet`):** `9.9–15.6s` (5.7s continuo)
+- **Producto y Cámara:** Colores: `#E8E4DC, #9C9385, #6B4F3A, #FFFFFF` | Estilos: `abstracto distresado gris y beige sobre base crema` | Cámara: recorrido lento con paneo y plano bajo que avanza por la habitacion
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7530768731950042373
+
+## `tt_anatolia_concept_cbba/7538207362155433221` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 13.0s · 576x1024 @ 24.6fps · 331 vistas · 15 likes | Texto incrustado: `no`
+- **Descripción Visual:** Sala con sofa blanco, mesa de centro oscura con tazas y alfombra beige con vetas. En el fotograma 6.5 s aparece una figura muy pequena al fondo, sin confirmar del todo. Sin texto sobreimpreso.
+- **Contexto Original (2025-08-13):** Ese toque distintivo en tu hogar lo tenemos nosotros, no te quedes sin tu alfombra turca y dale ese toque de calidez a tu hogar
+- **Tramos Disponibles:** `2.1–5s` (limpio): Sofa blanco y mesa oscura con tazas, alfombra beige con vetas, sin personas ; `8–12.3s` (limpio): Mesa de centro y alfombra en primer plano, sin personas
+- **Planos Continuos (`scdet`):** `8.0–12.3s` (4.3s continuo)
+- **Producto y Cámara:** Colores: `#D9CBB0, #5A3A2A, #F4F1EC, #2B2521` | Estilos: `beige con vetas y manchas marron y gris, estilo distresado` | Cámara: caminata con camara en mano, avance lateral sobre la alfombra
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7538207362155433221
+
+## `tt_anatolia_concept_cbba/7608663965169700103` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 26.27s · 576x1024 @ 30.0fps · 392 vistas · 11 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido de tienda con rollos y alfombras apiladas en piso de madera. En el primer fotograma se ven piernas y brazo de una persona tirando de una alfombra. El resto es solo producto.
+- **Contexto Original (2026-02-19):** Aquí, en Anatolia Concept podrás encontrar una diversidad de colores y texturas en tamaño 80*1,50
+- **Tramos Disponibles:** `4–10.5s` (limpio): Alfombras abstractas grises y de marmol en piso de madera, sin personas ; `13–22.5s` (limpio): Pila de alfombras con trazos dorados y mostaza, sin personas
+- **Planos Continuos (`scdet`):** `4.0–10.5s` (6.5s continuo)
+- **Producto y Cámara:** Colores: `blanco, gris, dorado, marron, mostaza` | Estilos: `abstracta gris con trazos negros, marmol blanco con vetas doradas, geometrica beige con mostaza, rayas grises` | Cámara: Manual con acercamientos a detalle y panoramicas
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7608663965169700103
+
+## `tt_anatolia_concept_cbba/7611626614761262344` — Oficio / Remallado / Corte a Medida
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 23.0s · 576x1024 @ 30.0fps · 760 vistas · 27 likes | Texto incrustado: `no`
+- **Descripción Visual:** Alfombra infantil con elefantes y estrellas. Al inicio aparece un brazo con manga azul y pie desenrollando la alfombra. Termina con el logo de la marca en un fotograma.
+- **Contexto Original (2026-02-27):** Alfombras que inspiran ternura tamaño 80*1,50 #CochabambaBolivia #paratii #alfombrasturcas #disñodeinteriores #
+- **Tramos Disponibles:** `8.5–17s` (limpio): Alfombra infantil gris con elefantes celestes, solo producto ; `18.5–20.5s` (limpio): Vista cenital de alfombra infantil sobre madera
+- **Planos Continuos (`scdet`):** `9.35–17.0s` (7.65s continuo)
+- **Producto y Cámara:** Colores: `gris carbon, celeste, blanco, madera` | Estilos: `infantil gris con elefantes celestes y estrellas blancas` | Cámara: Cenital y acercamientos a detalle, con un desplazamiento de la alfombra
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7611626614761262344
+
+## `tt_anatolia_concept_cbba/7614169183223418120` — Revelación de Dormitorio
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 16.47s · 576x1024 @ 29.9fps · 659 vistas · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Tomas cercanas de una alfombra azul y beige en un dormitorio, con cama y banco. Sin personas ni texto. Todos los fotogramas son utilizables.
+- **Contexto Original (2026-03-06):** combinaciones perfectas para tu hogar.
+- **Tramos Disponibles:** `0.8–5s` (limpio): Primer plano de alfombra azul y beige sobre piso de madera ; `6.4–10.1s` (limpio): Alfombra junto a cama y banco, toma baja sin personas ; `12–15.7s` (limpio): Alfombra con banco y cama en contrapicado, sin personas
+- **Planos Continuos (`scdet`):** `0.8–5.0s` (4.2s continuo)
+- **Producto y Cámara:** Colores: `azul marino, beige, café madera, blanco` | Estilos: `abstracta azul marino y beige rasgada, geométrica triángulos azul y beige` | Cámara: Paneo lento y tomas de detalle en contrapicado; estable
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7614169183223418120
+
 ## `tt_anatolia_concept_cbba/7619741375550033170` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 23.33s · 576x1024 @ 30.0fps · 621 vistas · 8 likes | Texto incrustado: `no`
 - **Descripción Visual:** Revelado de alfombra en salas con transiciones de rotacion y destello; sin personas. El inicio es caotico, pero los tramos finales muestran bien el patron geometrico.
@@ -113,6 +186,23 @@
 - **Planos Continuos (`scdet`):** `18.5–22.8s` (4.3s continuo)
 - **Producto y Cámara:** Colores: `gris, beige, azul marino, blanco` | Estilos: `geométrica, abstracta, vintage desgastada` | Cámara: presentación de fotos con transiciones tipo polaroid y zoom digital
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7624899470597049618
+
+## `tt_anatolia_concept_cbba/7628292220520500498` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 20.2s · 720x1280 @ 30.0fps · 636 vistas · 10 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido continuo por sala de estar de oficina con alfombra abstracta beige y marrón bajo sofás oscuros, cerrando con placa de logotipo.
+- **Contexto Original (2026-04-13):** Alfombras que resaltan y dan un toque de calidez a tu hogar o tu oficina.
+- **Tramos Disponibles:** `2.5–6.5s` (limpio): Paneo limpio sobre alfombra abstracta beige y marrón en sala de oficina. ; `9.5–17.5s` (limpio): Tomas continuas de plano medio y detalle de la alfombra instalada bajo sofás marrones.
+- **Planos Continuos (`scdet`):** `2.5–6.5s` (4.0s continuo)
+- **Producto y Cámara:** Colores: `beige, marrón, crema, topo` | Estilos: `abstracta moderna, texturizada` | Cámara: paneo continuo suave en mano
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7628292220520500498
+
+## `tt_anatolia_concept_cbba/7631968964549168391` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 19.56s · 576x1024 @ 25.0fps · 606 vistas · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Carrusel de fotografías reales de alfombras en comedores y salas elegantes en tonos neutros y gris oscuro, con transiciones geométricas blancas entre escenas.
+- **Contexto Original (2026-04-23):** Alfombras que transforman tu espacio!!! Escríbenos al Whatsapp 71488489.
+- **Tramos Disponibles:** `4.8–8.5s` (limpio): Fotos de comedor y sala moderna con alfombras en tonos beige y gris ; `11.2–15s` (limpio): Vistas de sala clásica y comedor elegante con alfombras claras ; `17.8–19.5s` (limpio): Comedor moderno con alfombra gris oscura texturizada
+- **Producto y Cámara:** Colores: `gris, beige, crema, blanco, café` | Estilos: `moderna, abstracta, texturizada, clásica` | Cámara: carrusel de fotografías con transiciones geométricas blancas
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7631968964549168391
 
 ## `tt_anatolia_concept_cbba/7418689085390212357` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 8.0s · 576x1024 @ 30.0fps · 210 vistas · 3 likes | Texto incrustado: `no`
@@ -150,6 +240,33 @@
 - **Producto y Cámara:** Colores: `gris, beige, cobre, azul petroleo, blanco` | Estilos: `gris con retícula cruzada, moteado marron sobre gris, distresed gris-azul petroleo, cream con grietas oscuras, tiras texturizadas gris-beige` | Cámara: Planos frontales fijos de catalogo y paneos verticales cerca de la textura
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7463209199170800902
 
+## `tt_anatolia_concept_cbba/7576404677978344716` — Revelación de Dormitorio
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 22.97s · 478x850 @ 30.0fps · 326 vistas · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Dormitorio con una alfombra crema de vetas marron en relieve, sin personas ni texto. Buen material de recorrido visual. Le falta un gancho al inicio.
+- **Contexto Original (2025-11-24):** Alfombra Allora 3*4 tonos beige y dorados #blackfriday #alfombrasturcas #DecoraccionDelnterior #paratii
+- **Tramos Disponibles:** `1–9s` (limpio): Dormitorio con alfombra crema y motivos marron en relieve, camas de madera ; `11–22s` (limpio): Cama y alfombra beige en vista lateral y diagonal
+- **Planos Continuos (`scdet`):** `1.0–9.0s` (8.0s continuo)
+- **Producto y Cámara:** Colores: `crema, marron madera, blanco, marron oscuro` | Estilos: `crema con vetas y salpicaduras marron en relieve` | Cámara: en mano, caminata lenta con paneo y orbita suave
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7576404677978344716
+
+## `tt_anatolia_concept_cbba/7600534546039328007` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 13.84s · 576x1024 @ 25.0fps · 743 vistas · 16 likes | Texto incrustado: `no`
+- **Descripción Visual:** Recorrido por sala con sofa claro, sillon y mesas negras sobre alfombra beige abstracta. Sin personas ni texto. Tono sobrio y elegante.
+- **Contexto Original (2026-01-28):** Contamos con Alfombras con diferentes diseños y tamaños que se adecuan. a tus gustos y espacios #DecoraccionDelnterior #alfombrasturcas #disñodeinteriores #alfombrasturcas
+- **Tramos Disponibles:** `0.7–6.9s` (limpio): Sala con sofa claro y alfombra beige, planos de detalle sin personas ; `8.5–13.8s` (limpio): Mesas auxiliares negras sobre alfombra abstracta, sin personas
+- **Planos Continuos (`scdet`):** `0.7–6.9s` (6.2s continuo)
+- **Producto y Cámara:** Colores: `beige, arena, negro, marron` | Estilos: `abstracta beige con trazos, textura arena y marron en tonos neutros` | Cámara: Panoramica lenta y acercamientos a detalle, con cambios de angulo
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7600534546039328007
+
+## `tt_anatolia_concept_cbba/7628641669621091591` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 20.08s · 720x1280 @ 25.0fps · 650 vistas · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Video tipo collage y carrusel con fotografías de alfombras modernas y desgastadas instaladas en salas, comedores y dormitorios, sin personas ni texto.
+- **Contexto Original (2026-04-14):** TikTok video #7628641669621091591
+- **Tramos Disponibles:** `2.8–8.5s` (limpio): Collage dinámico de múltiples ambientes con alfombras ; `9.5–17.5s` (limpio): Fotos a pantalla completa de alfombras en sala, dormitorio y comedor
+- **Planos Continuos (`scdet`):** `2.8–8.49s` (5.69s continuo) ; `12.91–17.5s` (4.59s continuo)
+- **Producto y Cámara:** Colores: `gris, beige, crema, azul` | Estilos: `moderna, abstracta, geométrica, vintage desgastada` | Cámara: transiciones animadas de collage y deslizamiento entre fotografías
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7628641669621091591
+
 ## `tt_anatolia_concept_cbba/7663178502111382802` — Comparativa / Carrusel de Modelos
 - **Política y Técnico:** `USABLE_FULL` | Q=9/10 · Hook=9/10 · 42.0s · 720x1280 @ 30.0fps · 649 vistas · 10 likes | Texto incrustado: `sí`
 - **Descripción Visual:** Comparativa de tres estilos de alfombras (vintage azul, clásica roja y celosía crema/dorada) iniciada con un gesto de mano y flash blanco, cerrando con collage comparativo sin personas.
@@ -174,6 +291,22 @@
 - **Producto y Cámara:** Colores: `beige, gris, blanco, azul marino, crema` | Estilos: `geométrico moderno, abstracto desgastado, marmolado, clásico gris` | Cámara: cortes rápidos entre tomas estáticas y paneos suaves en interiores
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7553047521929563448
 
+## `tt_anatolia_concept_cbba/7637258389818576136` — Oficio / Remallado / Corte a Medida
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=8/10 · 43.87s · 1080x1920 @ 30.0fps · 830 vistas · 23 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Demostración de la calidad y arte de las alfombras turcas con despliegue de texturas y colores en tienda.
+- **Contexto Original (2026-05-07):** No son solo alfombras, es arte, es cultura, es historia.
+- **Tramos Disponibles:** `7.0–20.0s` (limpio): Despliegue y texturas de alfombras turcas con patrones abstractos.
+- **Producto y Cámara:** Colores: `beige, gris, tierra` | Estilos: `moderno abstracto, persa` | Cámara: tomas cenitales y despliegue manual
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7637258389818576136
+
+## `tt_anatolia_concept_cbba/7662060567070297351` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=8/10 · 45.53s · 576x768 @ 30.0fps · 609 vistas · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Catálogo sin personas de cuatro alfombras tipo pasillo mostradas primero enrolladas con texto 3D y luego extendidas: diseños clásico azul, rayado gris, geométrico beige y ondulado mostaza.
+- **Contexto Original (2026-07-13):** Contamos con excelentes piezas para tus pasillos, visítanos.
+- **Tramos Disponibles:** `5.5–9.5s` (limpio): Alfombra pasillo clásica azul y crema extendida sin texto mostrando medallones y cenefa ; `31–35s` (limpio): Alfombra pasillo moderna abstracta beige y gris desenrollada sin texto ; `41–44.5s` (limpio): Alfombra pasillo de ondas negro, gris y mostaza extendida en plano cenital
+- **Producto y Cámara:** Colores: `beige, gris, azul pétreo, negro, amarillo mostaza` | Estilos: `pasillo clásico azul con medallones, pasillo moderno geométrico, pasillo abstracto ondulado` | Cámara: Cortes rítmicos entre planos fijos de rollos verticales y planos cenitales desenrollados
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7662060567070297351
+
 ## `tt_anatolia_concept_cbba/7662473025308167432` — Presentador / Asesoría a Cámara
 - **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=8/10 · 24.8s · 576x1024 @ 30.0fps · 706 vistas · 14 likes | Texto incrustado: `no`
 - **Descripción Visual:** Dinámica visual donde una mano rechaza celular, llaves y dinero hasta recibir una alfombra enrollada crema con relieve dorado, intercalada con un plano macro limpio de textura.
@@ -191,6 +324,54 @@
 - **Producto y Cámara:** Colores: `gris, beige, crema, mostaza, terracota` | Estilos: `abstracto moderno, clásico medallón, geométrico, minimalista, ikat` | Cámara: planos detalle en ángulo picado con cortes rítmicos entre modelos
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7663628883442322696
 
+## `tt_anatolia_concept_cbba/7631971397413162258` — Revelación de Comedor
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 24.37s · 576x1024 @ 30.0fps · 687 vistas · 15 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recorrido continuo en un comedor elegante mostrando una alfombra turca beige y topo con textura geométrica en relieve, desde planos generales hasta detalle bajo las sillas.
+- **Contexto Original (2026-04-23):** Dale vida a tu hogar con nuestras alfombras turcas, tenemos variedad de diseños para todo gusto. Escríbenos al Whatsapp 71488489 y elige tu favorita.
+- **Tramos Disponibles:** `1–18.5s` (limpio): Paneo completo y planos detalle de alfombra beige texturizada bajo mesa de comedor de vidrio
+- **Producto y Cámara:** Colores: `beige, topo, gris, crema` | Estilos: `moderna, texturizada, geométrica` | Cámara: paneo suave y acercamiento progresivo al detalle de la textura
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7631971397413162258
+
+## `tt_anatolia_concept_cbba/7632337692088339730` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 39.33s · 720x1270 @ 30.0fps · 824 vistas · 23 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora en tienda promociona descuentos de feria FEXCO 2026 mostrando alfombras vintage apiladas, rollos verticales y exhibidores, con subtítulos en pantalla.
+- **Contexto Original (2026-04-24):** Aprovecha nuestros descuentos de Feria. Estamos ubicados en la Av. America entre Santa cruz y Villarroel justo al frente del banco mercantil Santa cruz.
+- **Tramos Disponibles:** `1–18s` (personas OK): Presentadora anunciando descuentos FEXCO y mostrando pilas de alfombras vintage en tienda ; `22–34.5s` (personas OK): Presentadora hablando junto a exhibidor geométrico y caminando por pasillo de rollos
+- **Producto y Cámara:** Colores: `beige, verde salvia, azul, gris, crema` | Estilos: `vintage, geométrica, moderna, clásica` | Cámara: planos fijos y seguimiento ligero de la presentadora en tienda
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7632337692088339730
+
+## `tt_anatolia_concept_cbba/7633513664665980168` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 75.33s · 576x1024 @ 30.0fps · 1,728 vistas · 23 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentador en Cochabamba mostrando la gran variedad de alfombras turcas y descuentos por feria FEXCO.
+- **Contexto Original (2026-04-27):** Aprovecha los descuentos por Feria, desde el 10 hasta el 50% #alfombrasturcas #fexco2026cochabamba #CochabambaBolivia #paratii
+- **Tramos Disponibles:** `25.0–45.0s` (limpio): Muestrario de alfombras turcas de gran formato.
+- **Producto y Cámara:** Colores: `beige, azul, marrón` | Estilos: `turco clásico, moderno abstracto` | Cámara: cámara en mano y paneos en showroom
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7633513664665980168
+
+## `tt_anatolia_concept_cbba/7652465265967680776` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 27.6s · 720x1280 @ 30.0fps · 2,262 vistas · 42 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora en tienda exhibiendo distintos modelos de alfombras modernas en tonos grises y crema, desplegándolas frente a cámara con logo fijo de la marca.
+- **Contexto Original (2026-06-17):** Alfombras Turcas que estilizan tu hogar, y forman parte de tu esencia.
+- **Tramos Disponibles:** `0–9s` (personas OK): Presentadora caminando con rollo y mostrando alfombras modernas desplegadas frente a cámara ; `10–21s` (personas OK): Presentadora sonriente posando y girando un rollo de alfombra en showroom ; `22–27.5s` (personas OK): Presentadora exhibiendo alfombra gris veteada y retirándose con ella
+- **Producto y Cámara:** Colores: `gris, beige, crema, blanco` | Estilos: `moderno, marmolado, abstracto desgastado` | Cámara: cámara fija en plano entero
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7652465265967680776
+
+## `tt_anatolia_concept_cbba/7677676609331072274` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_FULL` | Q=8/10 · Hook=7/10 · 56.6s · 576x1024 @ 30.0fps · 650 vistas · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Tomas macro detalladas de una alfombra turca beige con líneas oscuras, mostrando el reverso tejido, relieve, borde ribeteado y tacto con mano.
+- **Contexto Original (2026-08-24):** En Anatolia Concept encontrás alfombras únicas y 100% originales. #enviosnacionales #CochabambaBolivia #paratii #alfombrasturcas🇹🇷
+- **Tramos Disponibles:** `1–30s` (limpio): Tomas macro limpias del tejido, borde y reverso de la alfombra con textos informativos breves ; `33–43s` (personas OK): Mano acariciando suavemente la superficie texturizada de la alfombra ; `46–56s` (limpio): Primeros planos finales del relieve y patrón de la alfombra
+- **Producto y Cámara:** Colores: `beige, crema, marrón, gris topo` | Estilos: `moderna texturizada, geométrica lineal` | Cámara: movimiento lento y suave en primer plano sobre la textura
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7677676609331072274
+
+## `tt_anatolia_concept_cbba/7631593515495050503` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=8/10 · 23.23s · 576x1016 @ 30.0fps · 1,171 vistas · 21 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Inicia con sketch humorístico de dos vendedoras sobre alfombra clásica y luego muestra un recorrido limpio por rollos, texturas modernas, geométricas y pasillo de la tienda.
+- **Contexto Original (2026-04-22):** Alfombras de la mejor calidad, suaves al tacto e hipoalergénicas, solo las encuentras en Anatolia Concept. Horarios de atención. 9:00 a 19:00 (Lunes-Viernes) 9:00 a 15:00 (Sábados)
+- **Tramos Disponibles:** `0.5–5s` (personas OK): Sketch humorístico de dos vendedoras arrodilladas sobre alfombra clásica con texto ; `5.8–20.5s` (limpio): Recorrido limpio por exhibición de alfombras en rollos, pilas y diseños geométricos sin personas
+- **Producto y Cámara:** Colores: `beige, gris, azul marino, rojo, crema` | Estilos: `clásica, vintage desgastada, geométrica, abstracta` | Cámara: cámara fija en intro y paneo fluido por pasillo y rollos de la tienda
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7631593515495050503
+
 ## `tt_anatolia_concept_cbba/7666236529806806280` — Presentador / Asesoría a Cámara
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=8/10 · 51.27s · 576x1016 @ 30.0fps · 702 vistas · 3 likes | Texto incrustado: `sí`
 - **Descripción Visual:** Video promocional de descuentos (10% a 50%) que abre con una presentadora frente a tienda con un avión de papel y alterna placas de oferta con tomas limpias de rollos y salas instaladas.
@@ -198,6 +379,38 @@
 - **Tramos Disponibles:** `1–12.5s` (personas OK): Hook de presentadora frente a la tienda con avión de papel anunciando hasta 50% de descuento. ; `13.8–16s` (limpio): Toma limpia de cinco rollos de alfombras en tonos neutros exhibidos en showroom. ; `45–47.5s` (limpio): Sala amplia con sofá esquinero marrón y alfombra crema de líneas geométricas, libre de personas y texto.
 - **Producto y Cámara:** Colores: `beige, crema, marrón, gris, rojo` | Estilos: `distressed moderno, geométrico, clásico floral, marroquí` | Cámara: cámara fija en presentadora seguida de cortes rápidos a detalles y salas
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7666236529806806280
+
+## `tt_anatolia_concept_cbba/7625642932040764680` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 25.88s · 576x1024 @ 25.0fps · 580 vistas · 5 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video con marco de cámara que inicia en pantalla dividida triple y luego recorre a pantalla completa alfombras modernas en dos salas y un cuarto de bebé.
+- **Contexto Original (2026-04-06):** TikTok video #7625642932040764680
+- **Tramos Disponibles:** `3.5–7.8s` (limpio): Pantalla dividida triple mostrando alfombras en dormitorio infantil y dos salas. ; `9–11.5s` (limpio): Toma de sala con sofá curvo gris y alfombra neutra beige. ; `15–25.4s` (limpio): Recorrido por sala con alfombra moderna púrpura y cuarto de bebé con alfombra beige.
+- **Producto y Cámara:** Colores: `púrpura, negro, beige, gris, crema` | Estilos: `ondulada contemporánea, abstracta moderna, vintage desgastada` | Cámara: paneos lentos con transiciones rápidas y marco simulado de cámara
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7625642932040764680
+
+## `tt_anatolia_concept_cbba/7639866136829381896` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 17.57s · 576x1024 @ 30.0fps · 721 vistas · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora con micrófono hablando frente a una alfombra abstracta azul y óxido, intercalado con planos cortos de comedor y sala con texto de marca y teléfono superpuesto.
+- **Contexto Original (2026-05-14):** Alfombras que le dan exclusividad a cada uno de tus espacios
+- **Tramos Disponibles:** `0–1.8s` (limpio): Plano general de comedor con alfombra gris y beige (con texto superpuesto de marca) ; `2.5–13.3s` (personas OK): Presentadora hablando frente a alfombra abstracta azul y óxido en exhibición ; `13.8–15.6s` (limpio): Plano general de sala moderna con alfombra beige y gris (con texto y teléfono superpuesto)
+- **Producto y Cámara:** Colores: `azul petróleo, óxido, gris, beige` | Estilos: `moderno abstracto desgastado, contemporáneo neutro` | Cámara: plano fijo con presentadora e insertos de planos generales de ambientes
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7639866136829381896
+
+## `tt_anatolia_concept_cbba/7649131339425336584` — Detalle Macro de Textura y Tejido
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 20.73s · 576x1024 @ 30.0fps · 775 vistas · 8 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Montaje dinámico de planos detalle de rollos, tejidos, relieves florales y diseño geométrico con textos sobrepuestos, cerrando en una sala decorada y logo de la marca.
+- **Contexto Original (2026-06-08):** Tenemos la opción perfecta para ti, visita nuestra sucursal de cochabamba. #descuentos #alfombrasturcas #paratii #CochabambaBolivia
+- **Tramos Disponibles:** `0.5–4.5s` (limpio): Rollos modernos y primer plano de alfombra diseño geométrico azul y terracota con texto ; `7.5–13.8s` (limpio): Detalles de tejido, borde enrollado y relieve floral en crema con textos promocionales ; `16.5–18.5s` (limpio): Sala decorada con sofá beige y alfombra moderna en tonos grises y crema
+- **Producto y Cámara:** Colores: `beige, gris, crema, azul, terracota` | Estilos: `moderno, geométrico, relieve floral, desgastado` | Cámara: cortes rápidos con paneos suaves y transiciones de zoom
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7649131339425336584
+
+## `tt_anatolia_concept_cbba/7650618824022183175` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 38.67s · 576x1022 @ 30.0fps · 814 vistas · 11 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recorrido promocional por detalles de tejido, escena en sala con modelo, y exhibición de rollos y pilas de alfombras modernas en tienda hasta la fachada.
+- **Contexto Original (2026-06-12):** Las mejores alfombras del mundo las encontrarás #alfombrasturcas #paratii #CochabambaBolivia #DecoraccionDelnterior
+- **Tramos Disponibles:** `0–3.5s` (limpio): Primer plano de borde de alfombra enrollada con texto ¿Qué nos define? ; `9–12.5s` (limpio): Detalle de alfombra geométrica en tonos tierra con texto Exclusividad ; `17.5–34s` (limpio): Recorrido por rollos, paredes y pilas de alfombras modernas en tienda sin personas
+- **Producto y Cámara:** Colores: `beige, gris, crema, marrón, negro` | Estilos: `moderno, abstracto desgastado, geométrico` | Cámara: paneos suaves y planos detalle en movimiento
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7650618824022183175
 
 ## `tt_anatolia_concept_cbba/7674268864208702727` — Presentador / Asesoría a Cámara
 - **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=7/10 · 60.83s · 576x1016 @ 30.0fps · 220 vistas · 5 likes | Texto incrustado: `sí`
@@ -231,6 +444,31 @@
 - **Producto y Cámara:** Colores: `crema, azul marino, ocre, gris` | Estilos: `abstracto azul marino y ocre (manchas), geometrico azul-ocre, piedra/mosaico crema, rombos crema y gris` | Cámara: close-up con paneo sobre la superficie de la alfombra
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7427212534907751686
 
+## `tt_anatolia_concept_cbba/7498074602417966342` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 49.63s · 576x1024 @ 30.0fps · 248 vistas · 9 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Recorrido por la tienda con la presentadora: fachada, alfombras desplegadas y rollos. Subtítulos grandes en casi todos los planos; buenos primeros planos de textura sin personas.
+- **Contexto Original (2025-04-27):** No puedes perder esta oportunidad, ven y descubre los descuentos que tenemos para ti
+- **Tramos Disponibles:** `8–14s` (limpio): Primeros planos y paneo de alfombra beige con textura, sin personas ; `24–31s` (limpio): Alfombra de 80x1.50 y rollos de alfombra, sin personas
+- **Producto y Cámara:** Colores: `beige, gris, blanco, marrón` | Estilos: `abstracta desgastada beige, tejido con texturas craqueladas, rollos de estilo geométrico` | Cámara: Paneo lento y cortes entre planos generales de tienda y primeros planos de alfombra
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7498074602417966342
+
+## `tt_anatolia_concept_cbba/7678766710849113362` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=6/10 · 59.1s · 576x1016 @ 30.0fps · 399 vistas · 13 likes | Texto incrustado: `no`
+- **Descripción Visual:** Presentadora con suéter rosa y verde mostrando alfombras en tienda, con planos de producto sin personas. Solo el fotograma 3 tiene texto grande ('2,40*3,40'), así que no es texto en la mayoría de los fotogramas. Los tramos sin persona son aproximados porque el contact sheet muestra un fotograma cada ~6,6 s.
+- **Contexto Original (2026-08-27):** Los tamaños que necesitas los encontrarás en Anatolia Concept. Ven y encuentra el tamaño exacto para tu espacio.
+- **Tramos Disponibles:** `35–38s` (limpio): Primer plano de alfombra gris distresada, sin personas (aprox., entre muestras) ; `47–51s` (limpio): Alfombra geométrica beige y dorada, sin personas (aprox., entre muestras)
+- **Planos Continuos (`scdet`):** `47.0–51.0s` (4.0s continuo)
+- **Producto y Cámara:** Colores: `gris, rosa pastel, beige, dorado` | Estilos: `abstracta gris distresada, geométrica beige con líneas doradas, patrones grises y azules en pared` | Cámara: plano medio fijo con paneos y primeros planos de alfombra
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7678766710849113362
+
+## `tt_anatolia_concept_cbba/7712629488500149512` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=7/10 · Hook=5/10 · 60.17s · 576x1024 @ 30.0fps · 230 vistas · 9 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video conversacional entre una asesora con polo guindo y una clienta frente a alfombras enrolladas con carteles de 50% y 60% de descuento, incluyendo texto sobreimpreso del horario de atención en el tramo final.
+- **Contexto Original (2026-11-26):** No dejes pasar esta gran oportunidad #rebajas #blackfriday #parati #CochabambaBolivia
+- **Tramos Disponibles:** `1–40s` (personas OK): Asesora y clienta conversando frente a rollos de alfombras con letreros de descuento, sin texto sobreimpreso ; `41–58s` (personas OK): Cierre de la conversación con horario de atención sobreimpreso en pantalla
+- **Producto y Cámara:** Colores: `beige, gris, negro, guindo/burdeos, rojo letreros` | Estilos: `moderna con greca, moderna bicolor, peluda/shaggy` | Cámara: plano medio abierto casi fijo con leves movimientos en mano
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7712629488500149512
+
 ## `tt_anatolia_concept_cbba/7426484393914469637` — Comparativa / Carrusel de Modelos
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=8/10 · 12.92s · 576x768 @ 25.0fps · 8 vistas | Texto incrustado: `sí`
 - **Descripción Visual:** Formato de eleccion: 'Y yo le pregunto cual tu quieres' con 'ESTE / O ESTE' sobre cada alfombra. Sin personas. Texto grande en 7 de 9 fotogramas; dos fotogramas son placas negras con texto.
@@ -254,6 +492,22 @@
 - **Tramos Disponibles:** `0.6–10.7s` (personas OK): Mujer con gafas de sol mostrando carteles de promocion Black Friday y 70% de descuento, con telefonos en las manos
 - **Producto y Cámara:** Colores: `beige, rosa (texto), negro (gafas), azul (telefonos)` | Estilos: `fondo de pared multicolor abstracto (no es alfombra en venta)` | Cámara: Plano fijo con cortes rapidos y un movimiento de pantalla en el fotograma 8
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7572674675428297995
+
+## `tt_anatolia_concept_cbba/7573754767420296460` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=8/10 · 22.96s · 720x1280 @ 25.0fps · 269 vistas · 6 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video de motion graphics sobre fondo negro con titulo BLACK FRIDAY HASTA 70% DE DESCUENTO y fecha del 17 al 30 de noviembre. Muestra salas y alfombras sin personas. Es el video mas limpio para usar sin gente.
+- **Contexto Original (2025-11-17):** No olvides pasar por nuestra tienda y elegir la alfombra de tu preferencia #CochabambaBolivia #paratii #alfombrasturcas #disñodeinteriores
+- **Tramos Disponibles:** `3.5–11.5s` (limpio): Salas con alfombras abstractas grises y geometricas, sin personas, con texto Black Friday ; `14–19.5s` (limpio): Cuna, mesa de centro y alfombra beige clasica, sin personas
+- **Producto y Cámara:** Colores: `negro, rojo, blanco, gris, beige` | Estilos: `abstracta gris-beige, geometrica triangulos gris-azul, clasica beige con motivos marron` | Cámara: fotos fijas con paneo lento y transiciones tipo slideshow
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7573754767420296460
+
+## `tt_anatolia_concept_cbba/7616512723903417607` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=8/10 · 22.2s · 576x1024 @ 30.0fps · 707 vistas · 15 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Solo manos (sin rostro) muestran muestras de alfombra frente a rollos. Hay texto grande de tamaño en 5 de 9 fotogramas (S. ROSE, ALLORA, MISHA, QUADRO y logo). Todos los fotogramas tienen manos, así que no hay tomas limpias sin persona.
+- **Contexto Original (2026-03-12):** En Anatolia Concept podrás encontrar alfombras únicas que realzan tu hogar #DecoraccionDelnterior #CochabambaBolivia #alfombrasturcas #paratii
+- **Tramos Disponibles:** `1.1–4.5s` (personas OK): Manos mostrando alfombra con texto 'S. ROSE TAMAÑO 2x3' ; `11.1–13.6s` (personas OK): Manos con alfombra verde moteada en primer plano ; `18.6–21.1s` (personas OK): Manos con alfombra gris oscura y logo de marca al final
+- **Producto y Cámara:** Colores: `rojo vino, gris, beige, verde grisáceo` | Estilos: `abstracta con trazos negros, moteada verde grisácea, geométrica gris y beige, abstracta gris y negra` | Cámara: Cámara fija frontal; manos en primer plano que sostienen las alfombras
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7616512723903417607
 
 ## `tt_anatolia_concept_cbba/7419033099872357637` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=7/10 · 25.64s · 720x1280 @ 25.0fps · 504 vistas · 3 likes | Texto incrustado: `no`
@@ -294,6 +548,38 @@
 - **Tramos Disponibles:** `0.4–5.4s` (limpio): Medallon persa azul y durazno con texto sobreimpreso, sin personas ; `6.4–8.4s` (limpio): Alfombra completa sobre piso, con texto sobreimpreso, sin personas
 - **Producto y Cámara:** Colores: `#2F5D7C, #D9956A, #EDE6D6, #7C9CB0` | Estilos: `medallon persa azul, durazno y crema` | Cámara: zoom y paneo sobre la alfombra, de primer plano a plano completo
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7553048603556678923
+
+## `tt_anatolia_concept_cbba/7615995065084693767` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=7/10 · 27.23s · 576x864 @ 30.0fps · 407 vistas · 4 likes | Texto incrustado: `no`
+- **Descripción Visual:** Montaje de ambientes con efectos de rotación y caleidoscopio. Aparece un gato sobre la alfombra en los últimos fotogramas. No hay personas; el gato no cuenta como persona.
+- **Contexto Original (2026-03-11):** TikTok video #7615995065084693767
+- **Tramos Disponibles:** `4.4–8s` (limpio): Comedor y mesa con alfombra gris; el fotograma 3 tiene marcos rotados ; `13.6–20s` (limpio): Sala y dormitorio con alfombra beige y gris, caleidoscopio en el 6 ; `22.8–26s` (limpio): Gato sobre alfombra gris en collage (animal, no persona)
+- **Producto y Cámara:** Colores: `gris, beige, café oscuro, blanco` | Estilos: `abstracta gris moteada, abstracta beige y negra, texturizada gris, geométrica gris y azul` | Cámara: Estático con transiciones rotadas y efecto caleidoscopio
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7615995065084693767
+
+## `tt_anatolia_concept_cbba/7624954487823715602` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=7/10 · 11.27s · 576x1024 @ 30.0fps · 872 vistas · 17 likes | Texto incrustado: `no`
+- **Descripción Visual:** Presentador en tienda explicando y mostrando alfombras de 80x150 cm en tonos beige y gris con diseños geométricos y abstractos para pasillos o pie de cama.
+- **Contexto Original (2026-04-04):** Alfombras 80*1,50 Ideales para pasillos o pie de cama
+- **Tramos Disponibles:** `0–2.3s` (personas OK): Presentador hablando a cámara en tienda junto a alfombras enrolladas. ; `2.8–4s` (personas OK): Muestra de alfombra angosta con diseño geométrico de rombos. ; `6.4–10s` (personas OK): Presentación de alfombras crema y gris de 80x150 cm sostenidas frente a cámara.
+- **Producto y Cámara:** Colores: `beige, crema, gris, topo` | Estilos: `geométrica de rombos, abstracta moderna, pasillo o pie de cama` | Cámara: cámara en mano estilo selfie con cortes rápidos
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7624954487823715602
+
+## `tt_anatolia_concept_cbba/7628627527249956104` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=7/10 · 12.24s · 576x1024 @ 25.0fps · 607 vistas · 7 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video tipo meme en CapCut con actor recortado quitándose gafas y texto sobre recomendaciones, sobre fondo estático de sala moderna con alfombra gris.
+- **Contexto Original (2026-04-14):** #CapCut
+- **Tramos Disponibles:** `0.5–12s` (personas OK): Meme humorístico superpuesto sobre sala moderna con alfombra gris y texto promocional.
+- **Producto y Cámara:** Colores: `gris claro, blanco, beige, marrón` | Estilos: `geométrica moderna, texturizada` | Cámara: fondo estático con zoom digital sobre meme superpuesto
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7628627527249956104
+
+## `tt_anatolia_concept_cbba/7630103557219372296` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=7/10 · 36.13s · 480x846 @ 30.0fps · 832 vistas · 22 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video humorístico de vendedoras en tienda reaccionando al pedido de fotos, posando con distintos rollos de alfombras, un plano limpio de exhibición y cierre con logo.
+- **Contexto Original (2026-04-18):** Alfombras turcas, hipoalergénicas en variedad de colores y estilos para combinar tu espacio preferido. Horarios de atención 9:00 - 19:30 de lunes a viernes. 9:00 - 15:00 Sábado.
+- **Tramos Disponibles:** `8.5–27.5s` (personas OK): Vendedoras posando con alfombras enrolladas y empacadas en la tienda ; `29–32s` (limpio): Plano limpio de rollos de alfombras exhibidas en tonos beige y dorado
+- **Producto y Cámara:** Colores: `beige, gris, crema, dorado, guindo` | Estilos: `clásica, geométrica, moderna, floral` | Cámara: cortes entre planos fijos y leve movimiento en mano
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7630103557219372296
 
 ## `tt_anatolia_concept_cbba/7301767356827667718` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 24.5s · 576x1024 @ 30.0fps · 703 vistas · 5 likes | Texto incrustado: `no`
@@ -375,6 +661,14 @@
 - **Producto y Cámara:** Colores: `azul marino, blanco, beige, madera` | Estilos: `geometrica azul y blanca, triangulos azules, chevron beige` | Cámara: plano casi fijo en el comedor; luego paneos con overlay de camara simulada
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7435345460757286199
 
+## `tt_anatolia_concept_cbba/7505171497762245893` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 42.77s · 576x1024 @ 30.0fps · 44 vistas · 3 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora en tienda mostrando alfombras beige y medidas (1.60x2.30) con subtítulos grandes. Cierra con exterior de la tienda entre Villarruel y Santa Cruz. Segundo tramo sin personas en los rollos.
+- **Contexto Original (2025-05-16):** Aprovecha nuestros descuentos desde el 10% hasta el 50% en todas nuestras colecciones
+- **Tramos Disponibles:** `26–36s` (limpio): Primeros planos de rollos de alfombra con patrones florales y geométricos
+- **Producto y Cámara:** Colores: `beige, gris, azul marino, amarillo` | Estilos: `geométrica triangular, beige con textura, floral clara` | Cámara: Plano medio fijo a la presentadora y planos cerrados de rollos con transiciones
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7505171497762245893
+
 ## `tt_anatolia_concept_cbba/7507362912902597893` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 16.96s · 576x1024 @ 25.0fps · 237 vistas · 7 likes | Texto incrustado: `sí`
 - **Descripción Visual:** Piezas gráficas con marco blanco sobre fondo verde azulado: 'Nueva Colección', 'Anatolia Concept', 'Textura' y 'Alfombras turcas'. Sin personas; el texto tapa la mitad de los fotogramas.
@@ -398,6 +692,22 @@
 - **Tramos Disponibles:** `15.5–17s` (limpio): Foto enmarcada de cuna con alfombra gris distresado, sin personas ; `19.3–20.5s` (limpio): Foto enmarcada de comedor con alfombra gris, sin personas ; `23–24s` (limpio): Foto enmarcada de sala con sofa blanco y alfombra gris, sin personas
 - **Producto y Cámara:** Colores: `#111111, #FFFFFF, #D8D0C4, #8A7F72` | Estilos: `gris y beige distresado abstracto, multicolor a rayas (no es el producto)` | Cámara: fotos enmarcadas que rotan, se deslizan e inclinan sobre fondo negro o rojo
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7539056330460433670
+
+## `tt_anatolia_concept_cbba/7577877878906359051` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 9.33s · 720x1280 @ 30.0fps · 691 vistas · 4 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video de oferta con texto PARA QUE NO TE PIERDAS LOS DESCUENTOS y recuadro Hoy atendemos hasta las 21:00 con logo dorado. Recorre salas y comedores sin personas. Un objeto decorativo de cuentas aparece en un fotograma; no es una persona.
+- **Contexto Original (2025-11-28):** No dejes pasar está oportunidad. #paratii #DecoraccionDelnterior #blackfriday
+- **Tramos Disponibles:** `0.5–2.6s` (limpio): Sala con alfombra azul-crema, texto de promo sobreimpreso ; `3.6–6s` (limpio): Primer plano de alfombra gris y blanca con texto ; `6.8–9.3s` (limpio): Comedor y alfombra azul-gris con texto y logo
+- **Producto y Cámara:** Colores: `beige, dorado, gris, azul` | Estilos: `abstracta gris-azul con dorado, beige lisa con textura, clasica marron-beige, azul-gris abstracta` | Cámara: en mano con paneos lentos
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7577877878906359051
+
+## `tt_anatolia_concept_cbba/7613478034280336647` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 14.43s · 720x1280 @ 30.0fps · 569 vistas · 7 likes | Texto incrustado: `no`
+- **Descripción Visual:** Collage de salas y comedores con alfombras en mosaico y marcos de cámara (REC, 4K 60FPS). Sin personas. Las tomas limpias están en los fotogramas 4, 5 y 7-9.
+- **Contexto Original (2026-03-04):** Lo que tu hogar necesita, alfombras Turcas
+- **Tramos Disponibles:** `5–8s` (limpio): Comedor y mesa con alfombra beige y negra, toma limpia ; `10–14.4s` (limpio): Salas con alfombra gris y azul, toma limpia sin personas
+- **Producto y Cámara:** Colores: `beige, gris, madera café, azul marino` | Estilos: `abstracta gris moteada, texturizada beige y negra, geométrica azul y crema, tonos tierra vintage` | Cámara: Estático; transiciones en mosaico con marcos de cámara REC al inicio
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7613478034280336647
 
 ## `tt_anatolia_concept_cbba/7617183189114703111` — Estilo de Vida / Pisada / Ambiente
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 20.47s · 720x1280 @ 30.0fps · 638 vistas · 15 likes | Texto incrustado: `no`
@@ -430,6 +740,30 @@
 - **Tramos Disponibles:** `11–21s` (limpio): Vista POV entre rollos de alfombra; hoja de papel en primer plano tapa parte del tapete, sin personas visibles ; `25–30.5s` (limpio): Alfombra con motivo persa gris y ocre; hoja de papel en el borde inferior
 - **Producto y Cámara:** Colores: `gris, ocre, crema, blanco, negro` | Estilos: `persa-medallon gris y ocre, geometrica gris, abstracta crema con vetas, clasica con bordes` | Cámara: POV con hoja de papel en primer plano, caminata en mano entre rollos, luego planos de presentador
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7621665600691047687
+
+## `tt_anatolia_concept_cbba/7623867282971774215` — Comparativa / Carrusel de Modelos
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 12.12s · 576x1024 @ 25.0fps · 613 vistas · 12 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Collage de salas y comedores con transiciones de paneles y texto 'Spring...' con corazones en casi todos los fotogramas. Sin personas; el texto tapa parte de la imagen en la mayoria de los planos.
+- **Contexto Original (2026-04-01):** TikTok video #7623867282971774215
+- **Tramos Disponibles:** `0–1.5s` (limpio): Pantalla dividida con sala y alfombra beige, sin personas ; `9–12.1s` (limpio): Collage y primer plano de alfombra gris y dorada con texto 'Spring...' sobre la imagen
+- **Producto y Cámara:** Colores: `beige, marron, dorado, gris, negro` | Estilos: `beige y dorada con motivos, gris y dorada con vetas, marron con motivos orientales` | Cámara: Collage con paneles, transiciones de triangulos y destellos, cierre con plano fijo
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7623867282971774215
+
+## `tt_anatolia_concept_cbba/7627578094928350471` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 14.97s · 576x1024 @ 30.0fps · 805 vistas · 19 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video informativo de horarios mostrando fachada de la tienda, personal barriendo y desenrollando alfombras con rótulos de días, y placa final con dirección.
+- **Contexto Original (2026-04-11):** Atención de Lunes a Viernes de 09:00 a 19:30 y Sábado de 09:00 a 15:00
+- **Tramos Disponibles:** `0–4.8s` (limpio): Fachada de Anatolia Concept e interior del showroom con texto de consulta. ; `5.2–11.5s` (personas OK): Personal en tienda barriendo tapete y mostrando alfombras con días de la semana. ; `12.2–14.9s` (limpio): Placa final con logotipo de Anatolia Concept y dirección.
+- **Producto y Cámara:** Colores: `guindo, beige, crema, gris, dorado` | Estilos: `clásica con medallón, abstracta moderna, relieve floral, tapete de entrada` | Cámara: tomas fijas y paneos cortos en mano con cortes rápidos
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7627578094928350471
+
+## `tt_anatolia_concept_cbba/7628981839327202567` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=6/10 · 70.6s · 480x846 @ 30.0fps · 1,023 vistas · 30 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora en tienda explica medidas y muestra alfombras modernas y geométricas, intercalando planos detalle de texturas puras y una toma de mano tocando la fibra.
+- **Contexto Original (2026-04-15):** Alfombras en variedad de tonos y estilos para dar el toque de perfeccion a tu hogar.
+- **Tramos Disponibles:** `1–22s` (personas OK): Presentadora explicando tamaños y mostrando alfombras en tienda ; `33–54s` (limpio): Tomas de detalle y textura de alfombras grises, amarillas y marmoladas sin personas ; `57–69s` (personas OK): Presentadora mostrando alfombra crema desenrollada frente a exhibidor
+- **Producto y Cámara:** Colores: `gris, crema, amarillo, dorado, azul` | Estilos: `abstracta, geométrica, marmolada, lineal moderna` | Cámara: cámara fija en presentación y paneo cercano sobre texturas de alfombras
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7628981839327202567
 
 ## `tt_anatolia_concept_cbba/7303278435089091845` — Comparativa / Carrusel de Modelos
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 19.5s · 576x1024 @ 30.0fps · 193 vistas | Texto incrustado: `no`
@@ -471,14 +805,6 @@
 - **Producto y Cámara:** Colores: `crema, beige, marron, blanco` | Estilos: `beige abstracto con vetas marrones tipo marmol, rayado horizontal beige y marron, beige con grietas marrones` | Cámara: Planos cerrados en mano con paneos laterales y cortes con collage sobre fondo negro
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7443961362180623671
 
-## `tt_anatolia_concept_cbba/7450596979157028101` — Revelación de Sala / Living
-- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 114.52s · 576x1024 @ 25.0fps · 76 vistas · 4 likes | Texto incrustado: `sí`
-- **Descripción Visual:** Video navideño en ambiente familiar de sala donde se muestran dos alfombras turcas clásicas (beige dorado y medallón terracota con azul) entre escenas de decoración y cena, cerrando con tarjeta gráfica de felices fiestas.
-- **Contexto Original (2024-12-20):** Anatolia Concept te desea feliz navidad
-- **Tramos Disponibles:** `1.5–14s` (personas OK): Escena familiar navideña con niña decorando sobre alfombra clásica beige en la sala. ; `59–69.5s` (limpio): Tomas limpias de alfombra beige con detalles dorados y alfombra medallón terracota y azul sin personas. ; `79–105s` (personas OK): Reunión familiar navideña en sala compartiendo alrededor de la mesa sobre alfombra medallón.
-- **Producto y Cámara:** Colores: `beige, terracota, azul, dorado, rojo` | Estilos: `clásico medallón, vintage desgastado` | Cámara: cámara en mano con planos medios familiares y detalles cenitales
-- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7450596979157028101
-
 ## `tt_anatolia_concept_cbba/7496548407159393542` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 16.8s · 720x1280 @ 25.0fps · 592 vistas · 8 likes | Texto incrustado: `no`
 - **Descripción Visual:** Collage de salas con alfombras grises y beige, con transiciones de desenfoque y tinte rosado. Sin personas ni texto sobreimpreso. Los tramos limpios son las escenas de sala de los fotogramas 6-9.
@@ -510,6 +836,30 @@
 - **Tramos Disponibles:** `27.4–52s` (limpio): Pilas de alfombras grises y marmoleadas en tienda, sin personas (fotograma 5 con movimiento borroso)
 - **Producto y Cámara:** Colores: `gris, beige, blanco, turquesa (fachada)` | Estilos: `rollos geometricos gris y beige, rollos florales blancos y negros, pilas gris marmoleado, pila gris con textura de rayas` | Cámara: Camara en mano que recorre la tienda y acerca la camara a las pilas; movimiento brusco en 5-6
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7570060281666227512
+
+## `tt_anatolia_concept_cbba/7601186832059092231` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 9.52s · 576x1024 @ 25.0fps · 650 vistas · 6 likes | Texto incrustado: `no`
+- **Descripción Visual:** Formato de pantalla dividida con varias salas y alfombras. No hay personas ni texto. Incluye una captura de interfaz de red social en el ultimo fotograma.
+- **Contexto Original (2026-01-30):** #CapCut
+- **Tramos Disponibles:** `0.5–3s` (limpio): Alfombra rayada multicolor sobre piso de madera y sala de fondo ; `4.8–8.5s` (limpio): Salas con alfombras beige de damasco y cuadros, sin personas
+- **Producto y Cámara:** Colores: `beige, marron, rojo, gris` | Estilos: `rayas multicolor sobre madera, cuadros geometricos beige y gris, damasco beige clasico` | Cámara: Pantalla dividida con transiciones de desenfoque y zoom leve
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7601186832059092231
+
+## `tt_anatolia_concept_cbba/7609057235611864328` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 57.97s · 576x1024 @ 30.0fps · 300 vistas · 8 likes | Texto incrustado: `no`
+- **Descripción Visual:** Salas clasicas con muebles de madera oscura y sofas cafes sobre alfombras ocre y crema. No hay personas ni texto. Ritmo pausado de recorrido.
+- **Contexto Original (2026-02-20):** Combinación perfecta en tonos terracota en recibidor, sala y comedor.
+- **Tramos Disponibles:** `2.5–9.5s` (limpio): Mesa redonda oscura sobre alfombra ocre, sin personas ; `15.5–22.5s` (limpio): Sala de sofas cafes con alfombra crema y ocre, sin personas ; `35–42s` (limpio): Sillon y lampara sobre alfombra dorada y naranja, sin personas
+- **Producto y Cámara:** Colores: `ocre, marron, crema, dorado, rojo` | Estilos: `ocre y terracota abstracta, geometrica crema con formas, dorada y naranja con rombos` | Cámara: Panoramicas lentas y cambios de angulo en travelling
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7609057235611864328
+
+## `tt_anatolia_concept_cbba/7615635547473693970` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=5/10 · 65.6s · 576x1024 @ 30.0fps · 539 vistas · 11 likes | Texto incrustado: `no`
+- **Descripción Visual:** Tour largo por salas y comedores con alfombras abstractas. Tiene collage y transiciones tipo polaroid. Sin personas. Gancho débil por la duración de 65 s.
+- **Contexto Original (2026-03-10):** TikTok video #7615635547473693970
+- **Tramos Disponibles:** `18–26s` (limpio): Comedor con lámpara de araña y alfombra beige texturizada, sin personas ; `40–48s` (limpio): Comedor con mesa de mármol y alfombra gris, sin personas ; `55–62.5s` (limpio): Sala verde con alfombra beige y sofá, sin personas
+- **Producto y Cámara:** Colores: `beige, gris, madera café, verde esmeralda` | Estilos: `abstracta gris y beige, geométrica crema y dorada, abstracta marrón y beige` | Cámara: Estático y paneos; transiciones en collage y polaroid (fotograma 5)
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7615635547473693970
 
 ## `tt_anatolia_concept_cbba/7306912447976213765` — Revelación de Sala / Living
 - **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=4/10 · 74.7s · 480x848 @ 30.0fps · 215 vistas · 3 likes | Texto incrustado: `no`
@@ -559,6 +909,14 @@
 - **Producto y Cámara:** Colores: `beige, marron, blanco (sofa), gris oscuro (mesas)` | Estilos: `beige con trazos marrones abstractos` | Cámara: Paneo lento y travelling por la sala, con giros suaves
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7570379779644427532
 
+## `tt_anatolia_concept_cbba/7685156393392950536` — Presentador / Asesoría a Cámara
+- **Política y Técnico:** `USABLE_FULL` | Q=6/10 · Hook=4/10 · 19.7s · 576x1016 @ 30.0fps · 650 vistas · 16 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Presentadora con polo azul en showroom de alfombras con subtítulos grandes de celebración de aniversario en Cochabamba; el gancho es genérico, sin producto destacado en los primeros segundos. Cierre con vista aérea y placa de contacto.
+- **Contexto Original (2026-09-13):** ¡Feliz aniversario, Cochabamba! 🌸✨ Con cariño, Anatolia Concept #alfombrasturcas🇹🇷 #CochabambaBolivia #aniversario
+- **Tramos Disponibles:** `1–5.4s` (personas OK): Presentadora de pie con polo azul en pasillo de alfombras, texto 'En el mes / En Anatolia Concept / Esta hermosa celebración' ; `7.6–12.1s` (personas OK): Presentadora sentada sobre alfombras apiladas, texto 'Agradecemos profundamente a Cochabambina por abrirnos / Feliz aniversario' ; `14.3–18.7s` (limpio): Cierre sin personas: vista aérea de Cochabamba con Cristo y placa de contacto de Anatolia Concept
+- **Producto y Cámara:** Colores: `azul marino (polo), gris, beige, celeste (cielo), rojo granate (placa final), dorado` | Estilos: `alfombra de pasillo gris abstracta, alfombras apiladas gris y beige con textura de mármol, alfombra gris-azulada de trazos` | Cámara: fija, plano medio a entero; sin movimiento notable
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7685156393392950536
+
 ## `tt_anatolia_concept_cbba/7438712529209068855` — Recorrido por Showroom / Tienda
 - **Política y Técnico:** `USABLE_FULL` | Q=5/10 · Hook=7/10 · 35.43s · 576x1024 @ 29.4fps · 576 vistas · 11 likes | Texto incrustado: `sí`
 - **Descripción Visual:** Recorrido por tienda con alfombras enrolladas y etiquetas rojas de precio. Sin personas. Sticker 'Black Friday' en todos los fotogramas, por eso es texto sobreimpreso mayoritario. Ojo: el sticker tapa parte de la alfombra en varios fotogramas.
@@ -582,6 +940,14 @@
 - **Tramos Disponibles:** `5.5–9.5s` (limpio): Alfombra distresed beige y verde con overlay de camara ; `10.5–14.5s` (limpio): Alfombra quatrefoil marron y crema con overlay de camara ; `15.5–22.1s` (limpio): Alfombra quatrefoil y distresed en primer plano con overlay HUD
 - **Producto y Cámara:** Colores: `verde menta, beige, marron, cobre` | Estilos: `quatrefoil marron y crema, distresed verde-beige, distresed marron-cobre` | Cámara: plano en mano sobre alfombra con paneo lento; overlay de camara simulada en todo el clip
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7442846448330280248
+
+## `tt_anatolia_concept_cbba/7645415750613601544` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=5/10 · Hook=6/10 · 12.13s · 576x1024 @ 30.0fps · 699 vistas · 10 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video promocional de descuentos en tres ambientes (sala, dormitorio y comedor) sin personas, pero con texto grande superpuesto y marca de agua CapCut en todas las tomas.
+- **Contexto Original (2026-05-29):** No dejes pasar está gran oportunidad, y aprovecha nuestros grandes descuentos #paratii #regaloparamamá🎁 #alfombrasturcas #descuentos
+- **Tramos Disponibles:** `0.4–3.6s` (limpio): Sala con alfombra crema/dorada y corte a alfombra geométrica gris (con texto promocional de descuento) ; `4.4–7.8s` (limpio): Dormitorio con alfombra geométrica gris, beige y azul (con texto promocional 'Hasta el 30 de mayo') ; `8.5–11.8s` (limpio): Comedor con alfombra rayada multicolor terracota y azul (con texto '¡Te esperamos!')
+- **Producto y Cámara:** Colores: `gris, beige, azul, terracota` | Estilos: `geométrico moderno, moderno abstracto, rayado multicolor` | Cámara: cortes rápidos entre sala, dormitorio y comedor con paneos cortos
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7645415750613601544
 
 ## `tt_anatolia_concept_cbba/7304307544380427526` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=5/10 · Hook=5/10 · 15.0s · 576x1024 @ 1.0fps · 205 vistas | Texto incrustado: `sí`
@@ -639,6 +1005,14 @@
 - **Producto y Cámara:** Colores: `#E8E6D9, #A23A3A, #7D6A5A` | Estilos: `muestras claras tipo marmol crema, rollos de alfombra de varios disenos` | Cámara: camara en mano con paneo lento alrededor del stand
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7552197088516328716
 
+## `tt_anatolia_concept_cbba/7610809346875821330` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=5/10 · Hook=4/10 · 74.33s · 576x1024 @ 30.0fps · 1,415 vistas · 21 likes | Texto incrustado: `no`
+- **Descripción Visual:** Video de tienda con personal que muestra y despliega alfombras, incluido un escritorio de atencion. Hay varias personas visibles y un fotograma borroso por giro. Solo un fotograma limpio de producto.
+- **Contexto Original (2026-02-25):** No esperes más, vive la experiencia Anatolia
+- **Tramos Disponibles:** `44–47s` (limpio): Primer plano de alfombra apilada, sin personas ; `28–31s` (personas OK): Pilas de alfombras en tienda con personal visible en los bordes
+- **Producto y Cámara:** Colores: `gris, crema, rojo, azul` | Estilos: `persa vintage rojo, gris abstracto con textura, crema con patron geometrico` | Cámara: Handheld con panoramicas, travelling y un giro rapido
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7610809346875821330
+
 ## `tt_anatolia_concept_cbba/7573029591904832780` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=4/10 · Hook=5/10 · 18.52s · 720x1280 @ 24.1fps · 693 vistas · 11 likes | Texto incrustado: `no`
 - **Descripción Visual:** Solo manos de una persona muestran hojas tipo CONFIDENCIAL con mensajes de Black Friday. Casi no hay alfombra visible como protagonista y todos los fotogramas tienen manos. El texto esta impreso en papel, no sobreimpreso.
@@ -646,6 +1020,14 @@
 - **Tramos Disponibles:** `9–11.5s` (personas OK): Manos sostienen hoja CONFIDENCIAL frente a fondo de alfombras apiladas ; `13.4–17.6s` (personas OK): Manos muestran hoja con mensaje VEN AL MAYOR BLACK sobre monitor
 - **Producto y Cámara:** Colores: `blanco, gris, negro, azul` | Estilos: `` | Cámara: en mano, POV irregular con cambios de angulo
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7573029591904832780
+
+## `tt_anatolia_concept_cbba/7614146607403126024` — Pieza Promocional / Flyer Animado
+- **Política y Técnico:** `USABLE_FULL` | Q=4/10 · Hook=5/10 · 12.1s · 576x1024 @ 30.0fps · 579 vistas · 5 likes | Texto incrustado: `no`
+- **Descripción Visual:** Video de collage en cuadrícula de ambientes con ícono de corazón animado sobre fondo negro al inicio. Sin personas ni texto grande. No tiene tomas limpias de una sola alfombra.
+- **Contexto Original (2026-03-06):** TikTok video #7614146607403126024
+- **Tramos Disponibles:** `4.7–11.5s` (limpio): Collage en cuadrícula de ambientes con corazón blanco animado; B-roll, no toma limpia de alfombra
+- **Producto y Cámara:** Colores: `negro, beige, café, gris` | Estilos: `abstracta café y beige, texturizada gris, geométrica beige y negra` | Cámara: Sin cámara; collage con cortes y pulsos de cuadrícula
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7614146607403126024
 
 ## `tt_anatolia_concept_cbba/7420898782277111046` — Detalle Macro de Textura y Tejido
 - **Política y Técnico:** `USABLE_FULL` | Q=4/10 · Hook=4/10 · 17.76s · 480x852 @ 25.0fps · 570 vistas · 5 likes | Texto incrustado: `sí`
@@ -663,6 +1045,22 @@
 - **Producto y Cámara:** Colores: `beige, crema, marron caoba, azul (florero)` | Estilos: `beige con medallon y arabescos, crema con diseno de encaje` | Cámara: Mano en movimiento con sacudidas, paneos y bajo angulo
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7572292678423940363
 
+## `tt_anatolia_concept_cbba/7702161604288269574` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=3/10 · Hook=4/10 · 26.37s · 576x1024 @ 30.0fps · 266 vistas · 11 likes | Texto incrustado: `no`
+- **Descripción Visual:** Video promocional de Halloween en showroom donde dos personas disfrazadas de fantasma con gafas oscuras posan, leen catálogos y juegan entre distintas alfombras exhibidas.
+- **Contexto Original (2026-10-29):** Anatolia Concept celebra Halloween con precios tan bajos que dan miedo. No te quedes sin tu alfombra, te esperamos.
+- **Tramos Disponibles:** `6.5–17.5s` (personas OK): Dos personas disfrazadas de fantasma mostrando alfombras y catálogos en tienda ; `18.5–26s` (personas OK): Escenas humorísticas de fantasmas jugando entre alfombras exhibidas en showroom
+- **Producto y Cámara:** Colores: `blanco, beige, gris, negro, marrón` | Estilos: `moderna geométrica, clásica greca, contemporánea neutra` | Cámara: paneos rápidos de transición y tomas fijas en mano
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7702161604288269574
+
+## `tt_anatolia_concept_cbba/7697713553171598593` — Recorrido por Showroom / Tienda
+- **Política y Técnico:** `USABLE_FULL` | Q=3/10 · Hook=3/10 · 52.07s · 576x1024 @ 30.0fps · 324 vistas · 9 likes | Texto incrustado: `no`
+- **Descripción Visual:** Tour por la tienda de Cochabamba decorada por Halloween, mostrando la fachada, la apertura de puerta, pilas de alfombras con telarañas y rollos disfrazados de bruja y fantasma.
+- **Contexto Original (2026-10-17):** En esta temporada de sustos, lo único verdaderamente aterrador, sería no tener una de nuestras alfombras Turcas. #alfombrasturcas🇹🇷 #halloween #decoraciondeinteriores
+- **Tramos Disponibles:** `18–34s` (limpio): Recorrido interior por showroom con pilas y rollos de alfombras decorados con telarañas ; `35–46s` (limpio): Exhibición creativa de alfombras disfrazadas de bruja y fantasma en tienda ; `47.5–52s` (limpio): Fachada exterior de la tienda Anatolia Concept con decoración de Halloween
+- **Producto y Cámara:** Colores: `beige, negro, gris, naranja, blanco` | Estilos: `moderna neutra, clásica negro y dorado` | Cámara: cámara en mano recorriendo fachada e interior de tienda
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7697713553171598593
+
 ## `tt_anatolia_concept_cbba/7553788994987871544` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=3/10 · Hook=2/10 · 2.97s · 576x1024 @ 30.0fps · 38 vistas · 1 likes | Texto incrustado: `no`
 - **Descripción Visual:** Clip corto del cartel FEXPO CRUZ sobre un muro vegetal. No muestra alfombras ni personas. Solo sirve como apertura de marca.
@@ -670,6 +1068,13 @@
 - **Tramos Disponibles:** `0.1–2.8s` (limpio): Solo cartel FEXPO CRUZ sobre muro verde; no hay alfombra. No apto para producto
 - **Producto y Cámara:** Colores: `#3F8F3A, #9FA56B, #B9A0A0` | Estilos: `` | Cámara: estatico con leve zoom
 - **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7553788994987871544
+
+## `tt_anatolia_concept_cbba/7633811354507382023` — Revelación de Sala / Living
+- **Política y Técnico:** `USABLE_FULL` | Q=2/10 · Hook=5/10 · 8.0s · 576x1024 @ 25.0fps · 641 vistas · 2 likes | Texto incrustado: `sí`
+- **Descripción Visual:** Video de sala con efecto de desenfoque intencional y texto blanco centrado ('Si ves borroso es porque necesitas AGENDAR tu pedido'); sin personas ni tomas limpias utilizables.
+- **Contexto Original (2026-04-28):** @anatolia Concept. Variedad de diseños y tamaños disponibles, esperamos tu visita. Av. América entre Santa cruz y Villarroel frente al banco mercantil Santa cruz
+- **Producto y Cámara:** Colores: `beige, marrón, crema` | Estilos: `clásico floral, tradicional neutro` | Cámara: paneo suave en sala con desenfoque intencional
+- **Post Original:** https://www.tiktok.com/@anatolia.concept_cbba/video/7633811354507382023
 
 ## `tt_anatolia_concept_cbba/7301765659703233797` — Pieza Promocional / Flyer Animado
 - **Política y Técnico:** `USABLE_FULL` | Q=2/10 · Hook=3/10 · 10.0s · 576x1024 @ 30.0fps · 380 vistas · 3 likes | Texto incrustado: `sí`

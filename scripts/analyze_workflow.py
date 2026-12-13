@@ -62,6 +62,9 @@ VIDEO_ITEM_SCHEMA = {
         "visual_quality": {"type": "integer"},
         "hook_potential": {"type": "integer"},
         "summary_es": {"type": "string"},
+        "gancho": {"type": "string"},
+        "idea_reutilizar": {"type": "string"},
+        "ai_enhance_idea": {"type": "string"},
     },
     "required": [
         "key",
@@ -78,6 +81,9 @@ VIDEO_ITEM_SCHEMA = {
         "visual_quality",
         "hook_potential",
         "summary_es",
+        "gancho",
+        "idea_reutilizar",
+        "ai_enhance_idea",
     ],
 }
 
@@ -108,8 +114,9 @@ inventory = json.loads(INVENTORY_PATH.read_text(encoding="utf-8"))
 inv_by_key = {x["key"]: x for x in inventory}
 existing = load_existing()
 
-max_videos = int(args.get("max_videos", 200))
+max_videos = int(args.get("max_videos", 1200))
 batch_size = int(args.get("batch_size", 8))
+model_name = str(args.get("model", "flash_lite"))
 
 todo = [
     x for x in inventory
@@ -129,15 +136,19 @@ def build_prompt(batch_idx: int, items: list[dict]) -> str:
         "",
         "Each contact sheet is a high-density 4x4 grid of 16 timestamped frames (#1 to #16) extracted from a video.",
         "CRITICAL POLICY RULE:",
-        "- Accounts tagged [NO_PEOPLE] (ig_casalfombras, ig_alfombras_turcas, ig_mundo_de_alfombras): People MUST NOT be used! Be EXTRA strict flagging ANY visible person/face/body/customer/seller in `people_frames` and `has_people_anywhere`. Still identify `clean_rug_frames` and `usable_segments` with `has_people: false` for rug-only B-roll spans!",
-        "- Accounts tagged [PEOPLE_OK] (fb_anatoliabolivia, fb_AnatoliaconceptSC, fb_anatoliaconcept_lp, ig_anatoliaconcept_*, tt_anatoliaconcept_s, tt_anatolia_concept_cbba): People ARE allowed, still accurately mark `people_frames` and `has_people` per segment so editors know which clips have presenters vs pure B-roll.",
+        "- Accounts tagged [NO_PEOPLE] (ig_casalfombras, ig_alfombras_turcas, ig_mundo_de_alfombras, tt_anatoliaconcept, tt_casalfombras, tt_alfombras_turcas, tt_alfombrasturcas, local_externa_*): People MUST NOT be used! Be EXTRA strict flagging ANY visible person/face/body/customer/seller in `people_frames` and `has_people_anywhere`. Still identify `clean_rug_frames` and `usable_segments` with `has_people: false` for rug-only B-roll spans!",
+        "- Accounts tagged [PEOPLE_OK] (fb_anatoliabolivia, fb_AnatoliaconceptSC, fb_anatoliaconcept_lp, ig_anatoliaconcept_*, tt_anatoliaconcept_s, tt_anatolia_concept_cbba, local_bolivia_*): People ARE allowed, still accurately mark `people_frames` and `has_people` per segment so editors know which clips have presenters vs pure B-roll.",
         "",
         "INSTRUCTIONS:",
         "1. Call `read_file` on ALL contact sheet paths below (you can call them in parallel!).",
         "2. Inspect every single frame #1..#16 carefully (check timestamps on the yellow badges, rug styles, colors, text overlays, camera angles, and presence of people).",
         "3. Return ONE JSON array via `finish` containing one entry per video in this batch, matching the exact `key` string.",
         "4. For `usable_segments`, provide 1-3 concrete `[start, end]` second ranges based on consecutive good frames (e.g. if frames #2 3.1s through #5 10.4s are clean rug shots, segment start=2.5, end=10.8, has_people=false). Keep segments >= 1.5s when possible.",
-        "5. Write `summary_es`, `camera_motion`, `rug_styles`, `dominant_colors` in concise Spanish.",
+        "5. Write in concise, concrete Spanish (zero clichés):",
+        "   - `summary_es`: descripción factual exacta de qué pasa, qué alfombra(s) se ven, luz y encuadre.",
+        "   - `gancho`: evaluación de los primeros 2 segundos (si funciona como hook o dónde está el mejor segundo).",
+        "   - `idea_reutilizar`: propuesta creativa específica de cómo usar o mezclar este clip en un anuncio profesional de Anatolia Concept.",
+        "   - `ai_enhance_idea`: cómo elevar este clip con Higgsfield/Runway si hiciera falta (ej. 'extender plano cenital 3s con cámara dolly', 'limpiar fondo', o 'no requiere IA, plano limpio').",
         "",
         "VIDEOS TO INSPECT:",
     ]
@@ -151,28 +162,41 @@ def build_prompt(batch_idx: int, items: list[dict]) -> str:
 
 
 if batches:
-    phase(f"Analyze {len(todo)} Videos ({len(batches)} Parallel Agents)")
-    batch_results = await parallel(
-        list(enumerate(batches)),
-        lambda pair: agent(
-            build_prompt(pair[0], pair[1]),
-            schema=BATCH_SCHEMA,
-            role=f"Vision Analyst Batch {pair[0] + 1}",
-            model="flash",
-        ),
-    )
+    phase(f"Analyze {len(todo)} Videos ({len(batches)} Parallel Hydrogen Agents, model={model_name})")
 
-    saved_now = 0
-    for res_list in batch_results:
-        for entry in res_list:
-            k = entry.get("key")
-            if not k:
-                continue
-            out_p = PER_VIDEO_DIR / f"{safe_name(k)}.json"
-            out_p.write_text(json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
-            existing[k] = entry
-            saved_now += 1
-    log(f"Saved {saved_now} new video analyses (total analyzed: {len(existing)})")
+    async def run_batch_safe(pair):
+        idx, b_items = pair
+        try:
+            res_list = await agent(
+                build_prompt(idx, b_items),
+                schema=BATCH_SCHEMA,
+                role=f"Hydrogen Vision Batch {idx + 1}",
+                model=model_name,
+            )
+            saved = 0
+            for entry in res_list:
+                k = entry.get("key")
+                if not k:
+                    continue
+                entry.setdefault("analysis_source", f"hydrogen_{model_name}_16f")
+                out_p = PER_VIDEO_DIR / f"{safe_name(k)}.json"
+                out_p.write_text(json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
+                existing[k] = entry
+                saved += 1
+            return saved
+        except Exception as e:
+            log(f"[WARN] Batch {idx + 1} failed: {e}")
+            return 0
+
+    wave_size = int(args.get("wave_size", 12))
+    total_saved = 0
+    indexed_batches = list(enumerate(batches))
+    for w_start in range(0, len(indexed_batches), wave_size):
+        wave = indexed_batches[w_start:w_start + wave_size]
+        counts = await parallel(wave, run_batch_safe)
+        total_saved += sum(counts)
+        log(f"Wave {w_start // wave_size + 1}: +{sum(counts)} saved (running total new={total_saved}, overall={len(existing)})")
+    log(f"Saved {total_saved} new video analyses (total analyzed: {len(existing)})")
 else:
     log("No unanalyzed videos remaining in inventory!")
 
