@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""
 Enriches EVERY video in Anatolia Concept's catalog (621 unique / 807 total) with a rich,
-structured, agent-ready description & complete context dossier for Opus 5.5 agents:
+structured, agent-ready description & complete context dossier for AI creative agents:
 
 Combines:
   1. Vision-analyzed `summary_es`, `usable_segments`, `rug_styles`, `dominant_colors`,
@@ -9,7 +9,7 @@ Combines:
   2. Original social media `.info.json` metadata (original post caption, title, upload date,
      view_count, like_count, comment_count, webpage_url)
   3. `scdet`-verified unbroken single-take long shots (`unbroken_long_shots.json`)
-  4. Creative Director editorial tagging for Opus 5.5 Cross-Video Remix, Offers & Voiceover:
+  4. Creative Director editorial tagging for Cross-Video Remix, Offers & Voiceover:
      - `remix_roles`, `campaign_uses`, `topic_tags`, `voiceover_fit`, `offer_overlay_safe`
      - `recommended_playlists`, `recommended_grade`, `slowmo_allowed`, `branch_city`
      - `agent_description` (complete rich narrative dossier in Spanish)
@@ -504,7 +504,7 @@ def main():
             md.append("")
         (OUT_BY_ACC / f"{acc}.md").write_text("\n".join(md), encoding="utf-8")
 
-    # 4) Write concise Skill reference guide explaining how Opus 5.5 accesses all 621 descriptions
+    # 4) Write concise Skill reference guide explaining how agents access all descriptions
     top_clean = [v for v in enriched_unique if v["offer_overlay_safe"] and v["visual_quality"] >= 8]
     top_clean.sort(key=lambda v: (v["visual_quality"], v["hook_potential"], v["social_context"].get("view_count", 0)), reverse=True)
     top_viral = sorted([v for v in enriched_unique if v["policy_status"] != "BLOCKED_HAS_PEOPLE" and v["social_context"].get("view_count", 0) > 0],
@@ -516,7 +516,7 @@ def main():
         "Cada uno de los **621 videos únicos** tiene ahora un dossier completo de contexto que une:",
         "1. **Descripción visual detallada** (análisis cuadro por cuadro + tramos utilizables con timestamps exactos).",
         "2. **Contexto original de publicación** (texto/caption real de Facebook, Instagram o TikTok, ciudad/sucursal, fecha, vistas y likes).",
-        "3. **Inteligencia de edición para Opus 5.5** (`remix_roles`, `campaign_uses`, `voiceover_fit`, `offer_overlay_safe`, `unbroken_shots`, `slowmo_allowed`, playlists recomendadas y color grade).",
+        "3. **Inteligencia de edición para agentes IA** (`remix_roles`, `campaign_uses`, `voiceover_fit`, `offer_overlay_safe`, `unbroken_shots`, `slowmo_allowed`, playlists recomendadas y color grade).",
         "",
         "## Cómo consultar descripciones sin gastar ventana de contexto",
         "```powershell",

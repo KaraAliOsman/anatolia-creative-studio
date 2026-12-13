@@ -1,6 +1,6 @@
 # Notas de Tipografía Minimalista (Inspiración de Referencias Reales — Cero Plantillas Rígidas)
 
-> **Nota para Opus 5.5:** Esto NO es una lista de plantillas obligatorias. Es un inventario de las fuentes reales instaladas y gestos tipográficos observados en **Nordic Knots, Zara Home, Jacquemus, Loewe, Jaipur Rugs, cc-tapis, Stepevi, Dhoku y Haremlique Istanbul**. Inventa composiciones nuevas para cada campaña; mantén el minimalismo y **no dibujes cajas, pills, bordes ni SVGs**.
+> **Nota para agentes IA creativos:** Esto NO es una lista de plantillas obligatorias. Es un inventario de las fuentes reales instaladas y gestos tipográficos observados en **Nordic Knots, Zara Home, Jacquemus, Loewe, Jaipur Rugs, cc-tapis, Stepevi, Dhoku y Haremlique Istanbul**. Inventa composiciones nuevas para cada campaña; mantén el minimalismo y **no dibujes cajas, pills, bordes ni SVGs**.
 
 ---
 

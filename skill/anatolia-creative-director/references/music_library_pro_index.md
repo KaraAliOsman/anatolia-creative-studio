@@ -1,7 +1,7 @@
 # Biblioteca Musical PRO de Alto Taste (97 Canciones en 10 Playlists)
 
 Ubicación local: `c:\Users\alios\Downloads\anatolia_video_factory\music_library_pro\`
-Consulta rápida para Opus 5.5: `py -3.14 scripts/query_assets.py music --min-groove 7.5`
+Consulta rápida: `py -3.14 scripts/query_assets.py music --min-groove 7.5`
 
 ## Istanbul & Anatolia Modern — Organic Electronic & Bağlama (`01_istanbul_anatolian_modern` — 14 pistas)
 - **Marcas referentes:** Stepevi · Dhoku · Haremlique Istanbul · Anatolia Concept | **Voz en off:** Excelente en tramos instrumentales con ducking -12dB

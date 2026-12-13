@@ -1,10 +1,10 @@
-# Anatolia Concept — Estudio Creativo Frontier (GPT-6.3-Astra · Claude · Gemini)
+# Anatolia Concept — Estudio Creativo Universal (Multi-Agente)
 
 Carpeta de trabajo: `C:\Users\alios\Downloads\anatolia_video_factory\`
 Responde siempre en español: primero la propuesta o entrega, después el detalle.
 
 ## Punto de Entrada Creativo (Sin Restricciones Innecesarias)
-1. Lee la skill **`agent_skill/anatolia-creative-director/SKILL.md` (v8.0 — GPT-6.3-Astra Edition)** y `references/higgsfield_runway_playbook.md`.
+1. Lee la skill **`agent_skill/anatolia-creative-director/SKILL.md` (v8.1 — Universal)** y `references/higgsfield_runway_playbook.md`.
 2. Tienes libertad creativa total: mira los videos reales (`raw/`), escucha el audio/música (`music_library_pro/` y `engine/music/`), edita y diseña en **HyperFrames** (`~/.agents/skills/hyperframes/SKILL.md`) y complementa quirúrgicamente con **Higgsfield** o **Runway** cuando eleve el nivel cinematográfico.
 3. Únicos 3 límites reales:
    - **Personas y origen:** Bolivia (`fb_anatoliabolivia`, `fb_AnatoliaconceptSC`, `fb_anatoliaconcept_lp`, `tt_anatoliaconcept_s`, `tt_anatolia_concept_cbba`, IG Bolivia, `local_bolivia_*`) = personas SÍ; Chile (`*_cl`) = solo campañas de Chile; Externas/Perú (`ig_casalfombras`, `ig_alfombras_turcas`, `ig_mundo_de_alfombras`, `ig_anatolia_concept_pe`, `fb_casaalfombras`, `fb_alfombras_turcas`, `fb_anatoliaconcept_pe`, `tt_anatoliaconcept`, `tt_casalfombras`, `tt_alfombras_turcas`, `tt_alfombrasturcas`, `local_externa_*`) = **CERO personas y CERO referencias a Perú**.

@@ -1,6 +1,6 @@
 # Higgsfield & Runway — Guía de Complemento Cinematográfico (Cero Slop)
 
-Para **GPT-6.3-Astra** trabajando en Anatolia Concept con plugins de **Higgsfield** y **Runway** conectados.
+Para **cualquier agente IA multimodal** trabajando en Anatolia Concept con plugins de **Higgsfield** y **Runway** conectados.
 
 > **Principio rector:** El producto real (la alfombra turca o persa filmada en tienda o sala real) es sagrado. Higgsfield y Runway existen para **elevar el lenguaje cinematográfico alrededor del metraje real**, nunca para inventar alfombras falsas ni personas falsas.
 
@@ -31,7 +31,7 @@ Para **GPT-6.3-Astra** trabajando en Anatolia Concept con plugins de **Higgsfiel
 
 ---
 
-## Flujo recomendado para GPT-6.3-Astra
+## Flujo recomendado para cualquier agente IA multimodal
 
 1. **Mira primero el metraje real** (`raw/` + campo `ai_enhance_idea` en `analysis/video_descriptions_master.json`, donde cada video ya indica si conviene extenderlo, estabilizarlo o dejarlo tal cual).
 2. **Ancla el 75–90% de la pieza en video real** (mezclando planos limpios de distintas cuentas según política de personas).

@@ -2,7 +2,7 @@
 
 **Base real auditada:** **2,588 videos en disco** (**1,815 únicos** tras deduplicación `dHash` · **1,763 aprobados y listos para editar** · 100% con hoja de 16 fotogramas, descripción factual, evaluación de gancho, idea de reutilización y nota Higgsfield/Runway) + **122 pistas musicales curadas** (cero stock YouTube) + **76 Reels referentes internacionales y turcos** (*Stepevi, Dhoku, Haremlique Istanbul, Vakko Home, Beymen, Mudo Concept, Nordic Knots, Zara Home, Jacquemus, Loewe, cc-tapis*).
 
-> **Cómo usar este banco con GPT-6.3-Astra:** esto NO es una lista de plantillas rígidas ni fórmulas repetibles. Son **puntos de partida de alto taste** construidos sobre planos reales de nuestra biblioteca para inspirar anuncios originales en **HyperFrames** (+ complementos quirúrgicos con **Higgsfield** y **Runway** cuando sumen cine real).
+> **Cómo usar este banco con cualquier agente IA multimodal:** esto NO es una lista de plantillas rígidas ni fórmulas repetibles. Son **puntos de partida de alto taste** construidos sobre planos reales de nuestra biblioteca para inspirar anuncios originales en **HyperFrames** (+ complementos quirúrgicos con **Higgsfield** y **Runway** cuando sumen cine real).
 
 ---
 
@@ -144,7 +144,7 @@
 
 ---
 
-### Bloque E — Piezas Híbridas de Nueva Generación (GPT-6.3-Astra + Higgsfield + Runway + HyperFrames)
+### Bloque E — Piezas Híbridas de Nueva Generación (cualquier agente IA multimodal + Higgsfield + Runway + HyperFrames)
 
 18. **«Macro-a-Sala Imposible (Higgsfield Dolly Pull-Back)»:**
     - **Concepto:** toma un fotograma 1080p nítido de `tt_anatoliaconcept_s/7614531495931153684` o `ig_casalfombras/DIAAQrRO1jX` y genera con **Higgsfield** un *pull-back* cinematográfico desde 5 cm del tejido hasta revelar el living completo en un solo movimiento continuo de 4 s, empalmando luego con 4 planos reales de `raw/`.

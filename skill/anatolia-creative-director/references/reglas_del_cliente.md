@@ -1,6 +1,6 @@
 # Reglas Reales del Cliente — Anatolia Concept
 
-Solo las verdades reales del negocio y lo que el cliente aprueba o rechaza. Todo lo demás es libertad creativa total para **GPT-6.3-Astra**.
+Solo las verdades reales del negocio y lo que el cliente aprueba o rechaza. Todo lo demás es libertad creativa total para **cualquier agente IA multimodal**.
 
 ---
 

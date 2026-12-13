@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""
 Builds the complete, self-contained, PIN-1410-protected GitHub Pages Production Portal
-+ Opus 5.5 Skill v4.0 repository at `c:\Users\alios\Downloads\anatolia-creative-studio\`.
++ Universal Multi-Agent Skill repository at `c:\Users\alios\Downloads\anatolia-creative-studio\`.
 
 What goes into the GitHub repo (lightweight ~45-65 MB, ZERO multi-GB raw .mp4/.mp3 files):
   - `docs/index.html`         -> LIVE GitHub Pages Production Hub protected by simple PIN `1410`
@@ -54,7 +54,7 @@ def update_skill_v4():
         f"# Biblioteca Musical PRO de Alto Taste ({len(mus['tracks'])} Canciones en {len(mus['playlists'])} Playlists)",
         "",
         "Ubicación local: `c:\\Users\\alios\\Downloads\\anatolia_video_factory\\music_library_pro\\`",
-        "Consulta rápida para Opus 5.5: `py -3.14 scripts/query_assets.py music --min-groove 7.5`",
+        "Consulta rápida: `py -3.14 scripts/query_assets.py music --min-groove 7.5`",
         "",
     ]
     for pl in mus["playlists"]:
@@ -158,7 +158,7 @@ Browse selectively only when you want raw inspiration, font metrics, brand color
             if target_skill.exists():
                 shutil.rmtree(target_skill)
             shutil.copytree(skill_dir, target_skill)
-            print(f"[SKILL v5.1 HYPERFRAMES SYNCED] -> {target_skill}")
+            print(f"[SKILL UNIVERSAL SYNCED] -> {target_skill}")
 
 
 def build_repo():
@@ -307,7 +307,7 @@ def build_repo():
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub</title>
+<title>Anatolia Creative Studio — Hub de Producción Creativa</title>
 <style>
   {font_css}
   :root {{ --bg:#0b0c10; --card:#14161e; --card2:#1a1d27; --border:#262a38; --text:#eef0f6; --muted:#9aa0b4; --gold:#d4af68; --terracotta:#934b32; }}
@@ -373,7 +373,7 @@ def build_repo():
   <div class="gbox">
     <div class="ey">Anatolia Concept · Bolivia</div>
     <h1>Creative Studio</h1>
-    <p>Ingresa la clave de acceso para abrir la biblioteca visual, los 48 Reels mundiales, 138 músicas PRO y el Skill Opus 5.5.</p>
+    <p>Ingresa la clave de acceso para abrir la biblioteca visual (2,588 videos · 1,815 únicos), los 76 Reels referentes, 122 músicas curadas y el Skill Creativo Universal.</p>
     <input id="pinIn" type="password" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off" />
     <button id="pinBtn">Entrar al Studio</button>
     <div class="gerr" id="pinErr"></div>
@@ -385,8 +385,8 @@ def build_repo():
 <div id="app">
   <header>
     <div class="brand">
-      <h1>Anatolia Creative Studio <span style="font-size:18px;color:#fff;font-family:'SpaceMono-Regular',monospace;">v4.0 · OPUS 5.5</span></h1>
-      <div class="sub">Biblioteca 16-fotogramas (4x4) &middot; 48 Reels Mundiales &middot; 138 Músicas PRO &middot; 32 Fuentes &middot; Skill Maestro Anti-Slop</div>
+      <h1>Anatolia Creative Studio <span style="font-size:16px;color:#fff;font-family:'SpaceMono-Regular',monospace;">MULTI-AGENTE · HYPERFRAMES</span></h1>
+      <div class="sub">2,588 Videos (1,815 Únicos · 16f) &middot; 76 Reels (Mundiales + Turcos) &middot; 122 Músicas Curadas &middot; 32 Fuentes &middot; Skill Universal Anti-Slop</div>
     </div>
     <button class="lockbtn" onclick="lockApp()">🔒 Bloquear</button>
   </header>
@@ -400,7 +400,7 @@ def build_repo():
     <button class="tab" data-t="pDesign">✍️ Tipografía Minimalista &amp; SFX</button>
     <button class="tab" data-t="pTrans">⚡ Minimalismo &amp; Anti-Slop</button>
     <button class="tab" data-t="pVoice">🎙️ Voz en Off &amp; Guiones Bolivia</button>
-    <button class="tab" data-t="pSkill">🤖 Opus 5.5 Skill v6.2 · HyperFrames</button>
+    <button class="tab" data-t="pSkill">🤖 Skill Universal · HyperFrames + IA</button>
     <button class="tab" data-t="pDownloads" style="border-color:var(--gold);color:var(--gold);">⬇️ Descargas (Todo el Pack)</button>
   </div>
 
@@ -516,10 +516,10 @@ def build_repo():
     <pre class="doc" id="docVoice"></pre>
   </section>
 
-  <!-- TAB 7: OPUS 5.5 SKILL -->
+  <!-- TAB 7: UNIVERSAL CREATIVE SKILL -->
   <section id="pSkill" class="panel">
     <div class="bar">
-      <span style="color:#cbd5e1;font-size:13px;">Skill <b>v6.2</b> (compuertas de variedad + HyperFrames + minimalismo anti-slop sin SVGs; sincronizado en <code>.agents/skills</code> y <code>.claude/skills</code>).</span>
+      <span style="color:#cbd5e1;font-size:13px;">Skill Creativo Universal <b>v8.1</b> (compatible con cualquier agente IA — HyperFrames + Higgsfield/Runway + minimalismo anti-slop sin restricciones burocráticas).</span>
       <button class="tab active" style="margin-left:auto;" onclick="copySkill()">📋 Copiar SKILL.md</button>
     </div>
     <pre class="doc" id="docSkill"></pre>
@@ -531,7 +531,7 @@ def build_repo():
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
           <b style="color:var(--gold);font-size:15px;">Descargar el 100% del Pack en cualquier PC (1 solo comando)</b>
-          <div style="color:var(--muted);font-size:12.5px;margin-top:4px;">Todos los 1,088 videos <code>.mp4</code>, 48 Reels mundiales, 179 canciones PRO <code>.mp3</code>, hojas de 16 fotogramas y análisis están alojados en <b>GitHub Releases (<code>v1.0-assets</code>)</b> listos para descargar por paquete o en bloque.</div>
+          <div style="color:var(--muted);font-size:12.5px;margin-top:4px;">Paquetes descargables de videos <code>.mp4</code>, 76 Reels referentes, música curada <code>.mp3</code>, hojas de 16 fotogramas y análisis alojados en <b>GitHub Releases (<code>v1.0-assets</code>)</b> listos para descargar por bloque o completo.</div>
         </div>
         <a id="dlRelUrl" class="tab active" href="https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets" target="_blank" style="text-decoration:none;">Abrir Release en GitHub &rarr;</a>
       </div>
@@ -802,7 +802,7 @@ function renderMusic() {{
 
 function copySkill() {{
   navigator.clipboard.writeText(docSkill.textContent);
-  alert('SKILL.md v5.0 copiado al portapapeles.');
+  alert('SKILL.md universal copiado al portapapeles.');
 }}
 </script>
 </body>
@@ -810,30 +810,30 @@ function copySkill() {{
     (DOCS / "index.html").write_text(index_html, encoding="utf-8")
 
     # 6) README.md + .gitignore
-    readme = f"""# Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub
+    readme = f"""# Anatolia Creative Studio — Hub Universal de Producción Creativa
 
-Sistema profesional de dirección creativa, referencias mundiales, activos tipográficos/sonoros y automatización de video para **Anatolia Concept (Bolivia)**.
+Sistema profesional y agnóstico de modelo (compatible con cualquier agente IA: GPT, Claude, Gemini y futuros modelos multimodales) de dirección creativa, referencias internacionales, activos tipográficos/sonoros y producción de video para **Anatolia Concept (Bolivia y Concepción-Chile)**.
 
 - **Portal Live (GitHub Pages):** protegido con clave simple `1410` (`docs/index.html`).
-- **Skill Maestro para Agentes (Opus 5.5 / Antigravity):** [`skill/anatolia-creative-director/SKILL.md`](skill/anatolia-creative-director/SKILL.md)
+- **Skill Maestro Universal para Agentes IA:** [`skill/anatolia-creative-director/SKILL.md`](skill/anatolia-creative-director/SKILL.md)
 - **Activos incluidos en este repositorio:**
-  - **{len(bm_web)} Reels Mundiales** deconstruidos plano a plano con vistas previas de **16 fotogramas (4x4)**.
-  - **{len(vid_web)} videos únicos analizados** con sus vistas previas 4x4, políticas de personas y segmentos limpios.
-  - **Catálogo completo de {len(mus_web['tracks'])} canciones PRO** en **{len(mus_web['playlists'])} playlists** (archivos `.mp3` locales instalados con `scripts/taste_music_installer.py` + `scripts/music_library_v2_expand.py`).
-  - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **6 Color Grades FFmpeg** + **7 Transiciones y Puentes J-Cut/L-Cut**.
-  - **Suite completa de automatización (`scripts/`)**: `query_assets.py`, `master_ad_engine.py`, `bulk_downloader.py`, `extract_frames_16.py`, `taste_music_installer.py`, `analyze_workflow.py`.
+  - **{len(bm_web)} Reels Referentes** (mundiales + 8 casas turcas top) deconstruidos plano a plano con vistas previas de **16 fotogramas (4x4)**.
+  - **{len(vid_web)} videos únicos analizados** (de **2,588 `.mp4`** en biblioteca local) con hojas 4x4, políticas de personas, descripción factual, gancho, idea creativa y nota Higgsfield/Runway.
+  - **Catálogo curado de {len(mus_web['tracks'])} pistas PRO (+25 pistas con beats = 122 totales)** en **{len(mus_web['playlists'])} playlists** cero slop.
+  - **Banco Maestro de Ideas y Mezclas Cross-Video:** `skill/anatolia-creative-director/references/banco_de_ideas_y_mezclas.md`.
+  - **Guía de Complementos IA (Higgsfield & Runway):** `skill/anatolia-creative-director/references/higgsfield_runway_playbook.md`.
+  - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **HyperFrames**.
 
-## Descargar el 100% de los Videos (.mp4) y Música (.mp3) desde GitHub
+## Descargar el Pack Completo en cualquier PC (Windows / Mac / Linux)
 
-Todos los archivos pesados (**1,088 videos `.mp4` propios**, **48 Reels mundiales `.mp4`**, **179 pistas `.mp3` PRO**, y **1,088 hojas de 16 fotogramas**) están empaquetados y listos en [**GitHub Releases (`v1.0-assets`)**](https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets).
+Los paquetes de video y audio están alojados en [**GitHub Releases (`v1.0-assets`)**](https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets).
 
-### Instalación completa en 1 comando (Windows PowerShell)
 ```powershell
 git clone https://github.com/KaraAliOsman/anatolia-creative-studio.git
 cd anatolia-creative-studio
 .\\download_all_assets.ps1 -InstallSkill
 ```
-- Solo música + 48 Reels + análisis: `.\\download_all_assets.ps1 -OnlyCore`
+- Solo música + Reels referentes + análisis: `.\\download_all_assets.ps1 -OnlyCore`
 - Solo cuentas oficiales Bolivia + música + análisis: `.\\download_all_assets.ps1 -OnlyBolivia`
 - Mac / Linux: `./download_all_assets.sh`
 """

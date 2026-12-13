@@ -3,7 +3,7 @@
 Cada uno de los **621 videos únicos** tiene ahora un dossier completo de contexto que une:
 1. **Descripción visual detallada** (análisis cuadro por cuadro + tramos utilizables con timestamps exactos).
 2. **Contexto original de publicación** (texto/caption real de Facebook, Instagram o TikTok, ciudad/sucursal, fecha, vistas y likes).
-3. **Inteligencia de edición para Opus 5.5** (`remix_roles`, `campaign_uses`, `voiceover_fit`, `offer_overlay_safe`, `unbroken_shots`, `slowmo_allowed`, playlists recomendadas y color grade).
+3. **Inteligencia de edición para agentes IA creativos** (`remix_roles`, `campaign_uses`, `voiceover_fit`, `offer_overlay_safe`, `unbroken_shots`, `slowmo_allowed`, playlists recomendadas y color grade).
 
 ## Cómo consultar descripciones sin gastar ventana de contexto
 ```powershell

@@ -1,26 +1,26 @@
-# Anatolia Creative Studio v4.0 — Opus 5.5 Production Hub
+# Anatolia Creative Studio — Hub Universal de Producción Creativa
 
-Sistema profesional de dirección creativa, referencias mundiales, activos tipográficos/sonoros y automatización de video para **Anatolia Concept (Bolivia)**.
+Sistema profesional y agnóstico de modelo (compatible con cualquier agente IA: GPT, Claude, Gemini y futuros modelos multimodales) de dirección creativa, referencias internacionales, activos tipográficos/sonoros y producción de video para **Anatolia Concept (Bolivia y Concepción-Chile)**.
 
 - **Portal Live (GitHub Pages):** protegido con clave simple `1410` (`docs/index.html`).
-- **Skill Maestro para Agentes (Opus 5.5 / Antigravity):** [`skill/anatolia-creative-director/SKILL.md`](skill/anatolia-creative-director/SKILL.md)
+- **Skill Maestro Universal para Agentes IA:** [`skill/anatolia-creative-director/SKILL.md`](skill/anatolia-creative-director/SKILL.md)
 - **Activos incluidos en este repositorio:**
-  - **76 Reels Mundiales** deconstruidos plano a plano con vistas previas de **16 fotogramas (4x4)**.
-  - **1815 videos únicos analizados** con sus vistas previas 4x4, políticas de personas y segmentos limpios.
-  - **Catálogo completo de 97 canciones PRO** en **10 playlists** (archivos `.mp3` locales instalados con `scripts/taste_music_installer.py` + `scripts/music_library_v2_expand.py`).
-  - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **6 Color Grades FFmpeg** + **7 Transiciones y Puentes J-Cut/L-Cut**.
-  - **Suite completa de automatización (`scripts/`)**: `query_assets.py`, `master_ad_engine.py`, `bulk_downloader.py`, `extract_frames_16.py`, `taste_music_installer.py`, `analyze_workflow.py`.
+  - **76 Reels Referentes** (mundiales + 8 casas turcas top) deconstruidos plano a plano con vistas previas de **16 fotogramas (4x4)**.
+  - **1815 videos únicos analizados** (de **2,588 `.mp4`** en biblioteca local) con hojas 4x4, políticas de personas, descripción factual, gancho, idea creativa y nota Higgsfield/Runway.
+  - **Catálogo curado de 97 pistas PRO (+25 pistas con beats = 122 totales)** en **10 playlists** cero slop.
+  - **Banco Maestro de Ideas y Mezclas Cross-Video:** `skill/anatolia-creative-director/references/banco_de_ideas_y_mezclas.md`.
+  - **Guía de Complementos IA (Higgsfield & Runway):** `skill/anatolia-creative-director/references/higgsfield_runway_playbook.md`.
+  - **32 fuentes `.ttf` comerciales libres** + **8 SFX `.wav` de estudio** + **HyperFrames**.
 
-## Descargar el 100% de los Videos (.mp4) y Música (.mp3) desde GitHub
+## Descargar el Pack Completo en cualquier PC (Windows / Mac / Linux)
 
-Todos los archivos pesados (**1,088 videos `.mp4` propios**, **48 Reels mundiales `.mp4`**, **179 pistas `.mp3` PRO**, y **1,088 hojas de 16 fotogramas**) están empaquetados y listos en [**GitHub Releases (`v1.0-assets`)**](https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets).
+Los paquetes de video y audio están alojados en [**GitHub Releases (`v1.0-assets`)**](https://github.com/KaraAliOsman/anatolia-creative-studio/releases/tag/v1.0-assets).
 
-### Instalación completa en 1 comando (Windows PowerShell)
 ```powershell
 git clone https://github.com/KaraAliOsman/anatolia-creative-studio.git
 cd anatolia-creative-studio
 .\download_all_assets.ps1 -InstallSkill
 ```
-- Solo música + 48 Reels + análisis: `.\download_all_assets.ps1 -OnlyCore`
+- Solo música + Reels referentes + análisis: `.\download_all_assets.ps1 -OnlyCore`
 - Solo cuentas oficiales Bolivia + música + análisis: `.\download_all_assets.ps1 -OnlyBolivia`
 - Mac / Linux: `./download_all_assets.sh`
