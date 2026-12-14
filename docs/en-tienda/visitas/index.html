@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#370c18">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Anatolia Concept · Navidad en tienda · Bolivia y Chile">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Navidad en tienda · Presentación</title>
+<link rel="icon" type="image/png" href="marca.png">
+<link rel="stylesheet" href="estudio.css">
+<link rel="preload" href="CormorantGaramond-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<script defer src="estudio.js"></script>
+</head>
+<body>
+<div id="access">
+ <img src="marca.png" width="144" alt="Anatolia Concept">
+ <h1 id="gate">Navidad en tienda</h1>
+ <p id="accessText" role="status">Abriendo la presentación…</p>
+ <button id="retry" hidden>Volver a intentar</button>
+ <noscript>Activa JavaScript en tu navegador para ver la presentación.</noscript>
+</div>
+<main hidden id="app">
+ <section id="sala" aria-label="Reproductor de la campaña">
+  <img id="textile" alt="" aria-hidden="true">
+  <header class="wrap">
+   <div class="headbrand"><img src="marca.png" width="94" height="69" alt="Anatolia Concept"><span>Navidad en tienda</span></div>
+   <nav aria-label="Presentación">
+    <button id="indice"><i class="tiles" aria-hidden="true"></i>Ver tiendas</button>
+    <button id="share" aria-label="Copiar enlace de este video y la colección" title="Copiar enlace de este video y la colección"><i class="link" aria-hidden="true"></i><span>Copiar enlace</span></button>
+   </nav>
+  </header>
+  <div class="stage wrap">
+   <article>
+    <div class="info"><span id="cat"></span><span id="duration"></span></div>
+    <h1 id="title" aria-live="polite"></h1>
+    <p id="story"></p>
+    <div class="action">
+     <button id="play"><i class="triangle" aria-hidden="true"></i><span id="label">Reproducir</span></button>
+     <button id="all" aria-pressed="false" title="Ver los anuncios uno tras otro"><i class="queue" aria-hidden="true"></i><span>Ver seguidos</span></button>
+    </div>
+    <div class="step">
+     <button id="prev" aria-label="Video anterior"><i class="arrow left"></i></button>
+     <div class="counter"><b id="pos">01</b><span class="track"><span id="progress"></span></span><span id="total">12</span></div>
+     <button id="next" aria-label="Video siguiente"><i class="arrow"></i></button>
+    </div>
+   </article>
+   <div id="viewer">
+    <video playsinline preload="none" id="film" controlslist="noremoteplayback" aria-label="Anuncio con locución en español"></video>
+    <button id="cover" aria-label="Reproducir con sonido"><img id="frame" alt=""><span class="bigplay"><i class="triangle"></i></span></button>
+    <div id="wait" role="status" hidden><span id="status">Cargando video…</span><button hidden id="again">Reintentar</button></div>
+   </div>
+   <div class="upnext">
+    <p>Sigue en la colección</p>
+    <button id="peek" aria-label="Siguiente propuesta"><img id="preview" alt=""><i class="arrow"></i></button>
+    <div id="peektitle"></div>
+   </div>
+  </div>
+ </section>
+ <section id="lista" aria-labelledby="collection">
+  <div class="wrap">
+   <div class="bar">
+    <div><h2 id="collection">Anuncios por tienda</h2><p id="order">12 videos en cuatro ciudades</p></div>
+    <div class="filters" role="group" aria-label="Filtrar anuncios">
+     <button data-filter="" aria-pressed="true">Todos</button><button data-filter="Santa Cruz" aria-pressed="false">Santa Cruz</button><button data-filter="Cochabamba" aria-pressed="false">Cochabamba</button><button data-filter="La Paz" aria-pressed="false">La Paz</button><button data-filter="Concepción" aria-pressed="false">Concepción</button>
+    </div>
+   </div>
+   <div id="grid"></div>
+   <footer><span>Anatolia Concept · Bolivia y Chile</span><button id="up">Volver al reproductor ↑</button></footer>
+  </div>
+ </section>
+ <div id="notice" role="status" hidden>Enlace copiado</div>
+ <dialog id="dialog"><h2>Compartir presentación</h2><p>Copia el enlace completo para abrir este video.</p><input id="fullUrl" aria-label="Enlace completo" readonly><button id="closeDialog">Cerrar</button></dialog>
+</main>
+</body></html>
